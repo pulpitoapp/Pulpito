@@ -175,6 +175,30 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Tito 3:7** · tema: expiação
   > pois o termo “justificação” deve ser tomado aqui como abrangendo toda a obra da graça de Cristo no coração, a fim de prepará-lo para a glória eterna.
   _Motivo:_ o autor define justificação como obra interior da graça, não como justiça atribuída
+- **Adam Clarke · Hebreus 1:2** · tema: cristologia
+  > por isso o apóstolo começa este assombroso clímax com a simples filiação de Cristo, ou a sua encarnação
+  _Motivo:_ o autor identifica a filiação de Cristo com a encarnação (Clarke nega a filiação eterna)
+- **Adam Clarke · Hebreus 1:5** · tema: cristologia
+  > assim também a natureza humana de Jesus Cristo, formada pela energia do Espírito eterno no ventre da virgem, sem nenhuma intervenção humana, foi por essa mesma razão chamada Filho de Deus
+  _Motivo:_ o autor atribui o título “Filho de Deus” à natureza humana gerada na encarnação, negando a filiação eterna
+- **Adam Clarke · Hebreus 1:5** · tema: cristologia
+  > As palavras “Hoje te gerei” têm de referir-se ou à sua encarnação, quando foi miraculosamente concebido no ventre da virgem pelo poder do Espírito Santo, ou à sua ressurreição dentre os mortos
+  _Motivo:_ o autor limita a geração do Filho à encarnação ou à ressurreição
+- **Adam Clarke · Hebreus 1:6** · tema: cristologia
+  > Isto se refere muito manifestamente à sua ressurreição, que poderia com propriedade ser considerada uma segunda encarnação
+  _Motivo:_ o autor chama a ressurreição de “segunda encarnação” e diz que a divindade deixou o corpo morto
+- **Adam Clarke · Hebreus 13:22** · tema: cristologia
+  > o único Filho de Deus quanto à sua natureza humana
+  _Motivo:_ o autor nega a filiação eterna do Filho, limitando-a à natureza humana
+- **Adam Clarke · Hebreus 4:15** · tema: cristologia
+  > Embora seja o Filho de Deus quanto à sua natureza humana, e igual a Deus na sua natureza divina
+  _Motivo:_ o autor liga a filiação de Cristo à natureza humana (nega a filiação eterna)
+- **Adam Clarke · Hebreus 5:9** · tema: expiação
+  > Portanto, este texto é uma prova absoluta e irrecusável de que não é a obediência imputada de Cristo que salva homem algum.
+  _Motivo:_ o autor nega que a obediência (justiça) de Cristo seja imputada ao crente
+- **Adam Clarke · Hebreus 7:28** · tema: expiação
+  > Mas, neste sentido, Cristo não pode ser chamado fiador, pelas razões dadas acima; pois ele não presta a obediência ou a fé em favor de homem algum.
+  _Motivo:_ nega que a obediência de Cristo seja prestada em lugar do crente (justiça de Cristo atribuída)
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
   _Motivo:_ o autor sustenta que havia regeneração pelo Espírito também no Antigo Testamento
@@ -187,6 +211,30 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
+- **Albert Barnes · Tiago 1:5** · tema: obra do Espírito Santo
+  > (2) pelas influências secretas do seu Espírito, (a) sugerindo-nos o caminho por onde devemos ir e (b) inclinando-nos a fazer o que é prudente e sábio; e
+  _Motivo:_ o autor descreve como o Espírito guia o crente por influências secretas
+- **Albert Barnes · Tiago 1:13** · tema: predestinação
+  > Nenhum dos seus decretos, ou das suas disposições, ou dos seus desejos, se baseia nisso, mas todos têm algum outro propósito e fim.
+  _Motivo:_ o autor trata dos decretos divinos em relação ao pecado humano
+- **Albert Barnes · Tiago 1:18** · tema: predestinação
+  > O antecedente, no caso, de que tudo dependia, era a vontade soberana de Deus.
+  _Motivo:_ o autor atribui o novo nascimento unicamente à vontade soberana de Deus
+- **Albert Barnes · Tiago 1:18** · tema: predestinação
+  > Quando se diz, porém, que ele fez isto pela sua simples vontade, não se deve inferir que não houvesse razão para que fosse feito, ou que o exercício da sua vontade fosse arbitrário, mas somente que a sua vontade decidiu a questão, e que essa é a causa da nossa conversão.
+  _Motivo:_ o autor afirma que a vontade de Deus decidiu e é a causa da conversão, sem mencionar a resposta do homem
+- **Albert Barnes · Tiago 1:18** · tema: obra do Espírito Santo
+  > Não há efeito produzido na nossa mente na regeneração que a verdade não seja apropriada para produzir, e a ação de Deus no caso consiste em assegurar a sua justa e plena influência sobre a alma.
+  _Motivo:_ o autor descreve a ação divina na regeneração como assegurar a influência da verdade
+- **Albert Barnes · Tiago 1:19** · tema: predestinação
+  > visto que pela sua simples bondade soberana, sem nenhum direito da nossa parte, nos foi conferida a alta honra de sermos feitos primícias das suas criaturas
+  _Motivo:_ o autor reforça a eleição pela bondade soberana de Deus
+- **Albert Barnes · Tiago 3:1** · tema: obra do Espírito Santo
+  > pois, embora um homem deva estar disposto a tornar-se instrutor público da religião quando chamado a isso pelo Espírito e pela Providência de Deus,
+  _Motivo:_ o autor afirma que o chamado ao ministério vem do Espírito Santo e da Providência
+- **Albert Barnes · Tiago 3:7** · tema: ciencia
+  > Pode-se afirmar com confiança que não há animal que não pudesse, com a devida habilidade e perseverança, ser tornado manso ou obediente à vontade do homem.
+  _Motivo:_ afirmação zoológica da época apresentada como fato (inclusive a hiena e o crocodilo domados)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -655,495 +703,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · Hebreus 1:0** · tema: tipologia
-  > Todos os ritos, cerimônias e sacrifícios da instituição mosaica são mostrados como tendo tido Cristo por objeto e fim, e como não tendo intenção nem significado senão em referência a ele
-  _Motivo:_ o autor vê todo o culto mosaico como figura de Cristo
-- **Adam Clarke · Hebreus 1:0** · tema: tipologia
-  > Porque não é um sacerdote típico, que prefigura bens futuros, mas o Sacerdote real, de quem os outros eram apenas tipos e sombras
-  _Motivo:_ os sacerdotes levíticos como tipos de Cristo
-- **Adam Clarke · Hebreus 1:2** · tema: escatologia
-  > A dispensação do Evangelho, chamada os últimos dias e o último tempo, porque não há de ser seguida por nenhuma outra dispensação; ou a conclusão da Igreja e do Estado judaicos, que agora chegavam ao seu término.
-  _Motivo:_ o autor interpreta os “últimos dias” como a era do Evangelho ou o fim do Estado judaico
-- **Adam Clarke · Hebreus 1:2** · tema: cristologia
-  > por isso o apóstolo começa este assombroso clímax com a simples filiação de Cristo, ou a sua encarnação
-  _Motivo:_ o autor identifica a filiação de Cristo com a encarnação (Clarke nega a filiação eterna)
-- **Adam Clarke · Hebreus 1:3** · tema: tipologia
-  > teriam sido consumidos se Arão não tivesse feito expiação por eles, oferecendo vítimas e incenso. Mas Jesus não só faz expiação por Israel, mas pelo mundo inteiro
-  _Motivo:_ a expiação de Arão comparada à de Cristo
-- **Adam Clarke · Hebreus 1:5** · tema: cristologia
-  > assim também a natureza humana de Jesus Cristo, formada pela energia do Espírito eterno no ventre da virgem, sem nenhuma intervenção humana, foi por essa mesma razão chamada Filho de Deus
-  _Motivo:_ o autor atribui o título “Filho de Deus” à natureza humana gerada na encarnação, negando a filiação eterna
-- **Adam Clarke · Hebreus 1:5** · tema: cristologia
-  > As palavras “Hoje te gerei” têm de referir-se ou à sua encarnação, quando foi miraculosamente concebido no ventre da virgem pelo poder do Espírito Santo, ou à sua ressurreição dentre os mortos
-  _Motivo:_ o autor limita a geração do Filho à encarnação ou à ressurreição
-- **Adam Clarke · Hebreus 1:5** · tema: ofensivo
-  > Eis a rocha em que eles naufragam: negam esta filiação divina de Jesus Cristo, e as suas blasfêmias contra ele e contra a sua virgem mãe são chocantes demais para serem transcritas.
-  _Motivo:_ generalização dura contra os judeus
-- **Adam Clarke · Hebreus 1:5** · tema: ofensivo
-  > Como os judeus sempre blasfemaram contra a filiação de Cristo
-  _Motivo:_ generalização sobre os judeus
-- **Adam Clarke · Hebreus 1:6** · tema: cristologia
-  > Isto se refere muito manifestamente à sua ressurreição, que poderia com propriedade ser considerada uma segunda encarnação
-  _Motivo:_ o autor chama a ressurreição de “segunda encarnação” e diz que a divindade deixou o corpo morto
-- **Adam Clarke · Hebreus 1:6** · tema: inspiração
-  > onde há seis versículos inteiros na citação do apóstolo que não se encontram no atual texto hebraico, mas estão preservados na Septuaginta!
-  _Motivo:_ o autor sugere que o texto hebraico atual perdeu trechos preservados na Septuaginta
-- **Adam Clarke · Hebreus 1:9** · tema: obra do Espírito Santo
-  > e que isso significava os dons e as influências do Espírito divino
-  _Motivo:_ a unção como sinal dos dons do Espírito
-- **Adam Clarke · Hebreus 1:11** · tema: escatologia
-  > virá um tempo em que serão dissolvidos, e depois se formarão novos céus e nova terra, nos quais só a justiça habitará
-  _Motivo:_ posição sobre a dissolução e renovação do universo
-- **Adam Clarke · Hebreus 1:12** · tema: escatologia
-  > Não destruídos definitivamente, ou aniquilados. Serão mudados e renovados.
-  _Motivo:_ o autor afirma que os céus e a terra serão renovados, não aniquilados
-- **Adam Clarke · Hebreus 10:1** · tema: tipologia
-  > Tal é o evangelho, quando comparado com a lei; tal é Cristo, quando comparado com Arão; tal é o seu sacrifício, quando comparado com as ofertas levíticas;
-  _Motivo:_ o autor apresenta Arão e as ofertas levíticas como sombras de Cristo e do seu sacrifício
-- **Adam Clarke · Hebreus 10:5** · tema: tipologia
-  > destinavam-se apenas a apontar para a minha encarnação e para a minha consequente morte sacrificial;
-  _Motivo:_ o autor afirma que os sacrifícios da lei apontavam para Cristo
-- **Adam Clarke · Hebreus 10:5** · tema: inspiração
-  > e que o texto hebraico atual está corrompido na palavra אזנים oznayim, ouvidos, que foi escrita por descuido em lugar de אז גוה az gevah, “então um corpo”.
-  _Motivo:_ o autor endossa a conjectura de Kennicott de que o texto hebraico do Sl 40:6 está corrompido
-- **Adam Clarke · Hebreus 10:7** · tema: tipologia
-  > Todo este livro fala de Cristo e do cumprimento da vontade de Deus por ele; não só em “A semente da mulher ferirá a cabeça da serpente” e em “Na tua semente serão benditas todas as nações da terra”, mas em todos os sacrifícios e ritos sacrificiais mencionados na lei.
-  _Motivo:_ o autor vê todos os sacrifícios da lei como figuras de Cristo
-- **Adam Clarke · Hebreus 10:10** · tema: predestinação
-  > Daqui vemos que a vontade soberana de Deus é que Jesus se encarnasse; que sofresse e morresse, ou, nas palavras do apóstolo, provasse a morte por todos os homens; que todos cressem nele e fossem salvos dos seus pecados;
-  _Motivo:_ o autor afirma que Cristo morreu por todos e que Deus quer a salvação de todos (expiação universal)
-- **Adam Clarke · Hebreus 10:13** · tema: escatologia
-  > Há também aqui uma referência indireta à destruição dos judeus, que então estava próxima;
-  _Motivo:_ o autor lê o texto como referência à destruição de Jerusalém
-- **Adam Clarke · Hebreus 10:18** · tema: ceia
-  > o sacrifício da missa, como é chamado, com o qual o clero romano se ocupa tão incessantemente e no qual os papistas confiam para o perdão dos seus pecados, não tem fundamento nas Escrituras.
-  _Motivo:_ o autor, citando Macknight, rejeita o sacrifício da missa; usa o termo “papistas”
-- **Adam Clarke · Hebreus 10:22** · tema: batismo
-  > embora pareça que se refere principalmente aos batismos, cuja lavagem era um emblema da purificação da alma pela graça e pelo Espírito de Cristo; mas é mais provável que o apóstolo aluda aos batismos judaicos, e não ao cristão.
-  _Motivo:_ o autor define a lavagem do batismo como emblema e nega que o texto se refira ao batismo cristão
-- **Adam Clarke · Hebreus 10:23** · tema: batismo
-  > Se a palavra “lavado”, acima, se refere ao batismo cristão no caso de adultos, então a confissão é aquela que os batizados faziam então da sua fé no evangelho e da sua determinação de viver e morrer nessa fé.
-  _Motivo:_ o autor liga o batismo de adultos à confissão de fé
-- **Adam Clarke · Hebreus 10:25** · tema: escatologia
-  > aquele dia: o tempo em que Deus viria e derramaria os seus juízos sobre a nação judaica.
-  _Motivo:_ o autor interpreta “o dia” como o juízo sobre a nação judaica (leitura preterista)
-- **Adam Clarke · Hebreus 10:25** · tema: perda da salvação
-  > Os que abandonam a comunhão cristã estão em estado de desvio; os que se desviam estão em perigo de apostasia.
-  _Motivo:_ o autor afirma o perigo de apostasia para quem se desvia
-- **Adam Clarke · Hebreus 10:26** · tema: perda da salvação
-  > nenhum caso é sem esperança, senão o do apóstata deliberado, que rejeita todo o sistema do evangelho depois de ter sido salvo pela graça, ou convencido da verdade do evangelho.
-  _Motivo:_ o autor afirma que quem foi salvo pela graça pode apostatar sem remédio
-- **Adam Clarke · Hebreus 10:27** · tema: escatologia
-  > Provavelmente o apóstolo se refere aqui ao caso dos judeus incrédulos em geral, como no {{Heb.6}}, ao terrível juízo que estava vindo sobre eles e à queima do seu templo e da sua cidade pelo fogo.
-  _Motivo:_ o autor aplica o juízo do texto à destruição de Jerusalém
-- **Adam Clarke · Hebreus 10:29** · tema: dons
-  > O apóstolo se refere ao Espírito Santo, cujos dons eram concedidos na primeira época aos crentes para a confirmação do evangelho.
-  _Motivo:_ o autor, citando Macknight, situa os dons miraculosos na primeira época da Igreja
-- **Adam Clarke · Hebreus 10:29** · tema: obra do Espírito Santo
-  > Este é propriamente o pecado contra o Espírito Santo, que não tem perdão.
-  _Motivo:_ o autor identifica a apostasia descrita com o pecado contra o Espírito Santo
-- **Adam Clarke · Hebreus 10:30** · tema: ofensivo
-  > como fez no caso do povo judeu, que ele destruiu para que deixasse de ser nação e fez dele um provérbio de opróbrio e monumento da sua irada indignação até o dia de hoje.
-  _Motivo:_ expressão dura sobre o povo judeu; posição sobre Israel
-- **Adam Clarke · Hebreus 10:32** · tema: ofensivo
-  > mostram suficientemente que essa disposição predominava naquele povo mau.
-  _Motivo:_ o autor chama os judeus de “povo mau”
-- **Adam Clarke · Hebreus 10:34** · tema: perda da salvação
-  > Sabiam que o céu era a sua porção e que tinham a ele um direito seguro e um título irrevogável por Cristo Jesus.
-  _Motivo:_ “título irrevogável” pode ser lido como segurança incondicional; confirmar à luz do v.35
-- **Adam Clarke · Hebreus 10:35** · tema: perda da salvação
-  > e a clara evidência que tendes do seu favor, a qual, se não fordes firmes e fiéis, haveis de perder.
-  _Motivo:_ o autor afirma que o crente pode perder o favor de Deus se não for fiel
-- **Adam Clarke · Hebreus 10:35** · tema: perda da salvação
-  > Esta fé teu pai, pela graça de Deus, sempre guardou; guarda-a tu também, ou terás de esperar perecer!
-  _Motivo:_ o autor afirma que quem não guardar a fé perecerá
-- **Adam Clarke · Hebreus 10:36** · tema: predestinação
-  > A graça, ou princípio, da paciência vem de Deus; o uso e o exercício dessa graça são de vós mesmos. Aqui deveis ser cooperadores de Deus.
-  _Motivo:_ o autor afirma a cooperação humana com a graça
-- **Adam Clarke · Hebreus 10:37** · tema: escatologia
-  > Dentro de um espaço de tempo muito curto, o Messias virá e executará juízo sobre o vosso país rebelde.
-  _Motivo:_ o autor interpreta a vinda do Messias como o juízo sobre a Judeia (leitura preterista)
-- **Adam Clarke · Hebreus 10:38** · tema: perda da salvação
-  > Foram evidentemente postas para desviar o relativo do seu antecedente, a fim de salvar a doutrina da perseverança final e incondicional; doutrina que este texto destrói.
-  _Motivo:_ o autor nega a perseverança incondicional e afirma que o justificado pode retroceder
-- **Adam Clarke · Hebreus 10:38** · tema: obra do Espírito Santo
-  > e o seu Espírito, entristecido com a conduta deles, terá de abandonar os seus corações e deixá-los entregues às trevas e ao endurecimento.
-  _Motivo:_ o autor afirma que o Espírito abandona o coração de quem retrocede
-- **Adam Clarke · Hebreus 10:39** · tema: escatologia
-  > É muito notável, e mais de uma vez chamei a atenção do leitor para isso, que nem uma só vida cristã se perdeu no cerco e destruição de Jerusalém.
-  _Motivo:_ o autor aplica o texto à fuga dos cristãos para Pela e à destruição de Jerusalém
-- **Adam Clarke · Hebreus 10:39** · tema: ofensivo
-  > e destruiu completamente aquela geração perversa e abominável.
-  _Motivo:_ citação de Eusébio com expressão dura sobre os judeus
-- **Adam Clarke · Hebreus 11:1** · tema: obra do Espírito Santo
-  > Ao mesmo tempo, o Espírito de Deus testifica com o espírito dos que têm esta fé que os seus pecados foram apagados; e isso é tão plenamente manifesto ao seu juízo e à sua consciência quanto os axiomas
-  _Motivo:_ o autor afirma o testemunho direto do Espírito como certeza, comparável a um axioma, de que os pecados foram apagados
-- **Adam Clarke · Hebreus 11:4** · tema: tipologia
-  > a outra, por se referir àquele que era o Cordeiro morto desde a fundação do mundo, Deus podia receber, e deu testemunho particular da sua aprovação
-  _Motivo:_ o sacrifício de Abel apresentado como figura de Cristo, o Cordeiro
-- **Adam Clarke · Hebreus 11:20** · tema: predestinação
-  > O apóstolo não parece insinuar que um devesse ser objeto do ódio divino e o outro do amor divino, com referência ao seu estado eterno. Isso é inteiramente uma descoberta de épocas posteriores.
-  _Motivo:_ o autor rejeita a leitura de Jacó e Esaú como eleição/reprovação eterna
-- **Adam Clarke · Hebreus 11:21** · tema: ofensivo
-  > Os romanistas alegam isto em favor do culto às imagens. Isso é desprezível demais para exigir refutação.
-  _Motivo:_ linguagem depreciativa contra católicos romanos
-- **Adam Clarke · Hebreus 11:21** · tema: ceia/sacramentos
-  > e por nenhum modo de construção se pode fazer o texto sustentar o culto às imagens, assim como não se pode fazê-lo sustentar a transubstanciação.
-  _Motivo:_ o autor toma posição contra a transubstanciação
-- **Adam Clarke · Hebreus 11:22** · tema: ciencia
-  > que é mais provavelmente o caixão do próprio José; e, se algum dia chegar o tempo em que os hieróglifos nele inscritos forem interpretados, esta conjetura poderá mostrar-se fundada na verdade.
-  _Motivo:_ conjetura arqueológica ultrapassada (o sarcófago do Museu Britânico é de Nectanebo II, não de José)
-- **Adam Clarke · Hebreus 11:26** · tema: tipologia
-  > é evidente que foram dadas a Moisés indicações suficientes a respeito do Grande Libertador (de quem ele mesmo era um tipo)
-  _Motivo:_ Moisés apresentado como tipo de Cristo
-- **Adam Clarke · Hebreus 11:26** · tema: cristologia
-  > Afinal, há muita razão para crer que, por του Χριστου, aqui, “de Cristo”, ou “do ungido”, o apóstolo quer dizer todo o corpo do povo israelita ou hebreu
-  _Motivo:_ o autor interpreta “o vitupério de Cristo” como referência ao povo de Israel, e não ao Messias
-- **Adam Clarke · Hebreus 11:40** · tema: escatologia
-  > Como o Evangelho é a última dispensação, os crentes anteriores não podem ser consumados, nem mesmo na glória, até que a Igreja do Evangelho chegue ao céu dos céus.
-  _Motivo:_ posição sobre a consumação dos santos e as dispensações
-- **Adam Clarke · Hebreus 12:1** · tema: perda da salvação
-  > e, se o perdermos, não é uma simples perda, pois a alma inteira perece.
-  _Motivo:_ o autor afirma que o crente pode perder o prêmio e a alma perecer
-- **Adam Clarke · Hebreus 12:2** · tema: cristologia
-  > Jamais se pode dizer de Jesus, em sentido algum, que ele suportou a cruz etc. na perspectiva de ganhar uma glória eterna, quando tinha a plenitude dessa glória com o Pai antes que o mundo existisse
-  _Motivo:_ posição sobre a glória e a preexistência de Cristo e sobre o sentido do gozo proposto
-- **Adam Clarke · Hebreus 12:3** · tema: obra do Espírito Santo
-  > ele vos dará o mesmo Espírito e vos sustentará com a mesma força.
-  _Motivo:_ afirmação sobre o Espírito concedido ao crente
-- **Adam Clarke · Hebreus 12:9** · tema: perda da salvação
-  > se não, MORREREMOS e seremos tratados como bastardos, e não como filhos.
-  _Motivo:_ o autor afirma que o filho que não se sujeita será rejeitado e morrerá
-- **Adam Clarke · Hebreus 12:15** · tema: perda da salvação
-  > Não se trata de cair de uma obra da graça na própria alma deles, mas do Evangelho, de cuja fé tinham agora muitas tentações para apostatar
-  _Motivo:_ interpreta “privar-se da graça” como apostasia do Evangelho
-- **Adam Clarke · Hebreus 12:17** · tema: predestinação
-  > Nada do que aqui é dito pelo apóstolo, nem na história de Gênesis a que ele se refere, diz respeito ao estado eterno de qualquer dos dois irmãos.
-  _Motivo:_ nega que o caso de Esaú trate de reprovação eterna
-- **Adam Clarke · Hebreus 12:17** · tema: perda da salvação
-  > Tomai cuidado para que, apostatando do Evangelho, não percais todo direito e título à primogenitura celestial, e nunca mais possais recuperá-la
-  _Motivo:_ afirma que a apostasia faz perder irremediavelmente a herança celestial
-- **Adam Clarke · Hebreus 12:23** · tema: ceia/sacramentos
-  > E todo membro de Cristo tem direito a toda ordenança na Igreja do seu Redentor, e pode reclamá-la; e ai daquele que tentar impedi-los!
-  _Motivo:_ posição sobre o direito às ordenanças da Igreja
-- **Adam Clarke · Hebreus 12:23** · tema: perda da salvação
-  > e é somente ele quem apaga do registro os que agem de modo indigno da sua cidadania.
-  _Motivo:_ afirma que Deus apaga do registro celestial os que agem indignamente
-- **Adam Clarke · Hebreus 12:24** · tema: tipologia
-  > e provavelmente à aspersão do sangue do cordeiro pascal sobre as suas casas, para evitar a sua destruição pelo anjo destruidor.
-  _Motivo:_ as aspersões da antiga aliança e o cordeiro pascal como figuras do sangue de Cristo
-- **Adam Clarke · Hebreus 12:26** · tema: cristologia
-  > e disto parece que foi a voz de Jesus que então abalou a terra, e que foi ele quem desceu sobre o monte.
-  _Motivo:_ atribui a Cristo a voz no Sinai
-- **Adam Clarke · Hebreus 12:26** · tema: escatologia
-  > Provavelmente referindo-se à destruição de Jerusalém, que se aproximava, e à total abolição da constituição política e eclesiástica dos judeus
-  _Motivo:_ interpretação preterista do abalo dos céus e da terra
-- **Adam Clarke · Hebreus 12:28** · tema: obra do Espírito Santo
-  > e, se ele aceitar o nosso serviço, o seu Espírito testificará em nossa consciência que os nossos caminhos lhe agradam.
-  _Motivo:_ testemunho do Espírito na consciência do crente
-- **Adam Clarke · Hebreus 13:4** · tema: ofensivo
-  > Ao mesmo tempo, mostra o absurdo do dogma papista de que o casamento do clero é desonroso e pecaminoso
-  _Motivo:_ linguagem depreciativa contra a Igreja Católica
-- **Adam Clarke · Hebreus 13:8** · tema: tipologia
-  > Em todos os tempos passados não havia caminho para o santuário senão pelo sangue de Jesus, quer efetivamente derramado, quer expressivamente prefigurado.
-  _Motivo:_ os sacrifícios antigos como figuras do sangue de Cristo
-- **Adam Clarke · Hebreus 13:11** · tema: tipologia
-  > e que deviam olhar para o Cristo, cujo sacrifício ali é indicado, para receberem aquele verdadeiro perdão do pecado que só o derramamento do seu sangue podia obter.
-  _Motivo:_ a oferta pelo pecado como figura do sacrifício de Cristo
-- **Adam Clarke · Hebreus 13:12** · tema: tipologia
-  > Talvez tudo isto fosse figura da abolição dos sacrifícios judaicos e do término de todo o sistema levítico de culto.
-  _Motivo:_ leitura tipológica do padecimento fora da porta
-- **Adam Clarke · Hebreus 13:19** · tema: inspiração
-  > Às vezes tenho pensado que uma parte do começo possa ter-se perdido, visto que ela não só começa sem nome, mas começa muito abruptamente.
-  _Motivo:_ o autor supõe que parte do texto da epístola se perdeu
-- **Adam Clarke · Hebreus 13:20** · tema: tipologia
-  > o meu servo Davi (isto é, o amado, a saber, Jesus), ele as apascentará e lhes servirá de pastor
-  _Motivo:_ Davi como figura de Cristo
-- **Adam Clarke · Hebreus 13:21** · tema: obra do Espírito Santo
-  > Isto implica necessariamente uma mudança completa em toda a alma, para que Deus se agrade de tudo o que vê nela; e isto supõe que ela seja purificada de todo pecado
-  _Motivo:_ doutrina da perfeição cristã (purificação de todo pecado nesta vida)
-- **Adam Clarke · Hebreus 13:22** · tema: cristologia
-  > o único Filho de Deus quanto à sua natureza humana
-  _Motivo:_ o autor nega a filiação eterna do Filho, limitando-a à natureza humana
-- **Adam Clarke · Hebreus 2:9** · tema: predestinação/eleição
-  > e por isso ele o bebeu alegremente no lugar de toda alma humana, e assim fez expiação pelo pecado do mundo inteiro;
-  _Motivo:_ o autor afirma a expiação universal, em favor de toda a raça humana
-- **Adam Clarke · Hebreus 2:14** · tema: predestinação/eleição
-  > Pelos filhos devemos aqui entender não só os discípulos e todos os cristãos genuínos, como em {{Heb.2.13}}, mas também toda a raça humana, todos os judeus e todos os gentios;
-  _Motivo:_ o autor estende a obra redentora a toda a raça humana
-- **Adam Clarke · Hebreus 2:7** · tema: tipologia
-  > O que nunca foi verdadeiro a respeito do primeiro Adão, mesmo no seu estado mais exaltado, é verdadeiro a respeito do segundo Adão, o Senhor Jesus Cristo;
-  _Motivo:_ Adão como figura de Cristo, o segundo Adão
-- **Adam Clarke · Hebreus 2:10** · tema: tipologia
-  > Dizendo, na pessoa de Davi, que representava o Messias nos seus sofrimentos e exaltação:
-  _Motivo:_ Davi como figura do Messias
-- **Adam Clarke · Hebreus 2:13** · tema: escatologia
-  > mas os milagres operados na sua crucificação, a destruição do Estado e do regime judaico, o chamado dos gentios e o estabelecimento da Igreja cristã também parecem estar em vista.
-  _Motivo:_ o autor interpreta o Salmo 18 como profecia da destruição do Estado judaico (Israel)
-- **Adam Clarke · Hebreus 3:1** · tema: expiação
-  > e os que pretendem que, embora sejam não santos em si mesmos, são tidos por santos em Cristo, porque a justiça dele lhes é imputada, enganam terrivelmente a sua própria alma.
-  _Motivo:_ o autor rejeita a imputação da justiça de Cristo ao crente não santificado (contra o antinomismo)
-- **Adam Clarke · Hebreus 3:2** · tema: predestinação/eleição
-  > Jesus Cristo tem a sua casa: toda a grande família da humanidade, por todos os quais ofereceu a Deus o seu sangue sacrificial;
-  _Motivo:_ o autor afirma que Cristo ofereceu o seu sangue por toda a humanidade (expiação universal)
-- **Adam Clarke · Hebreus 3:5** · tema: tipologia
-  > Toda ordenança sob a lei era típica; tudo dava testemunho das coisas que haviam de ser anunciadas depois, isto é, de Jesus Cristo, do seu sofrimento, da sua morte e da glória que se havia de seguir, e do seu evangelho em todas as suas partes.
-  _Motivo:_ as ordenanças da lei como figuras de Cristo
-- **Adam Clarke · Hebreus 3:6** · tema: obra do Espírito Santo
-  > e, tendo o testemunho do seu Espírito no nosso coração, temos uma esperança bem fundamentada de felicidade eterna, e exultamos no gozo dessa esperança.
-  _Motivo:_ o autor afirma o testemunho interior do Espírito como base da esperança
-- **Adam Clarke · Hebreus 3:6** · tema: perda da salvação
-  > Mas Se não retivermos a graça, não herdaremos a glória.
-  _Motivo:_ o autor condiciona a herança da glória à perseverança na graça
-- **Adam Clarke · Hebreus 3:7** · tema: perda da salvação
-  > As palavras implicam fortemente, como, aliás, toda a epístola, a possibilidade de cair da graça de Deus e perecer eternamente;
-  _Motivo:_ o autor afirma a possibilidade de o crente cair da graça e perecer, e combate a doutrina da perseverança garantida
-- **Adam Clarke · Hebreus 3:10** · tema: predestinação/eleição
-  > Ora, podemos supor que ele se teria entristecido se, por um decreto seu, tivesse tornado impossível a salvação deles?
-  _Motivo:_ o autor nega a reprovação por decreto divino
-- **Adam Clarke · Hebreus 3:12** · tema: perda da salvação
-  > pela incredulidade e desobediência eles perderam o seu descanso; pelas mesmas coisas vós podeis perder o vosso.
-  _Motivo:_ o autor afirma que o cristão pode perder a herança, e descreve cinco graus de apostasia
-- **Adam Clarke · Hebreus 3:12** · tema: obra do Espírito Santo
-  > e, por fim, entristecer o Espírito de Deus, de modo que ele levanta voo e os deixa entregues a uma consciência cauterizada e a uma mente reprovada.
-  _Motivo:_ o autor afirma que o Espírito abandona o apóstata
-- **Adam Clarke · Hebreus 3:14** · tema: perda da salvação
-  > Pois a nossa participação na glória depende de continuarmos firmes na fé até o fim da nossa carreira cristã.
-  _Motivo:_ o autor condiciona a glória à perseverança até o fim
-- **Adam Clarke · Hebreus 3:17** · tema: escatologia
-  > E não foi a destruição de Jerusalém uma prova da natureza hedionda dos seus crimes e da justiça da ira de Deus derramada?
-  _Motivo:_ o autor interpreta a destruição de Jerusalém como castigo de Israel pela rejeição do Messias
-- **Adam Clarke · Hebreus 3:19** · tema: predestinação/eleição
-  > Não foi nenhum decreto de Deus que os impediu, não foi falta da força necessária para habilitá-los, não foi por nenhuma deficiência do conselho divino para instruí-los;
-  _Motivo:_ o autor nega que um decreto divino impeça a salvação e afirma a escolha humana
-- **Adam Clarke · Hebreus 3:19** · tema: perda da salvação
-  > Todo crente em Cristo está em perigo de apostasia enquanto se acharem nele quaisquer restos do coração mau e incrédulo.
-  _Motivo:_ o autor afirma que todo crente pode apostatar
-- **Adam Clarke · Hebreus 3:19** · tema: obra do Espírito Santo
-  > É, portanto, a mais alta sabedoria dos cristãos genuínos olhar para Deus em busca da completa purificação da sua alma;
-  _Motivo:_ o autor ensina a purificação completa do coração nesta vida (santificação inteira)
-- **Adam Clarke · Hebreus 4:1** · tema: tipologia
-  > mostrando que Canaã era um tipo dos grandiosos privilégios do evangelho de Cristo e da eternidade gloriosa a que eles conduzem
-  _Motivo:_ o autor apresenta Canaã como tipo das bênçãos do evangelho e da glória eterna
-- **Adam Clarke · Hebreus 4:1** · tema: perda da salvação
-  > Que pensamento terrível, o de ter perdido por pouco a salvação eterna! Correr bem e, ainda assim, permitir que o diabo, o mundo ou a carne nos impeçam nos últimos poucos passos!
-  _Motivo:_ o autor adverte que quem corre bem pode perder a salvação no fim
-- **Adam Clarke · Hebreus 4:2** · tema: perda da salvação
-  > Eles poderiam ter perseverado; nós também podemos: eles descreram, desobedeceram e caíram; e nós também podemos cair.
-  _Motivo:_ o autor afirma que o crente pode cair como Israel caiu
-- **Adam Clarke · Hebreus 4:3** · tema: sábado
-  > Mas este é um descanso diferente do descanso do sétimo dia, ou sábado, que foi o tipo original de Canaã, das bênçãos do evangelho e da glória eterna
-  _Motivo:_ o autor trata o sábado como tipo do descanso do evangelho e da glória
-- **Adam Clarke · Hebreus 4:6** · tema: predestinação/eleição
-  > Espero que não tenha sido para servir a um sistema, como alguns a usaram desde então: “Alguns devem ir para o céu, pois assim é a doutrina do decreto; e deve haver certas pessoas infalivelmente levadas para lá como recompensa a Cristo pelos seus sofrimentos; e nisto a vontade do homem e o livre-arbítrio não podem ter parte alguma” etc. etc.
-  _Motivo:_ o autor rejeita a doutrina do decreto e da eleição incondicional
-- **Adam Clarke · Hebreus 4:10** · tema: tipologia
-  > Ao falar do sábado como tipo de um estado de bem-aventurança no outro mundo, o apóstolo segue as opiniões dos judeus do seu tempo e de tempos posteriores.
-  _Motivo:_ o autor apresenta o sábado como tipo da bem-aventurança eterna, seguindo opiniões judaicas
-- **Adam Clarke · Hebreus 4:11** · tema: perda da salvação
-  > Para que não caia da graça de Deus, do evangelho e das suas bênçãos, e pereça eternamente. Este é o sentido do apóstolo, que nunca supôs que um homem não pudesse fazer naufrágio final da fé e da boa consciência enquanto estivesse em estado de provação.
-  _Motivo:_ o autor afirma que o crente pode cair da graça e perecer eternamente
-- **Adam Clarke · Hebreus 4:12** · tema: cristologia
-  > Que Jesus Cristo, o Verbo eterno e incriado, não é aqui o que se tem em vista é mais do que provável por esta consideração
-  _Motivo:_ o autor nega que “a palavra de Deus” neste versículo se refira a Cristo
-- **Adam Clarke · Hebreus 4:12** · tema: obra do Espírito Santo
-  > Nem mesmo as palavras e a doutrina de Deus podem produzir efeito algum senão quando dirigidas pelo mestre experimentado e aplicadas pelo Espírito de Deus.
-  _Motivo:_ o autor afirma que a palavra só produz efeito quando aplicada pelo Espírito
-- **Adam Clarke · Hebreus 4:14** · tema: tipologia
-  > mas o nosso Sumo Sacerdote penetrou os céus, dos quais aquele era apenas o tipo
-  _Motivo:_ o autor apresenta o santo dos santos e o sumo sacerdote como tipos de Cristo
-- **Adam Clarke · Hebreus 4:15** · tema: cristologia
-  > Embora seja o Filho de Deus quanto à sua natureza humana, e igual a Deus na sua natureza divina
-  _Motivo:_ o autor liga a filiação de Cristo à natureza humana (nega a filiação eterna)
-- **Adam Clarke · Hebreus 4:15** · tema: obra do Espírito Santo
-  > de modo que purifica o coração de toda injustiça, enche a alma com o seu Espírito Santo e a faz seu templo e habitação contínua
-  _Motivo:_ o autor afirma a purificação completa do coração e a habitação do Espírito
-- **Adam Clarke · Hebreus 4:16** · tema: tipologia
-  > O trono da graça no céu corresponde a este propiciatório
-  _Motivo:_ o autor apresenta o propiciatório como figura do trono da graça
-- **Adam Clarke · Hebreus 4:16** · tema: predestinação/eleição
-  > Assim como Jesus Cristo provou a morte por todo homem, assim todo homem pode ir àquele propiciatório e tomar a misericórdia adequada ao seu grau de culpa.
-  _Motivo:_ o autor afirma a expiação universal e o acesso de todo homem à misericórdia
-- **Adam Clarke · Hebreus 5:4** · tema: ofensivo
-  > É uma fábula tola, inventada por tiranos eclesiásticos e sustentada por clérigos presunçosos.
-  _Motivo:_ linguagem ofensiva contra o clero católico ao rejeitar a sucessão apostólica
-- **Adam Clarke · Hebreus 5:5** · tema: ofensivo
-  > os que pretendem sê-lo são impostores e não são dignos nem de respeito nem de crédito
-  _Motivo:_ ataque ao papado (vigários de Cristo)
-- **Adam Clarke · Hebreus 5:6** · tema: ofensivo
-  > Só esta consideração anula todas as pretensões do pontífice romano e prova que o todo é um tecido de impostura.
-  _Motivo:_ ataque ao papado
-- **Adam Clarke · Hebreus 5:6** · tema: tipologia
-  > nas quais esta pessoa tão misteriosa é apresentada como um tipo de Cristo
-  _Motivo:_ o autor apresenta Melquisedeque como tipo de Cristo
-- **Adam Clarke · Hebreus 5:9** · tema: expiação
-  > Portanto, este texto é uma prova absoluta e irrecusável de que não é a obediência imputada de Cristo que salva homem algum.
-  _Motivo:_ o autor nega que a obediência (justiça) de Cristo seja imputada ao crente
-- **Adam Clarke · Hebreus 5:9** · tema: predestinação/eleição
-  > o pecador deve, por meio daquela graça que Deus não recusa a homem algum, arrepender-se, converter-se do pecado
-  _Motivo:_ o autor afirma a graça oferecida a todos e a cooperação do homem
-- **Adam Clarke · Hebreus 5:9** · tema: perda da salvação
-  > Não são meramente os crentes, mas os crentes obedientes, que serão finalmente salvos.
-  _Motivo:_ o autor condiciona a salvação final à obediência e à fidelidade até a morte
-- **Adam Clarke · Hebreus 5:12** · tema: perda da salvação
-  > Na verdade, foi para reconduzir estes hebreus do desvio e preservá-los da apostasia total que esta epístola foi escrita.
-  _Motivo:_ o autor afirma o risco real de apostasia total dos crentes
-- **Adam Clarke · Hebreus 5:12** · tema: religioes
-  > No famoso poema árabe chamado al-Burda, escrito por Abi Abdallah Mohammed ben Said ben Hamad al-Busiri em louvor de Maomé e da sua religião
-  _Motivo:_ uso de poema islâmico como ilustração
-- **Adam Clarke · Hebreus 5:14** · tema: perda da salvação
-  > Sentem que a sua segurança depende, sob Deus, deste exercício, do uso apropriado que fazem da graça que Deus já lhes deu.
-  _Motivo:_ o autor afirma que a segurança do crente depende do bom uso da graça
-- **Adam Clarke · Hebreus 6:1** · tema: tipologia
-  > Toda a lei de Moisés apontava para Cristo, como se pode ver amplamente no meu comentário sobre o Pentateuco
-  _Motivo:_ a lei, seus tipos e cerimônias como figuras de Cristo
-- **Adam Clarke · Hebreus 6:2** · tema: batismo
-  > A doutrina é chamada batismo, {{Deu.32.2}}; por isso se diz que o povo foi batizado em Moisés, quando foi iniciado nas suas doutrinas, {{1Co.10.2}}.
-  _Motivo:_ Owen (citado e refutado por Clarke) interpreta os “batismos” como doutrina e como comunicação dos dons do Espírito
-- **Adam Clarke · Hebreus 6:2** · tema: tipologia
-  > Isso também se referia a Jesus Cristo, aquele Cordeiro de Deus que tira os pecados do mundo.
-  _Motivo:_ a imposição de mãos sobre a vítima sacrificial como figura de Cristo
-- **Adam Clarke · Hebreus 6:2** · tema: batismo
-  > 3. O batismo com água, em nome da Santíssima Trindade; e o batismo do Espírito Santo.
-  _Motivo:_ posição sobre o batismo com água e o batismo com o Espírito Santo
-- **Adam Clarke · Hebreus 6:2** · tema: dons
-  > 4. A imposição das mãos, o verdadeiro sistema sacrificial; e, por meio dele, a comunicação dos diversos dons do Espírito Santo, para a instrução da humanidade e a edificação da Igreja.
-  _Motivo:_ imposição de mãos ligada à comunicação dos dons do Espírito
-- **Adam Clarke · Hebreus 6:2** · tema: perda da salvação
-  > Mas, se apostatassem totalmente de Cristo e o rejeitassem definitivamente, então seria impossível renová-los outra vez para arrependimento
-  _Motivo:_ a apostasia total torna impossível a restauração
-- **Adam Clarke · Hebreus 6:3** · tema: tipologia
-  > vos mostrarei como todas as suas excelências foram figuradas pela lei, e particularmente pelo seu sistema sacrificial.
-  _Motivo:_ o sistema sacrificial como figura do Evangelho
-- **Adam Clarke · Hebreus 6:4** · tema: perda da salvação
-  > Não pertencem, nem são aplicáveis, a desviados de qualquer espécie.
-  _Motivo:_ o autor restringe a impossibilidade de renovação aos apóstatas que rejeitam Cristo, excluindo os desviados
-- **Adam Clarke · Hebreus 6:4** · tema: perda da salvação
-  > os que estavam no mais alto grau do favor de Deus podiam pecar contra ele, perdê-lo e perecer eternamente
-  _Motivo:_ afirma a possibilidade de perder a salvação
-- **Adam Clarke · Hebreus 6:4** · tema: obra do Espírito Santo
-  > O próprio Espírito testificando com o espírito deles que eram filhos de Deus, e assim assegurando-lhes a misericórdia de Deus
-  _Motivo:_ participar do Espírito Santo entendido como o testemunho interior do Espírito
-- **Adam Clarke · Hebreus 6:6** · tema: perda da salvação
-  > para que este texto não parecesse contradizer a doutrina da perseverança dos santos
-  _Motivo:_ Macknight/Clarke acusam a tradução “se recaírem” de favorecer a perseverança incondicional
-- **Adam Clarke · Hebreus 6:6** · tema: perda da salvação
-  > existe uma terrível possibilidade de cair da graça de Deus
-  _Motivo:_ afirma a possibilidade de cair da graça
-- **Adam Clarke · Hebreus 6:6** · tema: perda da salvação
-  > Isso mostra que o que o apóstolo tem em vista é a apostasia final, pela rejeição total do Evangelho e pela blasfêmia contra o Salvador dos homens.
-  _Motivo:_ define o caso irremediável como apostasia final
-- **Adam Clarke · Hebreus 6:8** · tema: Israel
-  > foi rejeitado, reprovado por Deus; estava perto da maldição, prestes a ser excluído da proteção divina
-  _Motivo:_ aplica o texto à rejeição da nação judaica por Deus
-- **Adam Clarke · Hebreus 6:9** · tema: ofensivo
-  > e é igualmente notável que nem um só judeu escapou!
-  _Motivo:_ afirmação generalizante sobre os judeus (historicamente exagerada)
-- **Adam Clarke · Hebreus 6:9** · tema: ofensivo
-  > Deus visitou e vingou o sangue inocente de Cristo sobre eles e sobre a sua posteridade; e eles continuam a ser monumentos do seu desagrado até o dia de hoje.
-  _Motivo:_ atribui aos judeus de hoje a culpa coletiva pela morte de Cristo
-- **Adam Clarke · Hebreus 6:11** · tema: obra do Espírito Santo
-  > é dada imediatamente pelo poder do Espírito Santo, e ninguém pode tê-la por outro, mas só para si mesmo.
-  _Motivo:_ Wesley sobre a certeza da fé e da esperança dada por inspiração imediata do Espírito
-- **Adam Clarke · Hebreus 6:11** · tema: perda da salvação
-  > Não há perseverança incondicional na Escritura, nem pode haver tal coisa num estado de provação.
-  _Motivo:_ nega a perseverança incondicional
-- **Adam Clarke · Hebreus 6:17** · tema: eleição
-  > e, finalmente, de levar à glória eterna todo crente perseverante, seja judeu, seja gentio.
-  _Motivo:_ o conselho imutável de Deus entendido como chamado universal condicionado à perseverança
-- **Adam Clarke · Hebreus 6:20** · tema: perda da salvação
-  > O mais leve afastamento da verdade e da pureza pode, por fim, levar a negar, e até a injuriar, o Senhor que o resgatou.
-  _Motivo:_ advertência sobre o desvio que leva à apostasia
-- **Adam Clarke · Hebreus 7:3** · tema: tipologia
-  > Nesses aspectos ele era semelhante a Jesus Cristo, que, quanto à sua divindade, não teve pai nem mãe, princípio de tempo nem fim de dias; e tem um sacerdócio eterno.
-  _Motivo:_ Melquisedeque como figura de Cristo
-- **Adam Clarke · Hebreus 7:3** · tema: ofensivo
-  > “Diz-se, portanto, que ele é sem descendência ou genealogia, porque não era da semente de Abraão, mas de origem cananeia, e procedente de uma semente maldita; por isso fica sem a honra de uma genealogia.”
-  _Motivo:_ citação de Suidas que chama os cananeus de semente maldita e nação mais injusta
-- **Adam Clarke · Hebreus 7:6** · tema: tipologia
-  > Abraão recebeu uma bênção sacerdotal de Melquisedeque, que era o representante do Messias, a semente prometida,
-  _Motivo:_ Melquisedeque como representante/figura do Messias
-- **Adam Clarke · Hebreus 7:8** · tema: tipologia
-  > ele é representado como ainda vivo, para melhor apontá-lo como tipo de Cristo
-  _Motivo:_ Melquisedeque como tipo de Cristo
-- **Adam Clarke · Hebreus 7:18** · tema: ofensivo
-  > Os judeus, que ainda se apegam a ela, são prova de que ela é fraca e inútil; pois não há sobre a face da terra classe de homens mais miserável, aflita e devassa.
-  _Motivo:_ expressão ofensiva contra o povo judeu
-- **Adam Clarke · Hebreus 7:25** · tema: cristologia
-  > Ora, como ele ofereceu esse sacrifício no céu, {{Heb.8.2}}, {{Heb.8.3}}, apresentando ali o seu corpo crucificado (ver {{Heb.8.5}}), e como reside continuamente ali no corpo,
-  _Motivo:_ Macknight afirma que Cristo ofereceu o sacrifício no céu e intercede pela apresentação contínua da sua humanidade
-- **Adam Clarke · Hebreus 7:28** · tema: expiação
-  > Mas, neste sentido, Cristo não pode ser chamado fiador, pelas razões dadas acima; pois ele não presta a obediência ou a fé em favor de homem algum.
-  _Motivo:_ nega que a obediência de Cristo seja prestada em lugar do crente (justiça de Cristo atribuída)
-- **Adam Clarke · Hebreus 7:28** · tema: perda da salvação
-  > isto é, arrepender-se do pecado, afastar-se dele, crer no Filho de Deus e, tendo recebido a graça, andar como filhos da luz e ser fiéis até a morte, ele próprio faria todas essas coisas por eles!
-  _Motivo:_ condiciona a aliança à fidelidade até a morte; Cristo não garante a perseverança do crente
-- **Adam Clarke · Hebreus 8:1** · tema: cristologia
-  > mas permanece ali, junto ao trono de Deus, como sacerdote contínuo, no ato permanente de oferecer a Deus o seu corpo crucificado em favor de todas as gerações sucessivas da humanidade.
-  _Motivo:_ afirma uma oferta contínua do sacrifício de Cristo no céu, em tensão com o “uma vez por todas”
-- **Adam Clarke · Hebreus 8:3** · tema: cristologia
-  > e o estar ele à destra do trono mostra que ofereceu, e continua a oferecer, tal expiação.
-  _Motivo:_ afirma que Cristo continua a oferecer a expiação
-- **Adam Clarke · Hebreus 8:2** · tema: tipologia
-  > Ele realiza as coisas ou atos santos no verdadeiro tabernáculo, o céu, do qual o tabernáculo judaico era o tipo.
-  _Motivo:_ tabernáculo como tipo
-- **Adam Clarke · Hebreus 8:2** · tema: tipologia
-  > O tabernáculo era também um tipo da natureza humana de Cristo,
-  _Motivo:_ tabernáculo como figura de Cristo
-- **Adam Clarke · Hebreus 8:8** · tema: escatologia
-  > Pensa-se que esta é uma promessa da conversão de todos os judeus ao cristianismo, tanto das tribos perdidas quanto das que se sabe existirem em países da Ásia e da Europa.
-  _Motivo:_ posição sobre o futuro de Israel
-- **Adam Clarke · Hebreus 8:10** · tema: perda da salvação
-  > Quebrada qualquer dessas condições, a aliança se torna nula e sem efeito, e a outra parte fica desobrigada do seu compromisso.
-  _Motivo:_ a aliança pode ser anulada pela infidelidade do homem
-- **Adam Clarke · Hebreus 9:5** · tema: tipologia
-  > Ele é o Tabernáculo, por causa do corpo humano em que habitou.
-  _Motivo:_ cita Cirilo vendo Cristo figurado no tabernáculo, na mesa, na arca, no candelabro e nos altares
-- **Adam Clarke · Hebreus 9:11** · tema: tipologia
-  > Aquilo em que habitava corporalmente toda a plenitude da Divindade era adequadamente figurado pelo tabernáculo e pelo templo, em ambos os quais habitava a majestade de Deus.
-  _Motivo:_ o tabernáculo e o templo como figuras da natureza humana de Cristo
-- **Adam Clarke · Hebreus 9:14** · tema: obra do Espírito Santo
-  > Mas, ainda assim, temos de dizer que o Espírito Santo, com o Logos eterno e o Pai todo-poderoso, concorreram igualmente para oferecer o sacrifício da natureza humana de Cristo, a fim de fazer expiação pelo pecado do mundo.
-  _Motivo:_ interpreta o “Espírito eterno” como o Espírito Santo atuando na oferta de Cristo (e, alternativamente, como a Divindade de Cristo)
-- **Adam Clarke · Hebreus 9:15** · tema: predestinação/eleição
-  > E eram assim chamados porque foram chamados e eleitos no lugar dos judeus, os antigos chamados e eleitos, que agora estavam repudiados e reprovados por causa da sua desobediência.
-  _Motivo:_ eleição coletiva dos gentios e reprovação de Israel por desobediência
-- **Adam Clarke · Hebreus 9:20** · tema: ceia/sacramentos
-  > O nosso Senhor se refere aqui à conduta de Moisés, e cita em parte as suas palavras na instituição da eucaristia: Isto é o meu sangue, o sangue da nova aliança, que é derramado por muitos para remissão dos pecados, {{Mat.26.28}}.
-  _Motivo:_ relaciona o sangue da aliança à instituição da ceia (chamada eucaristia)
-- **Adam Clarke · Hebreus 9:22** · tema: tipologia
-  > Por essas vítimas era figurado o sacrifício de Cristo.
-  _Motivo:_ as vítimas da lei como figuras do sacrifício substitutivo de Cristo
-- **Adam Clarke · Hebreus 9:24** · tema: expiação
-  > E daí podemos considerar que Cristo, comparecendo diante do trono no seu corpo crucificado, é uma oferta real de si mesmo à justiça divina em favor do homem; e que ali ele continua no ato constante de ser oferecido, de modo que todo penitente e todo crente que se chega a Deus por meio dele o encontra como seu sacrifício sempre pronto e eficaz, ministrando como o Sumo Sacerdote da humanidade na presença de Deus.
-  _Motivo:_ afirma que Cristo continua no céu “no ato constante de ser oferecido”, o que pode soar contrário ao “uma vez por todas”
-- **Adam Clarke · Hebreus 9:26** · tema: expiação
-  > o sangue da sua vida ainda é considerado como estando no ato de ser continuamente derramado.
-  _Motivo:_ ideia de um derramamento contínuo do sangue de Cristo
-- **Adam Clarke · Hebreus 9:26** · tema: escatologia
-  > O fim da dispensação judaica, sendo a dispensação cristã aquela que há de continuar até o fim dos tempos.
-  _Motivo:_ interpreta a “consumação dos séculos” como o fim da dispensação judaica
-- **Adam Clarke · Hebreus 9:26** · tema: profecia e escatologia
-  > É certo que, depois que Cristo se ofereceu a si mesmo, cessaram as ofertas típicas pelo pecado prescritas pela lei; e isso foi expressamente predito pelo profeta Daniel, {{Dan.9.24}}.
-  _Motivo:_ aplica a profecia de Daniel 9:24 ao fim dos sacrifícios
-- **Adam Clarke · Hebreus 9:27** · tema: escatologia
-  > Aos homens em geral, durante o curso do mundo presente, não a todos os homens, como alguns citam falsamente; pois Enoque e Elias não morreram, e os que estiverem vivos no dia do juízo não morrerão, mas serão transformados.
-  _Motivo:_ posição sobre os vivos transformados no dia do juízo
-- **Adam Clarke · Hebreus 9:28** · tema: escatologia
-  > Para livrar os corpos dos crentes do império da morte, reuni-los às suas almas purificadas e levar ambos à sua glória eterna.
-  _Motivo:_ ressurreição dos corpos na segunda vinda
-- **Adam Clarke · Hebreus 9:28** · tema: tipologia
-  > Supõe-se que em {{Heb.9.28}} o apóstolo, ao falar de Cristo levar os pecados de muitos, alude à cerimônia do bode emissário.
-  _Motivo:_ o bode emissário como figura de Cristo
-- **Adam Clarke · Hebreus 9:28** · tema: perda da salvação
-  > Tão verdadeiramente quanto o bode levava metaforicamente os pecados dos muitos, tão verdadeiramente Cristo levou literalmente o castigo devido aos nossos pecados; e, em relação a todo crente, levou-os de tal modo que nunca mais se levantarão em juízo contra ele.
-  _Motivo:_ afirma a substituição penal; a parte final pode ser lida como garantia de que o crente nunca será condenado
-- **Adam Clarke · Hebreus 9:28** · tema: tipologia
-  > Na vinda de Cristo, ou no seu aparecimento pela segunda vez, é muito provável, como conjecturaram o Dr. Doddridge e outros, que haja uma alusão ao regresso do sumo sacerdote do tabernáculo interior;
-  _Motivo:_ o sumo sacerdote saindo para abençoar o povo como figura da segunda vinda de Cristo
-- **Adam Clarke · Hebreus 9:28** · tema: escatologia
-  > Essa recompensa ele, cercado da glória do Pai, {{Mat.16.27}}, lhes dará na presença de um universo reunido, como seu Rei e seu Sacerdote.
-  _Motivo:_ descrição da segunda vinda e do galardão
 - **Jamieson, Fausset e Brown · Hebreus 1:1** · tema: dons
   > Cada um conhecia apenas em parte; mas, quando veio o que era perfeito, no Messias, o que era em parte foi aniquilado ({{1Co.13.12}}).
   _Motivo:_ o autor aplica “o que é perfeito” de 1Co 13 à vinda do Messias, como se a profecia “em parte” já tivesse sido aniquilada
@@ -1174,6 +733,105 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Hebreus 1:14** · tema: predestinação
   > os eleitos, que creem ou hão de crer
   _Motivo:_ identifica os herdeiros da salvação com os eleitos que creem ou hão de crer
+- **Jamieson, Fausset e Brown · Hebreus 10:1** · tema: tipologia
+  > Assim, os sacrifícios expiatórios imperfeitos e contínuos anteriores a Cristo prenunciavam, e agora provam, a realidade da única e perfeita expiação antitípica de Cristo.
+  _Motivo:_ os sacrifícios da lei como figuras da expiação de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 10:4** · tema: tipologia
+  > Tipicamente, “o sangue dos touros” etc., sacrificados, tinha poder; mas somente em virtude do poder do único sacrifício real e antitípico de Cristo
+  _Motivo:_ o sangue dos sacrifícios como tipo do sacrifício de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 10:7** · tema: tipologia
+  > assim a mão de Deus determinou tudo o que foi feito a Cristo.
+  _Motivo:_ o bode do dia da expiação como figura de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 10:7** · tema: predestinação
+  > Além da aliança de Deus com o homem pelo sangue de Cristo, houve outra aliança feita pelo Pai com o Filho desde a eternidade.
+  _Motivo:_ pacto eterno entre o Pai e o Filho (pacto da redenção)
+- **Jamieson, Fausset e Brown · Hebreus 10:10** · tema: predestinação
+  > Toda a obra da redenção procede da “vontade” de Deus Pai, como Causa Primeira, que decretou a redenção antes da fundação do mundo.
+  _Motivo:_ decreto eterno da redenção e vontade soberana absoluta
+- **Jamieson, Fausset e Brown · Hebreus 10:12** · tema: ceia
+  > A missa, que pretende ser a repetição frequente de um mesmo sacrifício do corpo de Cristo, fica assim refutada.
+  _Motivo:_ posição sobre a missa e a última ceia
+- **Jamieson, Fausset e Brown · Hebreus 10:12** · tema: cristologia
+  > pois Jesus há de entregar o trono mediador “quando todas as coisas lhe estiverem sujeitas”, e não se assentará nele para sempre.
+  _Motivo:_ o autor afirma que Cristo não ocupará para sempre o trono mediador
+- **Jamieson, Fausset e Brown · Hebreus 10:13** · tema: escatologia
+  > A sujeição completa dos seus inimigos será na sua segunda vinda, e daí até o juízo geral ({{Rev.19.1-20.15}}); depois vem a sujeição dele mesmo, como Cabeça da Igreja, ao Pai (cessando a economia mediadora quando o seu fim tiver sido alcançado), para que Deus seja tudo em todos.
+  _Motivo:_ ordem dos acontecimentos finais entre a segunda vinda e o juízo geral, e sujeição do Filho ao Pai
+- **Jamieson, Fausset e Brown · Hebreus 10:14** · tema: eleição
+  > A santificação (consagração a Deus) dos crentes eleitos ({{1Pe.1.2}}) é perfeita em Cristo, uma vez por todas
+  _Motivo:_ santificação ligada aos eleitos
+- **Jamieson, Fausset e Brown · Hebreus 10:20** · tema: tipologia
+  > ao despir-se da sua carne rasgada, o véu do templo, seu tipo, rasgou-se simultaneamente de alto a baixo
+  _Motivo:_ o véu do templo como figura da carne de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 10:22** · tema: batismo
+  > Os crentes, como sacerdotes para Deus, são lavados uma vez por todas no CORPO (em distinção dos “corações”) no batismo.
+  _Motivo:_ interpreta “o corpo lavado com água limpa” como o batismo
+- **Jamieson, Fausset e Brown · Hebreus 10:22** · tema: batismo
+  > O batismo do corpo, porém, não é o mero despojamento da imundícia material, nem um ato que opera por eficácia intrínseca, mas o selo sacramental, aplicado ao homem exterior, de uma lavagem espiritual
+  _Motivo:_ o batismo como selo sacramental
+- **Jamieson, Fausset e Brown · Hebreus 10:25** · tema: escatologia
+  > Os hebreus viviam então muito perto de um dos grandes tipos e antegostos dele, a destruição de Jerusalém
+  _Motivo:_ a destruição de Jerusalém como figura do dia do Senhor
+- **Jamieson, Fausset e Brown · Hebreus 10:26** · tema: perda da salvação
+  > mas um pecar deliberado contra o Espírito
+  _Motivo:_ apostasia de quem provou a graça do Espírito Santo
+- **Jamieson, Fausset e Brown · Hebreus 10:29** · tema: perda da salvação
+  > “Santificado”, no sentido mais pleno, pertence somente aos eleitos salvos. Mas em certo sentido pertence também aos que avançaram muito na experiência cristã e, contudo, caem por fim.
+  _Motivo:_ distingue os eleitos dos que caem, dando a entender que o eleito não se perde
+- **Jamieson, Fausset e Brown · Hebreus 10:29** · tema: ofensivo
+  > sabemos, pela história de Uriel Acosta, que se exigia deles uma blasfêmia contra Cristo.
+  _Motivo:_ afirmação sobre prática dos judeus em relação aos que voltavam ao judaísmo
+- **Jamieson, Fausset e Brown · Hebreus 10:29** · tema: perda da salvação
+  > não há subjetivamente renovação de mudança de mente ({{Heb.6.6}}), e objetivamente não há novo sacrifício pelos pecados
+  _Motivo:_ impossibilidade de arrependimento para o apóstata
+- **Jamieson, Fausset e Brown · Hebreus 10:32** · tema: batismo
+  > chegados ao “conhecimento da verdade” ({{Heb.10.26}}), em conexão com o batismo
+  _Motivo:_ liga a iluminação ao batismo e ao batismo espiritual
+- **Jamieson, Fausset e Brown · Hebreus 10:35** · tema: perda da salvação
+  > a não ser que eles a “lancem fora” voluntariamente
+  _Motivo:_ a confiança pode ser lançada fora pelo crente
+- **Jamieson, Fausset e Brown · Hebreus 10:38** · tema: perda da salvação
+  > Mesmo assim, isso não refutaria a perseverança final dos santos.
+  _Motivo:_ o autor defende a perseverança final dos santos
+- **Jamieson, Fausset e Brown · Hebreus 11:4** · tema: tipologia
+  > e como tipo do prometido esmagador da cabeça da serpente ({{Gen.3.15}}), o único sacrifício que havia de vir
+  _Motivo:_ os animais sacrificados como tipo de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 11:4** · tema: tipologia
+  > mas uma túnica de pele de um animal sacrificado, posta sobre Adão, tipificava a cobertura ou expiação (o hebraico para “expiar” significa “cobrir”) resultante do sacrifício de Cristo.
+  _Motivo:_ as túnicas de peles como figura da expiação de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 11:5** · tema: escatologia
+  > uma TRANSFORMAÇÃO como a que passará sobre os vivos na vinda de Cristo ({{1Co.15.51-52}})
+  _Motivo:_ a trasladação de Enoque comparada à transformação dos vivos na vinda de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 11:8** · tema: escatologia
+  > mas na vinda de Cristo essa mesma terra, que foi o cenário do combate do crente, será a herança de Cristo e dos seus santos.
+  _Motivo:_ a terra renovada como herança de Cristo e dos santos na sua vinda
+- **Jamieson, Fausset e Brown · Hebreus 11:16** · tema: obra do Espírito Santo
+  > sendo essa obediência, em primeiro lugar, o resultado da obra do seu Espírito neles
+  _Motivo:_ a obediência dos crentes como fruto da obra do Espírito
+- **Jamieson, Fausset e Brown · Hebreus 11:17** · tema: religioes
+  > esta foi evidentemente uma tradição derivada da oferta de Abraão e transmitida por meio de Esaú, ou Edom, filho de Isaque.
+  _Motivo:_ uso de tradição religiosa fenícia (Sanconíaton) como eco do sacrifício de Isaque
+- **Jamieson, Fausset e Brown · Hebreus 11:17** · tema: tipologia
+  > Abraão é um tipo do Pai que não poupou o seu Filho unigênito para cumprir o propósito divino de amor.
+  _Motivo:_ Abraão como figura do Pai
+- **Jamieson, Fausset e Brown · Hebreus 11:19** · tema: tipologia
+  > assim como, no dia da expiação, o bode morto e o bode emissário formavam juntos um só rito que representava a morte e a ressurreição de Cristo.
+  _Motivo:_ Isaque, o carneiro e os bodes do dia da expiação como figuras da morte e ressurreição de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 11:26** · tema: tipologia
+  > Israel tipificava Cristo; os sofrimentos de Israel eram sofrimentos de Cristo
+  _Motivo:_ Israel como figura de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 11:39** · tema: escatologia
+  > A plena bem-aventurança do corpo e da alma não se dará até que se complete o número total dos eleitos, e todos juntos, sem que um preceda o outro, entrem na plena glória e felicidade.
+  _Motivo:_ estado intermediário e consumação ligada ao “número total dos eleitos”
+- **Jamieson, Fausset e Brown · Hebreus 11:39** · tema: escatologia
+  > “é provável que algum acréscimo de bem-aventurança tenha sido concedido às almas santas quando Cristo veio e cumpriu todas as coisas
+  _Motivo:_ especulação sobre acréscimo de bem-aventurança às almas dos santos do AT
+- **Jamieson, Fausset e Brown · Hebreus 11:40** · tema: predestinação
+  > e não alcançarão a plena e final glória no corpo e na alma (a regeneração da criação) até que se complete o número total dos eleitos (incluindo-nos com eles).
+  _Motivo:_ número fixo dos eleitos e consumação escatológica
+- **Jamieson, Fausset e Brown · Hebreus 11:40** · tema: escatologia
+  > {{Heb.9.12}} mostra que o sangue de Cristo, levado por ele ao santuário celestial, abriu pela primeira vez uma entrada no céu
+  _Motivo:_ o autor afirma que o céu só foi aberto aos santos do AT com a morte de Cristo
 - **Jamieson, Fausset e Brown · Hebreus 12:15** · tema: perda da salvação
   > A imagem é tirada de uma companhia de viajantes, um dos quais se atrasa e assim nunca chega ao fim da longa e trabalhosa jornada [CRISÓSTOMO].
   _Motivo:_ o autor ensina que o crente pode ficar aquém da graça de Deus e não chegar ao fim
@@ -1201,6 +859,24 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Hebreus 12:27** · tema: obra do Espírito Santo
   > O Espírito, a semente do novo e celestial ser, não só da alma do crente, mas também do corpo futuro, é um princípio incriado e imortal.
   _Motivo:_ o autor descreve o Espírito como semente do novo ser na alma e no corpo futuro do crente
+- **Jamieson, Fausset e Brown · Hebreus 13:10** · tema: ceia/sacramentos
+  > Que na Ceia do Senhor não se entende um comer literal do sacrifício de Cristo, mas um comer espiritual, vê-se comparando {{Heb.13.9}} com {{Heb.13.10}}: “com GRAÇA, NÃO com MANJARES”.
+  _Motivo:_ o autor define a natureza da Ceia do Senhor (comer espiritual; a mesa representa o altar, a cruz)
+- **Jamieson, Fausset e Brown · Hebreus 13:11** · tema: tipologia
+  > do qual a sua crucificação fora da porta de Jerusalém é um tipo.
+  _Motivo:_ os corpos das vítimas queimados fora do arraial como figura de Cristo padecendo fora da porta
+- **Jamieson, Fausset e Brown · Hebreus 13:12** · tema: tipologia
+  > Para que o Antítipo cumprisse o tipo.
+  _Motivo:_ Cristo como antítipo das ofertas pelo pecado queimadas fora do arraial
+- **Jamieson, Fausset e Brown · Hebreus 13:13** · tema: tipologia
+  > um vivo tipo do que os hebreus deviam fazer, a saber, sair do culto carnal da Jerusalém terrena para adorar a Deus em Cristo em espírito;
+  _Motivo:_ o tabernáculo levado para fora do arraial ({{Exo.33.7}}) como tipo
+- **Jamieson, Fausset e Brown · Hebreus 13:20** · tema: obra do Espírito Santo
+  > O seu ofício, como o Ungido do Espírito, fazendo dele o meio de nos comunicar o Espírito, a santa unção que desce da Cabeça sobre os membros (compare {{Act.2.36}}).
+  _Motivo:_ o autor trata de Cristo como o meio de comunicar o Espírito aos crentes
+- **Jamieson, Fausset e Brown · Hebreus 13:20** · tema: tipologia
+  > primariamente Moisés, antitipicamente Cristo;
+  _Motivo:_ Moisés, pastor das ovelhas, como figura de Cristo
 - **Jamieson, Fausset e Brown · Hebreus 2:4** · tema: dons
   > Em grego, “variados poderes (miraculosos)” ({{2Co.12.12}}), concedidos aos apóstolos depois da ascensão.
   _Motivo:_ o autor liga os poderes miraculosos aos apóstolos
@@ -1249,6 +925,33 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Hebreus 2:18** · tema: tipologia
   > Ele é o Salomão antitípico
   _Motivo:_ Salomão como tipo de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 3:5** · tema: tipologia
+  > Para que ele, nas suas instituições típicas, desse a Israel “testemunho das coisas” do evangelho
+  _Motivo:_ as instituições mosaicas como tipos do evangelho
+- **Jamieson, Fausset e Brown · Hebreus 3:6** · tema: perda da salvação
+  > devemos reter as nossas esperanças com tal firmeza que já nos regozijemos
+  _Motivo:_ condição de reter firme a esperança para ser casa de Deus
+- **Jamieson, Fausset e Brown · Hebreus 3:7** · tema: perda da salvação
+  > a que não percam, pela incredulidade, a participação na casa espiritual
+  _Motivo:_ o autor afirma que é possível perder pela incredulidade a participação na casa de Deus
+- **Jamieson, Fausset e Brown · Hebreus 3:8** · tema: predestinação
+  > Esta expressão só aqui é usada a respeito de um ato do próprio homem; geralmente, de um ato de Deus ({{Rom.9.18}}).
+  _Motivo:_ o endurecimento apresentado geralmente como ato de Deus
+- **Jamieson, Fausset e Brown · Hebreus 3:9** · tema: escatologia
+  > A lição que se pretende insinuar aos cristãos hebreus é que o “hoje” deles havia de durar somente entre a primeira pregação do evangelho e a iminente destruição de Jerusalém, a saber, QUARENTA ANOS
+  _Motivo:_ o autor liga os quarenta anos do deserto ao período até a destruição de Jerusalém
+- **Jamieson, Fausset e Brown · Hebreus 3:11** · tema: escatologia
+  > o repouso prometido aos que creem, na sua plena bem-aventurança, era, e ainda é, futuro
+  _Motivo:_ o repouso prometido entendido como futuro, ligado à herança da terra
+- **Jamieson, Fausset e Brown · Hebreus 3:12** · tema: perda da salvação
+  > Deus castiga tais apóstatas na mesma moeda: ele se aparta deles — a pior das desgraças.
+  _Motivo:_ o autor trata da apostasia e do castigo dos que se apartam de Deus
+- **Jamieson, Fausset e Brown · Hebreus 3:12** · tema: perda da salvação
+  > Apostatar de Cristo é apostatar do Deus vivo ({{Heb.2.3}}).
+  _Motivo:_ advertência sobre apostasia
+- **Jamieson, Fausset e Brown · Hebreus 3:15** · tema: perda da salvação
+  > considerando {{Heb.3.15}} como prova de que temos de “reter… a confiança… até ao fim” para sermos “participantes de Cristo”
+  _Motivo:_ perseverar até o fim como condição para ser participante de Cristo
 - **Jamieson, Fausset e Brown · Hebreus 4:1** · tema: tipologia
   > O descanso celestial de Deus, do qual Canaã é o tipo.
   _Motivo:_ Canaã como tipo do descanso celestial
@@ -1279,6 +982,42 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Hebreus 5:7** · tema: cristologia
   > O cálice da morte do qual orou para ser livre não era a morte corporal, mas a espiritual, isto é, a separação (temporária) da sua alma humana da luz do rosto de Deus.
   _Motivo:_ o autor interpreta o temor de Cristo como “morte espiritual”, separação temporária do Pai
+- **Jamieson, Fausset e Brown · Hebreus 6:2** · tema: batismo
+  > Emparelhada com a “imposição das mãos”, visto que esta se seguia ao batismo cristão, e corresponde ao rito da confirmação nas igrejas episcopais.
+  _Motivo:_ o autor liga a imposição das mãos ao batismo e ao rito da confirmação, com o dom do Espírito Santo
+- **Jamieson, Fausset e Brown · Hebreus 6:4** · tema: batismo
+  > Iluminados de uma vez por todas pela palavra de Deus ensinada em ligação com o “batismo”
+  _Motivo:_ o autor associa a iluminação ao batismo
+- **Jamieson, Fausset e Brown · Hebreus 6:4** · tema: dons
+  > a qual era então geralmente acompanhada da comunicação do Espírito Santo em dons miraculosos.
+  _Motivo:_ o autor situa os dons miraculosos do Espírito “então”, na imposição das mãos após o batismo
+- **Jamieson, Fausset e Brown · Hebreus 6:5** · tema: dons
+  > Os poderes deste novo mundo espiritual, em parte exibidos naquele tempo em milagres exteriores, e que então, como agora, consistem especialmente nas influências vivificadoras interiores do Espírito
+  _Motivo:_ o autor sugere que os milagres exteriores eram próprios daquele tempo
+- **Jamieson, Fausset e Brown · Hebreus 6:5** · tema: tipologia
+  > A promessa de Canaã a Israel, no Antigo Testamento, tipificava “a boa palavra” da promessa de Deus do descanso celestial ({{Heb.4.1-16}}).
+  _Motivo:_ Canaã como figura do descanso celestial
+- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: predestinação/eleição
+  > mas certamente não que sejam “os eleitos”, pois estes nunca podem cair, sendo escolhidos para a vida eterna ({{Jhn.10.28}}).
+  _Motivo:_ o autor afirma que os eleitos nunca podem cair (perseverança garantida)
+- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: perda da salvação
+  > Os eleitos permanecem em Cristo, ouvem e obedecem continuamente à sua voz, e não caem.
+  _Motivo:_ perseverança garantida dos eleitos
+- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: perda da salvação
+  > Tal pessoa nunca foi verdadeiramente um discípulo de Cristo guiado pelo Espírito ({{Rom.8.14-17}}).
+  _Motivo:_ o autor nega que quem cai tenha sido verdadeiro discípulo (citando Tholuck)
+- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: perda da salvação
+  > Esta passagem implica que pessoas podem ser em certo sentido “renovadas” e, contudo, cair definitivamente
+  _Motivo:_ o autor admite queda definitiva de quem foi em certo sentido renovado pelo Espírito
+- **Jamieson, Fausset e Brown · Hebreus 6:7** · tema: predestinação/eleição
+  > A chuva do céu cai tanto sobre os eleitos como sobre os apóstatas.
+  _Motivo:_ distinção entre eleitos e apóstatas
+- **Jamieson, Fausset e Brown · Hebreus 6:18** · tema: tipologia
+  > Quedes, isto é, “santo”, indica a santidade de Jesus, o nosso Refúgio.
+  _Motivo:_ as seis cidades de refúgio como figuras de Cristo
+- **Jamieson, Fausset e Brown · Hebreus 6:20** · tema: tipologia
+  > assim como o sumo sacerdote araônico entrava no Lugar Santíssimo uma vez por ano para fazer propiciação pelo povo.
+  _Motivo:_ o sumo sacerdote araônico como figura de Cristo
 - **Jamieson, Fausset e Brown · Hebreus 7:2** · tema: tipologia
   > a patriarcal foi a verdadeira precursora da de Cristo, a qual, como a de Melquisedeque, une a realeza e o sacerdócio
   _Motivo:_ o sacerdócio de Melquisedeque como figura do de Cristo
