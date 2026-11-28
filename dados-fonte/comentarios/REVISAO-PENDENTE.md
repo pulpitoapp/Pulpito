@@ -136,6 +136,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Efésios 5:27** · tema: expiação
   > supondo ingenuamente que a sua santidade está no seu fiador, porque não está neles mesmos!
   _Motivo:_ o autor rejeita a ideia de uma santidade atribuída ao crente pelo seu fiador (Cristo) sem santidade pessoal
+- **Adam Clarke · Colossenses 1:27** · tema: obra do Espírito Santo
+  > Os homens podem disputar como quiserem sobre a perfeição cristã, mas sem ela nenhuma alma jamais verá a Deus. Quem não é salvo de todo pecado aqui não pode, para sua alegria, ver a Deus no além.
+  _Motivo:_ doutrina wesleyana da perfeição cristã (salvação de todo pecado nesta vida)
+- **Adam Clarke · Colossenses 2:10** · tema: expiação
+  > Nenhuma completude imaginária do crente em Cristo, enquanto incompleto em si mesmo, é expressa ou intencionada por São Paulo. É uma doutrina ruim demais para existir nos oráculos de Deus.
+  _Motivo:_ rejeita a ideia de o crente ser completo em Cristo por imputação
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
   _Motivo:_ o autor sustenta que havia regeneração pelo Espírito também no Antigo Testamento
@@ -208,6 +214,48 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 1 Tessalonicenses 2:20** · tema: escatologia
   > então também nós podemos esperar conhecer os nossos amigos piedosos naquele mundo feliz.
   _Motivo:_ especulação sobre o reconhecimento mútuo no céu
+- **Albert Barnes · 1 Tessalonicenses 3:11** · tema: cristologia
+  > Se é assim, então é correto orar ao Senhor Jesus, ou adorá-lo.
+  _Motivo:_ o autor argumenta, a partir da oração de Paulo, que Cristo deve ser adorado e que se pode orar a ele
+- **Albert Barnes · 1 Tessalonicenses 3:12** · tema: cristologia
+  > Se é assim, então este é um pedido ao Senhor Jesus como a fonte de toda graça e bondade.
+  _Motivo:_ posição sobre a pessoa de Cristo como destinatário de oração
+- **Albert Barnes · 1 Tessalonicenses 3:13** · tema: escatologia
+  > A palavra inclui os seus anjos, que virão com ele ({{Mat.25.31}}), e todos os remidos que então o rodearão.
+  _Motivo:_ interpretação dos “santos” que vêm com Cristo na sua vinda para julgar o mundo
+- **Albert Barnes · 1 Tessalonicenses 4:3** · tema: predestinação
+  > Também era verdade que estava de acordo com a vontade ou o propósito divino que eles fossem santos, e que ele pretendia exercer tal influência que assegurasse isso
+  _Motivo:_ o autor afirma um propósito divino de assegurar a santidade dos crentes
+- **Albert Barnes · 1 Tessalonicenses 4:9** · tema: Espírito Santo
+  > O mesmo se dá com as decisões da nossa própria consciência e com a influência secreta e silenciosa do seu Espírito no nosso coração
+  _Motivo:_ o autor descreve o ensino de Deus como influência secreta do Espírito, não como revelação
+- **Albert Barnes · 1 Tessalonicenses 4:11** · tema: sábado
+  > Exige, de fato, que estejamos dispostos a suspender os nossos trabalhos ordinários na medida necessária para guardar o sábado
+  _Motivo:_ o autor apresenta a guarda do sábado como exigência da religião
+- **Albert Barnes · 1 Tessalonicenses 4:14** · tema: escatologia
+  > embora seja verdade que os seus espíritos descerão com o Salvador
+  _Motivo:_ o autor afirma que os espíritos dos santos descerão com Cristo na sua vinda
+- **Albert Barnes · 1 Tessalonicenses 4:17** · tema: escatologia
+  > um intervalo, por exemplo, como o que estaria envolvido num longo reinado pessoal do Redentor na terra
+  _Motivo:_ o autor usa a palavra “depois” para excluir um reinado milenar de Cristo na terra
+- **Albert Barnes · 1 Tessalonicenses 4:17** · tema: escatologia
+  > Pareceria por isto que o Senhor Jesus, na sua vinda, não desceria à terra, mas permaneceria a certa distância dela, no ar, onde se darão os grandes acontecimentos do juízo
+  _Motivo:_ o autor junta o arrebatamento ao juízo final, realizado no ar
+- **Albert Barnes · 1 Tessalonicenses 4:17** · tema: escatologia
+  > Será tão longo quanto for necessário para os propósitos de julgar um mundo e decidir a sorte eterna de cada indivíduo
+  _Motivo:_ o autor afirma um juízo geral no ar logo após o arrebatamento
+- **Albert Barnes · 1 Tessalonicenses 4:18** · tema: escatologia
+  > Por {{Jhn.5.28-29}}, porém, parece muito provável que eles serão ressuscitados ao mesmo tempo que os justos e subirão com eles ao lugar do juízo no ar
+  _Motivo:_ o autor afirma ressurreição simultânea de justos e ímpios (nega intervalo milenar)
+- **Albert Barnes · 1 Tessalonicenses 4:18** · tema: escatologia
+  > Não há aqui nenhuma indicação de um “reinado pessoal” de Cristo sobre a terra. Na verdade, não há nenhuma evidência de que ele voltará de modo algum à terra.
+  _Motivo:_ o autor nega o reinado milenar e a volta de Cristo à terra
+- **Albert Barnes · 1 Tessalonicenses 4:18** · tema: escatologia
+  > de que os judeus serão novamente reunidos na sua própria terra
+  _Motivo:_ o autor nega a restauração de Israel na sua terra
+- **Albert Barnes · 1 Tessalonicenses 4:18** · tema: escatologia
+  > prova conclusiva de que tudo isso é romance — esplêndido e magnífico, de fato, como um conto árabe, mas inteiramente desconhecido do apóstolo Paulo
+  _Motivo:_ o autor chama de romance a doutrina do milênio
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -676,96 +724,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · Colossenses 1:6** · tema: ofensivo
-  > Que aquele povo em trevas o receba e ande na luz do Senhor!
-  _Motivo:_ refere-se ao povo chinês como “povo em trevas”
-- **Adam Clarke · Colossenses 1:12** · tema: tipologia
-  > Isto era um tipo do reino de Deus, no qual porções de felicidade eterna são distribuídas aos verdadeiros israelitas; àqueles que têm a circuncisão do coração pelo Espírito, cujo louvor vem de Deus e não dos homens.
-  _Motivo:_ a divisão de Canaã por sorte como tipo do reino de Deus
-- **Adam Clarke · Colossenses 1:15** · tema: cristologia
-  > ele está, como homem, à frente de toda a criação de Deus; nem pode, com alguma propriedade, ser considerado criatura, tendo ele mesmo criado todas as coisas e existido antes que qualquer coisa fosse feita.
-  _Motivo:_ aplica “primogênito” à natureza humana de Cristo (Clarke costuma negar a filiação eterna do Filho)
-- **Adam Clarke · Colossenses 1:18** · tema: cristologia
-  > agora ele passa a falar da sua natureza humana e a mostrar quão altamente ela é exaltada acima de todas as coisas criadas
-  _Motivo:_ distingue os versículos sobre a natureza divina e a humana de Cristo
-- **Adam Clarke · Colossenses 1:20** · tema: predestinação/eleição
-  > aprendemos por esta circunstância, bem como por muitas outras, que o seu propósito era salvar toda a raça humana.
-  _Motivo:_ afirma o propósito universal de salvação (contra a eleição limitada)
-- **Adam Clarke · Colossenses 1:22** · tema: obra do Espírito Santo
-  > Tendo-vos enchido do seu Espírito e escrito a sua lei nos vossos corações, de modo que o seu amor, derramado nos vossos corações, se torna o princípio e o motivo de toda ação.
-  _Motivo:_ obra santificadora do Espírito no crente
-- **Adam Clarke · Colossenses 1:23** · tema: perda da salvação
-  > Assim será se vós, que já crestes em Cristo Jesus, permanecerdes nessa fé, fundados no conhecimento e no amor de Deus, e firmes: tornados sólidos e perseverantemente constantes nesse estado de salvação.
-  _Motivo:_ a apresentação final depende de o crente permanecer na fé
-- **Adam Clarke · Colossenses 1:23** · tema: predestinação/eleição
-  > E, como ninguém fora excluído das ofertas de misericórdia, e Jesus Cristo provara a morte por todos os homens
-  _Motivo:_ expiação universal e oferta da salvação a todos
-- **Adam Clarke · Colossenses 1:27** · tema: obra do Espírito Santo
-  > Os homens podem disputar como quiserem sobre a perfeição cristã, mas sem ela nenhuma alma jamais verá a Deus. Quem não é salvo de todo pecado aqui não pode, para sua alegria, ver a Deus no além.
-  _Motivo:_ doutrina wesleyana da perfeição cristã (salvação de todo pecado nesta vida)
-- **Adam Clarke · Colossenses 1:27** · tema: predestinação/eleição
-  > Os apóstolos nunca restringiam as ofertas de salvação; faziam-nas francamente a todos, crendo que era vontade de Deus que todos cressem e fossem salvos
-  _Motivo:_ vontade salvífica universal
-- **Adam Clarke · Colossenses 2:8** · tema: ofensivo
-  > Excetuados os escritores inspirados, os judeus sempre foram os raciocinadores mais pueris, absurdos e ridículos do mundo.
-  _Motivo:_ generalização depreciativa contra os judeus
-- **Adam Clarke · Colossenses 2:10** · tema: expiação
-  > Nenhuma completude imaginária do crente em Cristo, enquanto incompleto em si mesmo, é expressa ou intencionada por São Paulo. É uma doutrina ruim demais para existir nos oráculos de Deus.
-  _Motivo:_ rejeita a ideia de o crente ser completo em Cristo por imputação
-- **Adam Clarke · Colossenses 2:11** · tema: obra do Espírito Santo
-  > Mas pela circuncisão de Cristo pode-se entender a operação da sua graça e do seu Espírito; a lei exigia a circuncisão da carne, o Evangelho de Cristo exigia a circuncisão do coração.
-  _Motivo:_ circuncisão espiritual como obra do Espírito
-- **Adam Clarke · Colossenses 2:12** · tema: batismo
-  > Alusão às imersões praticadas no caso dos adultos, em que a pessoa parecia ser sepultada debaixo da água, como Cristo foi sepultado no coração da terra.
-  _Motivo:_ posição sobre o modo do batismo (imersão de adultos)
-- **Adam Clarke · Colossenses 2:12** · tema: predestinação/eleição
-  > Crer é ato da alma; mas a graça ou o poder de crer vem do próprio Deus.
-  _Motivo:_ relação entre a graça de Deus e o ato humano de crer
-- **Adam Clarke · Colossenses 2:15** · tema: ofensivo
-  > assim como a propagação do protestantismo, que era o cristianismo revivido, destruiu, onde quer que apareceu, a falsa doutrina e o domínio do papa de Roma.
-  _Motivo:_ polêmica contra o papado/católicos
-- **Adam Clarke · Colossenses 2:16** · tema: sábado
-  > Já mostrei em outro lugar que “Lembra-te do dia do sábado, para o santificar” é um mandamento de obrigação perpétua, e nunca pode ser suprimido senão pelo término final do tempo.
-  _Motivo:_ afirma a obrigação perpétua do sábado
-- **Adam Clarke · Colossenses 2:16** · tema: tipologia
-  > Como é um tipo daquele repouso que resta para o povo de Deus, de uma eternidade de bem-aventurança, deve continuar em pleno vigor até que essa eternidade chegue; pois nenhum tipo jamais cessa até que venha o antítipo.
-  _Motivo:_ sábado como tipo do repouso eterno, usado para defender a sua vigência
-- **Adam Clarke · Colossenses 2:17** · tema: tipologia
-  > Todas estas coisas eram tipos e deviam continuar em vigor até que viesse o Cristo, a quem representavam
-  _Motivo:_ ordenanças da lei como tipos de Cristo
-- **Adam Clarke · Colossenses 2:23** · tema: sábado
-  > Deus prescreve a coisa e deixa ao homem, exceto no caso do sábado, designar o tempo e o lugar
-  _Motivo:_ afirma que o sétimo dia foi designado por Deus para o culto
-- **Adam Clarke · Colossenses 3:11** · tema: expiação
-  > todos os seres humanos foram igualmente comprados pelo seu sangue
-  _Motivo:_ o autor afirma a redenção universal (Cristo morreu por todos)
-- **Adam Clarke · Colossenses 3:12** · tema: predestinação/eleição
-  > ele os chama eleitos ou escolhidos de Deus
-  _Motivo:_ o autor interpreta a eleição como escolha coletiva dos gentios para os privilégios do povo de Deus
-- **Adam Clarke · Colossenses 3:13** · tema: expiação
-  > O qual não exigiu nenhuma satisfação e nada buscou em vós senão o coração quebrantado e contrito
-  _Motivo:_ a frase pode ser lida como negação de que o perdão se baseia na satisfação feita por Cristo
-- **Adam Clarke · Colossenses 3:15** · tema: perda da salvação
-  > Quando um homem perde a sua paz, é uma prova terrível de que perdeu alguma outra coisa: de que cedeu ao mal e entristeceu o Espírito de Deus.
-  _Motivo:_ o autor liga a perda da paz ao desvio e ao entristecimento do Espírito
-- **Adam Clarke · Colossenses 3:16** · tema: ofensivo
-  > um amontoado de sons sem significado, associado a feixes de repetições sem sentido e muitas vezes ridículas, que ao mesmo tempo depravam e desonram a Igreja de Cristo
-  _Motivo:_ crítica forte ao canto e à música instrumental nas congregações
-- **Adam Clarke · Colossenses 3:17** · tema: religioes
-  > Nenhum povo no universo se apega mais estritamente à letra deste conselho do que os maometanos
-  _Motivo:_ o autor usa o costume islâmico (Bismillah) como ilustração
-- **Adam Clarke · Colossenses 4:3** · tema: predestinação/eleição
-  > muito menos podiam suportar ouvir que estavam para ser reprovados e os gentios eleitos em seu lugar
-  _Motivo:_ o autor fala de reprovação de Israel e eleição dos gentios em seu lugar
-- **Adam Clarke · Colossenses 4:5** · tema: ofensivo
-  > esta Igreja, digo, foi trazida a este padrão e provou-se pelas Escrituras que caiu da fé dos eleitos de Deus e é terrível e perigosamente corrupta
-  _Motivo:_ ataque polêmico à Igreja Católica Romana (“cercado anticristão e desumano”)
-- **Adam Clarke · Colossenses 4:11** · tema: ofensivo
-  > a pedra-chave do arco triunfal do papa de Roma é arrancada; este edifício da sua supremacia, portanto, não pode subsistir
-  _Motivo:_ polêmica contra o papado; nega que Pedro tenha estado em Roma
-- **Adam Clarke · Colossenses 4:12** · tema: obra do Espírito Santo
-  > Esta é uma persuasão tal como o Espírito de Deus, por meio do Evangelho, dá a todo homem sincero e fiel; e dela nasce a sólida felicidade do cristão genuíno.
-  _Motivo:_ o autor afirma a plena certeza dada pelo Espírito (testemunho do Espírito)
 - **Adam Clarke · 1 Tessalonicenses 1:3** · tema: obra do Espírito Santo
   > Isso é prova tão completa da perfeição cristã quanto o amor mais intenso e ardente.
   _Motivo:_ o autor apresenta a doutrina wesleyana da perfeição cristã
@@ -784,6 +742,75 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 1 Tessalonicenses 1:10** · tema: ofensivo
   > e por isso os maometanos continuam a preferir o seu Alcorão, e os hindus os seus Vedas e Shastras, à Bíblia
   _Motivo:_ menção a outras religiões e linguagem de época sobre povos
+- **Adam Clarke · 1 Tessalonicenses 2:15** · tema: ofensivo
+  > Que retrato acabado, mas justo, é este dos judeus!
+  _Motivo:_ o autor generaliza acusações duras contra os judeus como povo
+- **Adam Clarke · 1 Tessalonicenses 2:15** · tema: ofensivo
+  > era uma obstinação de malícia completamente sobre-humana; perseguiam o corpo até a morte e a alma até a condenação!
+  _Motivo:_ linguagem hostil contra os judeus
+- **Adam Clarke · 1 Tessalonicenses 2:14** · tema: ofensivo
+  > É digno de nota que, em quase todos os casos, os judeus foram os líderes de todas as perseguições contra os apóstolos e a Igreja nascente.
+  _Motivo:_ generalização sobre os judeus
+- **Adam Clarke · 1 Tessalonicenses 2:20** · tema: escatologia
+  > Com que fim Deus os preservou distintos de todos os povos da terra entre os quais peregrinam, não podemos pretender dizer; mas deve ser, sem dúvida, para um objetivo da mais alta importância.
+  _Motivo:_ o autor trata do futuro de Israel
+- **Adam Clarke · 1 Tessalonicenses 2:20** · tema: ofensivo
+  > eles continuam até hoje, monumento do desagrado de Deus
+  _Motivo:_ afirmação sobre os judeus como povo sob o desagrado de Deus
+- **Adam Clarke · 1 Tessalonicenses 3:3** · tema: perda da salvação
+  > Isto é, seja levado a apostatar do cristianismo.
+  _Motivo:_ o autor admite a possibilidade de apostasia do crente
+- **Adam Clarke · 1 Tessalonicenses 3:3** · tema: predestinação/eleição
+  > Deus não ordena nada desse tipo, mas o permite, pois fez o homem um agente livre.
+  _Motivo:_ o autor afirma o livre-arbítrio do homem
+- **Adam Clarke · 1 Tessalonicenses 3:5** · tema: perda da salvação
+  > e sabendo que a vossa apostasia era possível
+  _Motivo:_ o autor afirma que os crentes podiam apostatar
+- **Adam Clarke · 1 Tessalonicenses 3:13** · tema: escatologia
+  > Quando a tua alma deixar o teu corpo, essa será a vinda do Senhor para ti.
+  _Motivo:_ o autor aplica a vinda do Senhor à morte individual
+- **Adam Clarke · 1 Tessalonicenses 5:1** · tema: escatologia
+  > É muito provável, portanto, que o apóstolo, como nosso Senhor, junte estes dois grandes acontecimentos: a destruição de Jerusalém e o juízo final. E parece mais provável que seja principalmente do primeiro acontecimento que ele fala aqui, assim como certamente foi do segundo que tratou no fim do capítulo anterior.
+  _Motivo:_ o autor aplica “o dia do Senhor” de 1Ts 5 principalmente à destruição de Jerusalém (leitura preterista)
+- **Adam Clarke · 1 Tessalonicenses 5:3** · tema: escatologia
+  > Isto descreve, de modo muito particular, o estado do povo judeu quando os romanos vieram contra ele;
+  _Motivo:_ o autor aplica o “paz e segurança” e a repentina destruição aos judeus no ano 70, e não ao fim dos tempos
+- **Adam Clarke · 1 Tessalonicenses 5:9** · tema: predestinação/eleição
+  > portanto, eles são o povo que foi destinado para a ira; e foram assim destinados, não desde a eternidade, nem desde algum tempo indefinido ou remoto, mas desde o tempo em que rejeitaram inteiramente as ofertas de salvação que lhes fizeram Jesus Cristo e os seus apóstolos;
+  _Motivo:_ o autor nega a destinação eterna para a ira e a atribui à rejeição do evangelho pelos judeus
+- **Adam Clarke · 1 Tessalonicenses 5:9** · tema: predestinação/eleição
+  > Por essas razões, a eleição dos gentios e a reprovação dos judeus continuam até hoje.
+  _Motivo:_ o autor fala de eleição dos gentios e reprovação nacional dos judeus como situação que perdura
+- **Adam Clarke · 1 Tessalonicenses 5:9** · tema: ofensivo
+  > enquanto o remanescente dos judeus continua, em todos os lugares da sua dispersão, sendo o mesmo opositor irreconciliável e blasfemo do evangelho de Cristo.
+  _Motivo:_ generalização depreciativa sobre os judeus
+- **Adam Clarke · 1 Tessalonicenses 5:10** · tema: escatologia
+  > a respeito de os mortos em Cristo ressuscitarem primeiro, e de a última geração dos homens não morrer, mas passar por uma transformação tal que a tornará imortal.
+  _Motivo:_ o autor descreve a ressurreição dos mortos em Cristo e a transformação dos vivos na vinda do Senhor
+- **Adam Clarke · 1 Tessalonicenses 5:19** · tema: obra do Espírito Santo
+  > Ele é o Espírito de amor; por isso a ira, a malícia, a vingança ou qualquer disposição não bondosa ou não santa o extinguirá, de modo que ele retirará as suas influências; e então o coração é deixado num estado de dureza e de trevas.
+  _Motivo:_ o autor ensina que o Espírito pode ser extinto e retirar as suas influências do crente
+- **Adam Clarke · 1 Tessalonicenses 5:19** · tema: dons
+  > Não podem ser os dons miraculosos do Espírito que o apóstolo tem em vista, pois estes foram dados a poucos, e não sempre; pois nem mesmo os apóstolos podiam operar milagres quando queriam;
+  _Motivo:_ o autor afirma que os dons miraculosos foram dados a poucos e exclui-os do “não extingais o Espírito”
+- **Adam Clarke · 1 Tessalonicenses 5:20** · tema: dons
+  > Não penseis que não tendes necessidade de instrução contínua; sem ela não podeis preservar a vida cristã nem prosseguir para a perfeição.
+  _Motivo:_ o autor interpreta as “profecias” do v. 20 como pregação e instrução, e não como o dom de profecia
+- **Adam Clarke · 1 Tessalonicenses 5:21** · tema: dons
+  > Tudo o que ouvirdes nessas profecias ou pregações, examinai-o pelas palavras de Cristo
+  _Motivo:_ o autor identifica profecia com pregação
+- **Adam Clarke · 1 Tessalonicenses 5:23** · tema: obra do Espírito Santo
+  > que esse mesmo Deus vos santifique completamente; que não deixe no vosso coração mais mal do que os seus preceitos toleram de mal na vossa conduta.
+  _Motivo:_ doutrina wesleyana da santificação completa (perfeição cristã) nesta vida
+- **Adam Clarke · 1 Tessalonicenses 5:23** · tema: obra do Espírito Santo
+  > E assim aprendemos que a santificação não deve acontecer na morte, no momento da morte nem depois da morte.
+  _Motivo:_ o autor afirma a santificação inteira do homem antes da morte
+- **Adam Clarke · 1 Tessalonicenses 5:28** · tema: escatologia
+  > esse mistério que foi o grande agente nas mãos do Mistério, a Grande Babilônia, para manter o povo nas trevas, a fim de que as pretensões não autorizadas e perversas dessa mãe das abominações da terra não fossem postas à prova, mas ela pudesse continuar a usar a sua coroa, assentar-se sobre a sua besta escarlate e sujeitar o mundo cristão ao seu império.
+  _Motivo:_ o autor identifica a Igreja Romana com a Babilônia do Apocalipse e o mistério da iniquidade de 2Ts 2
+- **Adam Clarke · 1 Tessalonicenses 5:28** · tema: ofensivo
+  > Não foi essa deplorável ignorância que levou reis e imperadores a pôr o pescoço, literalmente, debaixo dos pés desse poder usurpado e anticristão?
+  _Motivo:_ ataque polêmico à Igreja Católica Romana, chamada “poder usurpado e anticristão”
 - **Jamieson, Fausset e Brown · Colossenses 1:12** · tema: obra do Espírito Santo
   > Não é principalmente a obra do Espírito que aqui se tem em vista, como muitas vezes se usa o texto, mas a obra do Pai, ao nos pôr por adoção, uma vez por todas, numa nova posição, a saber, a de filhos.
   _Motivo:_ distingue a idoneidade judicial (obra do Pai) da santificação progressiva pelo Espírito
