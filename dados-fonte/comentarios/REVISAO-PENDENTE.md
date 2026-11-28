@@ -148,6 +148,9 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Colossenses 2:10** · tema: expiação
   > Nenhuma completude imaginária do crente em Cristo, enquanto incompleto em si mesmo, é expressa ou intencionada por São Paulo. É uma doutrina ruim demais para existir nos oráculos de Deus.
   _Motivo:_ rejeita a ideia de o crente ser completo em Cristo por imputação
+- **Adam Clarke · Tito 3:7** · tema: expiação
+  > pois o termo “justificação” deve ser tomado aqui como abrangendo toda a obra da graça de Cristo no coração, a fim de prepará-lo para a glória eterna.
+  _Motivo:_ o autor define justificação como obra interior da graça, não como justiça atribuída
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
   _Motivo:_ o autor sustenta que havia regeneração pelo Espírito também no Antigo Testamento
@@ -160,6 +163,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
+- **Albert Barnes · Filemom 1:18** · tema: expiação
+  > O Salvador assumiu voluntariamente o lugar do homem, e Deus assim o considerou ou reputou. Ele não o teve por culpado ou repreensível no caso; mas, como ele tomara voluntariamente o lugar do pecador, foi tratado como se tivesse sido pecador.
+  _Motivo:_ o autor descreve a obra substitutiva de Cristo como ser “tratado como se fosse pecador”, dentro da sua doutrina da imputação (linha da “Nova Escola”)
+- **Albert Barnes · Filemom 1:18** · tema: expiação
+  > Ele nunca considera culpados os que não são culpados, nem merecedores de castigo os que não o merecem; nem pune a um pelo que outro fez.
+  _Motivo:_ o autor nega a imputação do pecado de Adão à posteridade e afirma que Deus nunca pune um pelo que outro fez; a frase pode ser lida como contrária à substituição penal
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -628,87 +637,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · Tito 1:0** · tema: ofensivo
-  > Isso era costume entre os legisladores antigos que tinham de lidar com um povo ignorante e rude, e tem sido praticado desde os dias de Minos até os de Maomé.
-  _Motivo:_ o autor equipara Maomé a legisladores que fingiam receber leis de um deus
-- **Adam Clarke · Tito 1:0** · tema: ofensivo
-  > mas, embora os execráveis turcos professem conceder aos cristãos o livre exercício da sua religião, não lhes permitem reparar as suas igrejas.
-  _Motivo:_ expressão ofensiva contra os turcos
-- **Adam Clarke · Tito 1:0** · tema: ofensivo
-  > Não é estranho que as potências marítimas da Europa não tenham expulsado esses opressores do gênero humano desta e de cada palmo de terra cristã que usurparam pela traição e pela violência, e que continuam a governar com despotismo e crueldade?
-  _Motivo:_ o autor ataca os turcos e defende sua expulsão pela força
-- **Adam Clarke · Tito 1:1** · tema: predestinação
-  > Os cristãos, que agora haviam sido escolhidos no lugar dos judeus, os quais, por sua obstinada rejeição do Messias, foram reprovados, isto é, lançados fora do favor divino.
-  _Motivo:_ o autor interpreta a eleição como coletiva (cristãos no lugar dos judeus) e fala da reprovação dos judeus
-- **Adam Clarke · Tito 1:2** · tema: predestinação
-  > Já vimos muitas vezes que a expressão “a fundação do mundo” significa a economia judaica, e “antes da fundação do mundo”, os tempos anteriores à entrega da lei.
-  _Motivo:_ o autor reinterpreta “antes da fundação do mundo” como o tempo anterior à lei de Moisés
-- **Adam Clarke · Tito 1:3** · tema: cristologia
-  > esta é mais uma prova de que São Paulo cria que Jesus Cristo é Deus.
-  _Motivo:_ o autor afirma a divindade de Cristo a partir da expressão “Deus, nosso Salvador”
-- **Adam Clarke · Tito 1:15** · tema: perda da salvação
-  > Na sua consciência, e incrédulos, απιστοις, infiéis tanto à graça oferecida como à recebida, nada é puro — não têm parte em Cristo, e a ira de Deus permanece sobre eles.
-  _Motivo:_ o autor admite que se pode ser infiel à graça já recebida
-- **Adam Clarke · Tito 1:16** · tema: ofensivo
-  > Por isso se tornaram orgulhosos, sem caridade e intolerantes; e nessa disposição continuam até o dia de hoje.
-  _Motivo:_ generalização negativa sobre os judeus até hoje
-- **Adam Clarke · Tito 1:16** · tema: ofensivo
-  > Características notavelmente aplicáveis aos judeus através de todas as suas gerações.
-  _Motivo:_ generalização negativa sobre os judeus de todas as gerações
-- **Adam Clarke · Tito 1:16** · tema: obra do Espírito Santo
-  > mas nenhuma erudição humana, nenhuma nomeação eclesiástica, nenhum modo de ordenação, seja papista, episcopal, protestante ou presbiteriano, jamais pode suprir a unção divina, sem a qual ele nunca poderá converter e edificar as almas dos homens.
-  _Motivo:_ o autor afirma que só a unção divina, e não a ordenação, habilita o ministro
-- **Adam Clarke · Tito 2:10** · tema: ofensivo
-  > Era necessário, portanto, que o apóstolo fosse tão minucioso nas suas instruções aos servos, pois eles eram em geral ladrões quase por profissão.
-  _Motivo:_ generalização depreciativa sobre os servos/escravos
-- **Adam Clarke · Tito 2:11** · tema: predestinação
-  > Das influências deste Sol espiritual nenhuma alma é reprovada, assim como não o é das influências do sol natural.
-  _Motivo:_ o autor nega a reprovação e afirma a graça oferecida a todos; só se privam os que fecham os olhos voluntariamente
-- **Adam Clarke · Tito 2:11** · tema: escatologia
-  > e, quando os judeus forem trazidos com a plenitude dos gentios, então, e só então, poderemos dizer que a grande revolução do importante Ano do Sol da justiça está completa.
-  _Motivo:_ o autor afirma a futura conversão dos judeus com a plenitude dos gentios
-- **Adam Clarke · Tito 2:11** · tema: escatologia
-  > A vasta revolução parece estar quase completa, e o mundo inteiro está prestes a ser cheio da luz e da glória de Deus.
-  _Motivo:_ expectativa otimista de evangelização mundial iminente
-- **Adam Clarke · Tito 2:11** · tema: religioes
-  > Um poeta pagão, aparentemente sob a inspiração de Deus (pois Deus tem as suas testemunhas em toda parte), fala desses tempos gloriosos em palavras e versos que nada senão o Espírito de Deus pode igualar.
-  _Motivo:_ o autor atribui inspiração divina a Virgílio e usa sua égloga como ilustração profética
-- **Adam Clarke · Tito 2:13** · tema: escatologia
-  > A bem-aventurada esperança refere-se simplesmente à glorificação eterna em geral; o aparecimento glorioso, à ressurreição do corpo;
-  _Motivo:_ o autor distingue a esperança e o aparecimento, ligando este à ressurreição do corpo
-- **Adam Clarke · Tito 2:15** · tema: cristologia
-  > Aquele que é o grande Deus, mais alto do que o altíssimo, é o nosso Salvador; aquele que é o nosso Salvador é o grande Deus; ora, Jesus Cristo é o nosso Salvador, e aqui se declara que Jesus Cristo é o grande Deus.
-  _Motivo:_ o autor afirma a divindade de Cristo a partir de Tito 2:13
-- **Adam Clarke · Tito 2:15** · tema: predestinação
-  > A graça salvadora deste grande Deus resplandeceu sobre todo homem; ninguém foi preterido, ninguém foi deixado sem a sua influência, ninguém está sem a primeira oferta da vida eterna e uma suficiência de graça para habilitá-lo para esse estado.
-  _Motivo:_ o autor afirma a graça suficiente oferecida a todos, contra a preterição
-- **Adam Clarke · Tito 3:1** · tema: ofensivo
-  > Para um conselho como o que aqui se dá, o conhecido caráter dos cretenses é razão suficiente: “Eram sempre mentirosos, feras ferozes e glutões preguiçosos.”
-  _Motivo:_ o autor aplica aos cretenses como povo o caráter de mentirosos, feras e glutões
-- **Adam Clarke · Tito 3:9** · tema: ofensivo
-  > Por que os africanos têm os pés largos?
-  _Motivo:_ citação de questões rabínicas com estereótipos sobre povos (babilônios, africanos)
-- **Adam Clarke · Tito 3:14** · tema: ofensivo
-  > que eram, por natureza e por prática, glutões preguiçosos.
-  _Motivo:_ o autor qualifica os cretenses como povo de glutões preguiçosos por natureza
-- **Adam Clarke · Tito 3:5** · tema: batismo
-  > O batismo é apenas um sinal e, portanto, nunca deve ser separado da coisa significada; mas é um rito ordenado pelo próprio Deus e, portanto, a coisa significada nunca deve ser esperada sem ele.
-  _Motivo:_ o autor interpreta a lavagem da regeneração como o batismo com água e o põe como condição ordinária da graça
-- **Adam Clarke · Tito 3:5** · tema: batismo
-  > O batismo nada muda; a graça significada por ele é que limpa e purifica. Os que pensam que o batismo é a regeneração não conhecem as Escrituras nem o poder de Deus; portanto, erram grandemente.
-  _Motivo:_ o autor nega a regeneração batismal
-- **Adam Clarke · Tito 3:5** · tema: obra do Espírito Santo
-  > Pela renovação do Espírito Santo devemos entender não apenas a profissão de estar obrigado a viver uma vida nova, mas a graça que renova o coração e nos capacita a viver assim; de modo que aqui se têm em vista as influências renovadoras.
-  _Motivo:_ o autor define a renovação do Espírito Santo como graça que renova o coração
-- **Adam Clarke · Tito 3:6** · tema: batismo
-  > O qual ele derramou sobre nós, assim como a água era derramada sobre eles no batismo, ao qual há aqui uma alusão manifesta; mas, como esta às vezes era apenas aspergida sobre a pessoa, o dom celestial foi derramado não em gotas, mas πλουσιως, ricamente, em grande abundância.
-  _Motivo:_ o autor relaciona o derramamento do Espírito ao modo do batismo com água (derramamento/aspersão)
-- **Adam Clarke · Tito 3:6** · tema: batismo
-  > O batismo nada é em si mesmo; e não teria havido derramamento do Espírito Santo se não houvesse um Cristo que salva e faz expiação.
-  _Motivo:_ o autor afirma que o batismo nada é em si mesmo
-- **Adam Clarke · Tito 3:7** · tema: expiação
-  > pois o termo “justificação” deve ser tomado aqui como abrangendo toda a obra da graça de Cristo no coração, a fim de prepará-lo para a glória eterna.
-  _Motivo:_ o autor define justificação como obra interior da graça, não como justiça atribuída
 - **Jamieson, Fausset e Brown · 2 Timóteo 1:3** · tema: escatologia
   > quando o aceitarem, o coração dos filhos estará apenas voltando à fé de seus pais
   _Motivo:_ o autor prevê a futura conversão dos judeus a Cristo (Israel)
