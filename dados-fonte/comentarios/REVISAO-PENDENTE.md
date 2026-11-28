@@ -67,6 +67,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Colossenses 1:22** · tema: expiação
   > A lei não os acusará, pois a morte do seu Redentor fez tanto para honrá-la quanto o teria feito o castigo deles mesmos;
   _Motivo:_ mesma visão governamental da expiação
+- **Albert Barnes · 1 Timóteo 5:10** · tema: sacramentos
+  > Não há a mínima prova de que ele se refira a isto como um rito religioso, ou ordenança, mais do que se refere ao ato de criar filhos como rito religioso.
+  _Motivo:_ o autor nega que o lava-pés seja ordenança religiosa
+- **Albert Barnes · 1 Timóteo 5:21** · tema: escatologia
+  > Ninguém pode provar que os anjos, e os espíritos dos santos que partiram, não são testemunhas do que fazemos.
+  _Motivo:_ o autor admite que os espíritos dos mortos observam os vivos
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
   _Motivo:_ especulação sobre a salvação final de Esaú
@@ -154,123 +160,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · 1 Timóteo 1:0** · tema: inspiração
-  > Não penso que isto deva ser entendido como uma predição inspirada, que afirmasse com certeza absoluta que ele nunca mais os veria, mas antes que ele exprimia o seu receio de que assim fosse, pelas circunstâncias então existentes ({{Act.20.22-23}}).
-  _Motivo:_ o autor afirma que a palavra de Paulo em Atos 20:25 não foi predição inspirada
-- **Albert Barnes · 1 Timóteo 1:0** · tema: obra do Espírito Santo
-  > foi preeminentemente onde Deus derramou o seu Espírito em copiosa medida sobre os que ocupavam o sagrado ofício
-  _Motivo:_ afirmação sobre o derramamento do Espírito sobre o ministério
-- **Albert Barnes · 1 Timóteo 1:6** · tema: perda da salvação
-  > Não significa que eles alguma vez tivessem tido aquilo de que se diz que se desviaram — pois não se segue que um homem que erra um alvo alguma vez o tenha acertado —, mas apenas que eles falharam quanto às coisas referidas e se voltaram para palavras vãs.
-  _Motivo:_ o autor nega que os que se desviaram tivessem antes possuído a fé verdadeira
-- **Albert Barnes · 1 Timóteo 1:12** · tema: obra do Espírito Santo
-  > é por ter sido de tal modo dirigido pelo Espírito e pela providência de Deus que foi posto no ministério
-  _Motivo:_ o chamado ao ministério como direção do Espírito
-- **Albert Barnes · 1 Timóteo 1:12** · tema: dons
-  > Não é necessário supor aqui, como muitos fizeram, que ele se refere a um poder miraculoso que lhe foi conferido
-  _Motivo:_ o autor afasta a referência a poder miraculoso no ministério de Paulo
-- **Albert Barnes · 1 Timóteo 1:15** · tema: predestinação
-  > (2.) Porque Cristo morreu por todos. Se ele tivesse morrido somente por uma parte da raça humana, e pudesse salvar somente uma parte, não se poderia dizer com nenhuma propriedade que a doutrina era digna da aceitação de “todos”.
-  _Motivo:_ o autor defende a expiação universal contra a expiação limitada
-- **Albert Barnes · 1 Timóteo 1:18** · tema: dons
-  > Não é absolutamente necessário supor que essas predições, referidas pela palavra profecias, fossem inspiradas, pois a palavra pode ser usada num sentido popular, como muitas vezes o é hoje.
-  _Motivo:_ o autor sugere que as profecias sobre Timóteo podem não ter sido inspiradas, só prognósticos humanos
-- **Albert Barnes · 1 Timóteo 1:18** · tema: dons
-  > Como havia, porém, profetas na igreja cristã ({{Act.11.27}}; {{1Co.14.32}}), e como é possível que em alguns casos eles fossem inspirados para predizer acontecimentos futuros
-  _Motivo:_ posição hesitante sobre o dom de profecia na igreja primitiva
-- **Albert Barnes · 1 Timóteo 1:19** · tema: perda da salvação
-  > Há uma destruição total da fé — como um navio que bate numa rocha e afunda fica inteiramente arruinado.
-  _Motivo:_ naufrágio na fé: possibilidade de perder a fé
-- **Albert Barnes · 1 Timóteo 1:20** · tema: dons
-  > O significado aqui é que Paulo os excomungou, e não improvavelmente trouxe sobre eles, entregando-os a Satanás, algumas enfermidades físicas, para que fossem corrigidos.
-  _Motivo:_ interpretação da entrega a Satanás como enfermidade física infligida pelo apóstolo
-- **Albert Barnes · 1 Timóteo 2:4** · tema: predestinação
-  > A palavra “quer” não pode ser tomada aqui em sentido absoluto, denotando um decreto como aquele pelo qual ele quis a criação do mundo, pois então isso certamente se cumpriria.
-  _Motivo:_ posição sobre a vontade de Deus e a eleição: Deus deseja a salvação de todos, sem decreto absoluto; a culpa de não ser salvo é do homem
-- **Albert Barnes · 1 Timóteo 2:4** · tema: predestinação
-  > Esta passagem não pode significar, como muitos supuseram, que Deus quer que toda espécie de homens seja salva, ou que alguns pecadores de toda posição e classe possam ser salvos, porque:
-  _Motivo:_ rejeita a leitura calvinista restritiva de “todos os homens” e defende provisão universal da salvação
-- **Albert Barnes · 1 Timóteo 2:5** · tema: ofensivo
-  > Pode-se acrescentar também que a doutrina dos papistas, de que os santos ou a Virgem Maria podem agir como mediadores para nos obter bênçãos, é falsa.
-  _Motivo:_ usa o termo pejorativo “papistas” e chama de idolatria a oração aos santos
-- **Albert Barnes · 1 Timóteo 2:14** · tema: ofensivo
-  > Mostrara uma prontidão em ceder à tentação, uma fraqueza de resistência, uma flexibilidade de caráter que mostravam que ela não estava adaptada à posição de chefia, e que tornavam próprio que ela ocupasse para sempre depois uma situação subordinada.
-  _Motivo:_ generalização sobre a mulher como mais fraca diante da tentação
-- **Albert Barnes · 1 Timóteo 2:14** · tema: ofensivo
-  > Está sem dúvida implícito aqui que o homem, em geral, tem um poder de resistir a certas espécies de tentação superior ao que a mulher possui, e que por isso a chefia lhe pertence propriamente.
-  _Motivo:_ afirma inferioridade geral da mulher diante da tentação
-- **Albert Barnes · 1 Timóteo 2:15** · tema: tipologia
-  > As objeções a esta interpretação, porém, embora ela seja sustentada por nomes muito respeitáveis, parecem-me insuperáveis.
-  _Motivo:_ rejeita a leitura que liga “dar à luz” ao nascimento do Messias prometido em Gn 3:15
-- **Albert Barnes · 1 Timóteo 2:15** · tema: perda da salvação
-  > O objetivo do apóstolo é evidentemente mostrar que a mulher tem de permanecer no fiel serviço de Deus se quiser ser salva — doutrina sobre a qual se insiste em toda parte no Novo Testamento com referência a todas as pessoas.
-  _Motivo:_ afirma a necessidade de perseverar para ser salvo
-- **Albert Barnes · 1 Timóteo 3:1** · tema: obra do Espírito Santo
-  > Sem dúvida, o Senhor, pelo seu Espírito, muitas vezes desperta um desejo ardente e irreprimível de pregar o evangelho
-  _Motivo:_ o autor trata o desejo de pregar despertado pelo Espírito como evidência de chamado ao ministério
-- **Albert Barnes · 1 Timóteo 3:2** · tema: ofensivo
-  > as ideias dos papistas a respeito do celibato do clero estão em oposição direta à Bíblia.
-  _Motivo:_ termos depreciativos (“papistas”, “romanista”) para católicos
-- **Albert Barnes · 1 Timóteo 3:5** · tema: religioes
-  > Confúcio, citado por Doddridge, tem um pensamento notavelmente semelhante ao que temos diante de nós
-  _Motivo:_ uso de Confúcio como ilustração
-- **Albert Barnes · 1 Timóteo 3:16** · tema: inspiração
-  > Ao mesmo tempo, porém, a evidência não é tão clara que possa ser devidamente usada num argumento.
-  _Motivo:_ discussão de variante textual (“Deus” × “o qual”); o autor diz que a leitura não serve como argumento para a divindade de Cristo
-- **Albert Barnes · 1 Timóteo 3:16** · tema: obra do Espírito Santo
-  > a descida do Espírito Santo no dia de Pentecostes, e a sua ação na conversão de cada pecador, provam a mesma coisa
-  _Motivo:_ posição sobre a obra do Espírito Santo (Pentecostes e conversão)
-- **Albert Barnes · 1 Timóteo 3:16** · tema: predestinação/eleição
-  > crente somente quando é feito tal pela graça.
-  _Motivo:_ afirma que ninguém tem germe de fé e só crê quando feito crente pela graça; conferir se sugere graça irresistível
-- **Albert Barnes · 1 Timóteo 4:1** · tema: perda da salvação
-  > Não significa que, como indivíduos, eles teriam sido verdadeiros cristãos; mas que haveria um afastamento das grandes doutrinas que constituem a fé cristã.
-  _Motivo:_ o autor nega que os apóstatas tenham sido verdadeiros cristãos, posição ligada à perseverança garantida
-- **Albert Barnes · 1 Timóteo 4:1** · tema: escatologia
-  > Não pode haver dúvida, portanto, de que o Espírito Santo pretendeu designar aquela igreja apóstata.
-  _Motivo:_ o autor identifica a apostasia profetizada dos últimos tempos com a Igreja Católica Romana
-- **Albert Barnes · 1 Timóteo 4:1** · tema: dons
-  > E que este poder não devia morrer com os apóstolos, nem cessar depois da era apostólica, aprendemo-lo pela prática perpétua da igreja e pela experiência de todas as épocas.
-  _Motivo:_ o autor cita, como característica da apostasia, a crença de que o poder sobre os demônios não cessou com os apóstolos
-- **Albert Barnes · 1 Timóteo 4:2** · tema: escatologia
-  > Quanto à primeira, não pode haver dúvida entre os protestantes da sua aplicabilidade à comunhão papal.
-  _Motivo:_ aplicação da profecia da apostasia ao clero católico, com acusações generalizadas de fraude e hipocrisia
-- **Albert Barnes · 1 Timóteo 4:3** · tema: escatologia
-  > Tal é a religião católica romana!
-  _Motivo:_ o autor aplica a profecia sobre a proibição de alimentos ao papado, em tom polêmico
-- **Albert Barnes · 1 Timóteo 4:10** · tema: predestinação
-  > isto é, ele não restringiu a oferta da salvação a nenhuma classe de homens; não limitou a expiação a uma parte da raça humana; e efetivamente salva todos os que estão dispostos a ser salvos por ele.
-  _Motivo:_ o autor afirma a expiação ilimitada e a salvação condicionada à disposição do homem
-- **Albert Barnes · 1 Timóteo 4:14** · tema: dons
-  > Não devemos supor, portanto, que houvesse alguma influência misteriosa — algum fluido — transmitida pelo ato da ordenação, ou que esse ato comunicasse algum grau adicional de santidade.
-  _Motivo:_ o autor interpreta o dom de Timóteo como a qualificação para o ministério e nega qualquer graça transmitida pela imposição de mãos
-- **Albert Barnes · 1 Timóteo 4:14** · tema: sacramentos
-  > A passagem, portanto, é prova completa de que, numa das mais importantes ordenações mencionadas no Novo Testamento, ela foi realizada por uma associação de homens, e não por um prelado; e, portanto, de que este era o modo primitivo de ordenação.
-  _Motivo:_ o autor defende a ordenação presbiteriana contra a episcopal
-- **Albert Barnes · 1 Timóteo 4:16** · tema: perda da salvação
-  > Equivale a dizer que um ministro do evangelho infiel não pode ser salvo; e que aquele que cumpre fielmente, com o espírito correto, todos os deveres desse ofício, será.
-  _Motivo:_ o autor condiciona a salvação do ministro à fidelidade, tratando as obras como evidência de piedade
-- **Albert Barnes · 1 Timóteo 5:10** · tema: sacramentos
-  > Não há a mínima prova de que ele se refira a isto como um rito religioso, ou ordenança, mais do que se refere ao ato de criar filhos como rito religioso.
-  _Motivo:_ o autor nega que o lava-pés seja ordenança religiosa
-- **Albert Barnes · 1 Timóteo 5:14** · tema: ofensivo
-  > Quão diferentes são as opiniões do inspirado apóstolo Paulo sobre o casamento das dos papistas!
-  _Motivo:_ termo depreciativo para católicos
-- **Albert Barnes · 1 Timóteo 5:21** · tema: escatologia
-  > Ninguém pode provar que os anjos, e os espíritos dos santos que partiram, não são testemunhas do que fazemos.
-  _Motivo:_ o autor admite que os espíritos dos mortos observam os vivos
-- **Albert Barnes · 1 Timóteo 5:21** · tema: predestinação
-  > Os santos são chamados eleitos porque são escolhidos por Deus para a salvação ({{Eph.1.4-5}}); e pareceria que é uma grande lei que se estende por todo o universo que tanto os que permanecem num estado de santidade quanto os que são feitos santos são objeto de propósito e escolha da parte de Deus.
-  _Motivo:_ eleição de anjos e homens como propósito e escolha de Deus; verificar se implica predestinação incondicional
-- **Albert Barnes · 1 Timóteo 5:22** · tema: sábado
-  > não devemos fornecer capital para o tráfico de escravos, ou para a fabricação de bebidas embriagantes, ou para um empreendimento que tenha em vista a violação do dia de descanso.
-  _Motivo:_ trata a violação do “Sabbath” (dia de descanso) como pecado para cristãos
-- **Albert Barnes · 1 Timóteo 6:10** · tema: perda da salvação
-  > Não está necessariamente implícito que tenham sido alguma vez cristãos verdadeiros.
-  _Motivo:_ pode implicar que os que apostatam nunca foram verdadeiros crentes (perseverança dos santos)
-- **Albert Barnes · 1 Timóteo 6:12** · tema: obra do Espírito Santo
-  > Isto é, pelo Espírito de Deus e pela própria natureza da tua profissão.
-  _Motivo:_ afirmação sobre o chamado pelo Espírito; conferir se não sugere chamado eficaz irresistível
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -739,6 +628,42 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
+- **Adam Clarke · 1 Timóteo 1:0** · tema: dons
+  > Alguns pensam que, depois dessa designação pelos anciãos, o próprio apóstolo lhe impôs as mãos, não com o fim de designá-lo como evangelista, mas para que recebesse aqueles dons extraordinários do Espírito Santo, tão necessários naqueles tempos primitivos para demonstrar a verdade do Evangelho.
+  _Motivo:_ sugere que os dons extraordinários do Espírito eram próprios dos tempos primitivos
+- **Adam Clarke · 1 Timóteo 1:0** · tema: inspiração
+  > Portanto, quando ele disse aos anciãos efésios que eles, e os seus outros convertidos, entre os quais tinha passado pregando o reino de Deus, não veriam mais o seu rosto, como não se tratava de ponto algum de fé ou de prática aquilo que ele falou, pode-se bem supor que nada declarou senão a sua própria opinião, nascida dos seus temores.
+  _Motivo:_ o autor afirma que Paulo, em Atos 20:25, falou por opinião própria e não inspirado
+- **Adam Clarke · 1 Timóteo 1:0** · tema: inspiração
+  > Portanto, embora os seus temores tenham sido felizmente frustrados, e ele de fato tenha visitado os efésios depois da sua libertação, o seu caráter de apóstolo inspirado não é prejudicado no mínimo se, ao dizer que sabia que eles não veriam mais o seu rosto, declarou, como eu disse, apenas a sua própria persuasão, e não algum ditame do Espírito Santo.
+  _Motivo:_ o autor afirma que a declaração de Paulo não foi ditada pelo Espírito Santo e não se cumpriu
+- **Adam Clarke · 1 Timóteo 1:4** · tema: ofensivo
+  > Fantasias ociosas; coisas sem importância; doutrinas e opiniões sem autoridade; lendas tolas, das quais nenhum povo jamais possuiu maior provisão do que os judeus.
+  _Motivo:_ generalização depreciativa sobre os judeus
+- **Adam Clarke · 1 Timóteo 1:4** · tema: Israel
+  > Isto, ainda que faltassem todas as outras provas, seria um argumento irresistível contra os judeus de que o Messias já veio; pois os seus próprios profetas tinham marcado distintamente a linha pela qual ele havia de vir; as genealogias estão agora todas perdidas; nem há um judeu no universo que possa mostrar de que tribo descende.
+  _Motivo:_ posição sobre Israel e a impossibilidade de um Messias futuro para os judeus
+- **Adam Clarke · 1 Timóteo 1:12** · tema: dons
+  > Sinto-me sob infinita obrigação para com Cristo, que me fortaleceu, ενδυναμωσαντι, que me dotou de vários dons miraculosos do seu Espírito Santo e me pôs no ministério
+  _Motivo:_ o autor interpreta “fortaleceu” como concessão de dons miraculosos
+- **Adam Clarke · 1 Timóteo 1:15** · tema: obra do Espírito Santo
+  > e pode ser recebida por todos, tendo sido posta ao alcance de cada homem e levada ao ouvido e ao coração de cada homem, seja pela letra da palavra, seja, onde essa revelação ainda não chegou, pelo poder do Espírito divino, a verdadeira luz vinda de Cristo, que ilumina a todo homem que vem ao mundo.
+  _Motivo:_ o autor afirma que o Espírito leva a salvação a quem não tem a revelação escrita
+- **Adam Clarke · 1 Timóteo 1:15** · tema: predestinação
+  > Disto também é evidente que a morte de Cristo, e todos os seus efeitos eternamente salvadores, foram destinados a cada homem.
+  _Motivo:_ o autor defende a expiação universal, contra a eleição restrita
+- **Adam Clarke · 1 Timóteo 1:18** · tema: predestinação
+  > Fora predito que ele teria esse alto e nobre chamado; mas o seu procedimento nesse chamado era uma questão contingente, no que dizia respeito ao uso que fizesse da graça do seu chamado.
+  _Motivo:_ o autor afirma que o chamado de Deus depende da resposta e do uso que o homem faz da graça
+- **Adam Clarke · 1 Timóteo 1:18** · tema: dons
+  > sabemos que προφητευω significa falar aos homens para edificação, exortação e consolação. Ver. {{1Co.14.3}}. Este é um sentido muito sóbrio e bom da passagem.
+  _Motivo:_ o autor prefere entender as profecias sobre Timóteo como simples exortações do apóstolo
+- **Adam Clarke · 1 Timóteo 1:20** · tema: perda da salvação
+  > os quais, confundindo a eternidade com um estado de prova, supuseram que, se um homem entra uma vez na graça de Deus nesta vida, deve necessariamente continuar nela por toda a eternidade. Milhares de textos e milhares de fatos refutam essa doutrina.
+  _Motivo:_ o autor nega a perseverança incondicional e afirma que se pode cair da graça
+- **Adam Clarke · 1 Timóteo 1:20** · tema: perda da salvação
+  > Quem professa crer que Deus o guardará absolutamente de cair finalmente, e descuida de vigiar em oração, não está num estado mais seguro.
+  _Motivo:_ o autor afirma o perigo de apostasia para o crente
 - **Adam Clarke · 1 Timóteo 2:4** · tema: predestinação
   > Diante de tal declaração, como pode alguma alma cristã supor que Deus alguma vez reprovou incondicional e eternamente algum homem?
   _Motivo:_ o autor rejeita a reprovação incondicional e afirma que Deus quer a salvação de todos
@@ -754,4 +679,91 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 1 Timóteo 2:14** · tema: ofensivo
   > Deus não só a tornou inapta para ele, mas a sujeitou expressamente ao governo do homem.
   _Motivo:_ o autor afirma que a mulher foi feita inapta para governar
+- **Adam Clarke · 1 Timóteo 4:7** · tema: ofensivo
+  > cujos escritos talmúdicos estão abarrotados das fábulas mais ridículas e profanas que jamais desonraram o intelecto humano
+  _Motivo:_ expressão depreciativa sobre os escritos judaicos
+- **Adam Clarke · 1 Timóteo 4:10** · tema: predestinação
+  > Assim como todos foram comprados pelo seu sangue, assim todos podem crer; e, por conseguinte, todos podem ser salvos. Os que perecem, perecem por sua própria culpa.
+  _Motivo:_ o autor afirma a expiação universal e a responsabilidade do homem na perdição
+- **Adam Clarke · 1 Timóteo 4:14** · tema: dons
+  > Esses mesmos dons e graças podiam ser desenvolvidos; e temos razão para crer que, se não fossem desenvolvidos, seriam retirados pela grande Cabeça da Igreja.
+  _Motivo:_ o autor afirma que os dons espirituais não desenvolvidos são retirados
+- **Adam Clarke · 1 Timóteo 4:14** · tema: obra do Espírito Santo
+  > Quando os apóstolos impunham as mãos sobre os homens, estes ordinariamente recebiam o Espírito Santo com essa imposição.
+  _Motivo:_ o autor liga o recebimento do Espírito Santo à imposição de mãos apostólica
+- **Adam Clarke · 1 Timóteo 4:16** · tema: perda da salvação
+  > Sem isso, a influência divina se retirará do teu coração, e o dom divino do teu intelecto
+  _Motivo:_ o autor afirma que a influência e a unção divinas podem apartar-se do ministro descuidado
+- **Adam Clarke · 1 Timóteo 4:16** · tema: escatologia
+  > Esta é, portanto, uma profecia de que a teologia idólatra dos demônios, professada pelos gentios, seria revivida entre os cristãos.
+  _Motivo:_ citação de Newton que aplica a profecia de 1Tm 4:1-5 e Dn 11:38 ao culto dos santos na Igreja de Roma
+- **Adam Clarke · 1 Timóteo 4:16** · tema: ofensivo
+  > Mas essa abstinência ociosa, papista e monástica é tão indigna de um cristão quanto é antinatural ao homem
+  _Motivo:_ linguagem polêmica contra católicos romanos
+- **Adam Clarke · 1 Timóteo 4:16** · tema: escatologia
+  > É de lamentar que todos os particulares anteriores se apliquem bem demais às corrupções da Igreja romana; por isso, a ela parecem peculiarmente aplicáveis.
+  _Motivo:_ o autor inclina-se a aplicar a profecia da apostasia à Igreja romana
+- **Adam Clarke · 1 Timóteo 6:4** · tema: ofensivo
+  > Desse tipo de sublime disparate abundam as obras dos rabinos judeus.
+  _Motivo:_ juízo depreciativo generalizado sobre os escritos dos rabinos judeus
+- **Adam Clarke · 1 Timóteo 6:16** · tema: religioes
+  > Na <i>Antígona</i> de Sófocles há uma invocação sublime a Júpiter, da qual o que segue é um extrato:
+  _Motivo:_ compara o texto de Paulo com hinos a divindades pagãs (Zeus/Júpiter) e sugere que o apóstolo os tinha em vista
+- **Adam Clarke · 1 Timóteo 6:20** · tema: dons
+  > Na enumeração dos diferentes tipos de inspiração concedidos aos primeiros pregadores do Evangelho, {{1Co.12.8}}, encontramos mencionada a palavra de conhecimento; pela qual se entende aquele tipo de inspiração que dava aos apóstolos e aos profetas cristãos superiores o conhecimento do verdadeiro sentido das Escrituras judaicas.
+  _Motivo:_ restringe a palavra de conhecimento aos primeiros pregadores, apóstolos e profetas superiores (interpretação dos dons)
+- **Adam Clarke · 1 Timóteo 6:21** · tema: dons
+  > Em tais tempos, muito deve ter sido feito por meio de revelações imediatas e de uma frequente comunicação de poderes miraculosos.
+  _Motivo:_ liga revelações e poderes miraculosos ao período anterior ao Novo Testamento completo, sugerindo sua cessação
+- **Adam Clarke · 1 Timóteo 6:21** · tema: obra do Espírito Santo
+  > Que há uma inspiração do Espírito que todo cristão consciencioso pode reivindicar, e sem a qual ninguém pode ser cristão, está suficientemente estabelecido por inúmeras passagens da Escritura e pelo testemunho ininterrupto e universal da Igreja de Deus; isso foi provado muitas vezes nas notas precedentes.
+  _Motivo:_ posição sobre a inspiração/obra do Espírito em todo cristão
+- **Adam Clarke · 1 Timóteo 6:19** · tema: perda da salvação
+  > E a falta até disso pode ser a causa por que Deus nos negará a graça e a salvação.
+  _Motivo:_ citação de Wesley ligando a falta de esmolas à retenção da graça e da salvação
+- **Jamieson, Fausset e Brown · 1 Timóteo 1:9** · tema: obra do Espírito Santo
+  > Mas como o justificado muitas vezes não se entrega inteiramente à direção interior do Espírito, ele precisa moralmente da lei exterior para lhe mostrar o seu pecado e as exigências de Deus.
+  _Motivo:_ a justiça comunicada pelo Espírito para santificação e a direção interior do Espírito em relação à lei
+- **Jamieson, Fausset e Brown · 1 Timóteo 1:12** · tema: predestinação/eleição
+  > Ele predeterminou e previu que eu seria fiel ao encargo que me foi confiado.
+  _Motivo:_ o autor fala de predeterminação divina da fidelidade de Paulo
+- **Jamieson, Fausset e Brown · 1 Timóteo 1:12** · tema: predestinação/eleição
+  > “designando-me (nos seus soberanos propósitos de graça) para o ministério”
+  _Motivo:_ propósitos soberanos de graça na designação de Paulo
+- **Jamieson, Fausset e Brown · 1 Timóteo 1:18** · tema: dons
+  > As indicações dadas por profetas a teu respeito na tua ordenação
+  _Motivo:_ profecia na ordenação e escolha de bispos por revelação do Espírito Santo
+- **Jamieson, Fausset e Brown · 1 Timóteo 1:19** · tema: perda da salvação
+  > O grego não implica que alguém que uma vez teve fé naufrague nela, mas que os que rejeitam a boa consciência “naufragam quanto à fé”.
+  _Motivo:_ o autor nega que quem teve fé possa naufragar nela
+- **Jamieson, Fausset e Brown · 1 Timóteo 1:20** · tema: dons
+  > Embora os apóstolos tivessem o poder de excomunhão, acompanhado de castigos corporais enviados milagrosamente ({{2Co.10.8}}), não se segue que os ministros falíveis de agora tenham algum poder, salvo o de excluir da comunhão da igreja os que vivem notoriamente mal.
+  _Motivo:_ o autor restringe aos apóstolos os poderes milagrosos ligados à disciplina
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:1** · tema: escatologia
+  > A apostasia havia de ser dentro da Igreja, tornando-se a fiel uma meretriz.
+  _Motivo:_ interpretação da apostasia dos últimos tempos e da meretriz como a Igreja apóstata
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:3** · tema: escatologia
+  > assim os elementos judaizantes de Roma ({{1Ti.4.3}}) serão por fim combinados com o anticristianismo aberto e sábio segundo o mundo do falso profeta ou besta
+  _Motivo:_ identifica Roma com a meretriz e prediz sua união com a besta/falso profeta do Apocalipse
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:5** · tema: ceia
+  > Assim como na Ceia do Senhor a oração de ação de graças santifica os elementos, separando-os da sua posição naturalmente alheia em relação ao mundo espiritual, e transferindo-os para a sua verdadeira relação com a nova vida
+  _Motivo:_ posição sobre a consagração dos elementos da Ceia
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:10** · tema: predestinação
+  > Ele é o Salvador de todos os homens potencialmente ({{1Ti.1.15}}); só dos crentes, efetivamente.
+  _Motivo:_ distinção entre salvação potencial e efetiva
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:13** · tema: dons
+  > Os Evangelhos e as Epístolas do Novo Testamento, sendo reconhecidos como inspirados por aqueles que tinham o dom de discernir os espíritos
+  _Motivo:_ atribui ao dom de discernir espíritos o reconhecimento do cânon
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: dons
+  > O carisma, ou dom espiritual, é o do Espírito que o habilitava para “a obra de um evangelista” ({{Eph.4.11}}; {{2Ti.4.5}}), ou talvez o dom de discernir os espíritos
+  _Motivo:_ natureza do dom de Timóteo e dependência da vontade humana para mantê-lo vivo
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: dons
+  > Isto é, pelo Espírito Santo, na sua ordenação geral, ou então na sua consagração para a sé especial de Éfeso, falando pelos profetas
+  _Motivo:_ profecia na ordenação e conceito de sé episcopal
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: obra do Espírito Santo
+  > “Por” ({{2Ti.1.6}}) indica que a imposição das mãos de Paulo foi o instrumento real da sua concessão.
+  _Motivo:_ a imposição de mãos do apóstolo como instrumento da concessão do dom
+- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: sacramentos
+  > Assim como o presidente da sinagoga, assim só o bispo da Igreja podia ordenar, agindo como representante e em nome de todo o presbitério [VITRINGA].
+  _Motivo:_ defesa da ordenação episcopal (modelo anglicano)
 
