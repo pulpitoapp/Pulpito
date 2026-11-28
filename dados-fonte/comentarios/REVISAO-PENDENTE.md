@@ -139,99 +139,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Filipenses 1:6** · tema: predestinação/eleição
-  > Não foi pela própria ação ou vontade deles.
-  _Motivo:_ o autor afirma que a obra da graça começa em Deus sem a vontade do homem, como base da perseverança garantida
-- **Albert Barnes · Filipenses 1:6** · tema: perda da salvação
-  > Se a perseverança do cristão dependesse inteiramente dele mesmo, portanto, não poderia haver prova segura de que ele chegaria algum dia ao céu.
-  _Motivo:_ o autor fundamenta a certeza da perseverança só em Deus
-- **Albert Barnes · Filipenses 1:6** · tema: perda da salvação
-  > guardando-os de cair da graça, e
-  _Motivo:_ o autor entende que Deus impede o crente de cair da graça
-- **Albert Barnes · Filipenses 1:6** · tema: perda da salvação
-  > Podemos observar sobre este versículo que Paulo cria na perseverança dos santos.
-  _Motivo:_ o autor defende a perseverança dos santos: onde Deus começou a obra, ela não se perderá finalmente
-- **Albert Barnes · Filipenses 1:6** · tema: perda da salvação
-  > A linguagem não poderia ser mais clara, e nada pode ser mais inequívoco do que a declaração da sua opinião de que, onde Deus começou uma boa obra na alma, ela não se perderá finalmente.
-  _Motivo:_ afirmação de que o crente verdadeiro não pode se perder
-- **Albert Barnes · Filipenses 1:6** · tema: perda da salvação
-  > Ele prometeu guardar a alma regenerada para a vida eterna.
-  _Motivo:_ o autor afirma garantia de perseverança, com apoio em Rm 8:29-30
-- **Albert Barnes · Filipenses 1:7** · tema: perda da salvação
-  > e era justo que ele cresse que seriam guardados para a vida eterna.
-  _Motivo:_ liga a certeza da salvação final à perseverança garantida do v. 6
-- **Albert Barnes · Filipenses 1:19** · tema: obra do Espírito Santo
-  > Ele precisava do mesmo Espírito que Jesus Cristo tinha, para capacitá-lo a suportar as suas provações com paciência e para lhe conceder as consolações de que necessitava.
-  _Motivo:_ interpretação do “Espírito de Jesus Cristo” e da sua obra de sustento
-- **Albert Barnes · Filipenses 1:23** · tema: escatologia
-  > Paulo cria que a alma do cristão estaria imediatamente com o Salvador ao morrer.
-  _Motivo:_ o autor afirma posição sobre o estado intermediário (alma consciente com Cristo logo após a morte, sem sono da alma)
-- **Albert Barnes · Filipenses 1:23** · tema: escatologia
-  > A alma não dorme na morte.
-  _Motivo:_ posição sobre o estado dos mortos
-- **Albert Barnes · Filipenses 2:1** · tema: obra do Espírito Santo
-  > A ideia aqui é que entre os cristãos havia uma participação nas influências do Espírito Santo; que eles partilhavam, em algum grau, dos sentimentos, das visões e das alegrias do próprio Espírito sagrado
-  _Motivo:_ o autor descreve a comunhão do Espírito como participação nas influências e nos sentimentos do Espírito Santo
-- **Albert Barnes · Filipenses 2:6** · tema: cristologia
-  > Esta é a opinião adotada por Schleusner (Lex.), pelo Prof. Stuart (<i>Letters to Dr. Channing</i>, p. 40), por Doddridge e pelos expositores ortodoxos em geral, e parece-me ser a interpretação correta.
-  _Motivo:_ o autor entende “forma de Deus” como natureza divina de Cristo antes da encarnação
-- **Albert Barnes · Filipenses 2:6** · tema: cristologia
-  > A interpretação justa desta passagem, portanto, é que Cristo, antes da sua encarnação, era igual a Deus.
-  _Motivo:_ posição sobre a divindade e a preexistência de Cristo
-- **Albert Barnes · Filipenses 2:7** · tema: cristologia
-  > A linguagem que temos diante de nós implica com justiça que ele deixou de lado aquilo que expressava o seu ser Divino, aquela glória que está envolvida na expressão “sendo em forma de Deus”, e tomou sobre si outra forma e manifestação na condição de servo.
-  _Motivo:_ interpretação do “esvaziou-se” (kenosis): Cristo deixou de lado os símbolos e a manifestação da glória, não a natureza divina
-- **Albert Barnes · Filipenses 2:10** · tema: escatologia
-  > Mas isto não significa que todos serão salvos, pois os culpados e os perdidos podem ser compelidos a reconhecer o seu poder e a submeter-se ao seu decreto como soberano do universo.
-  _Motivo:_ posição sobre o juízo final e a sujeição forçada dos perdidos e dos anjos caídos
-- **Albert Barnes · Filipenses 2:12** · tema: perda da salvação
-  > que devemos resistir a todos os atrativos do mundo, e a todas as tentações que nos possam assaltar e que nos levariam de volta para longe de Deus, e devemos perseverar até o fim.
-  _Motivo:_ o autor afirma a necessidade de perseverar até o fim
-- **Albert Barnes · Filipenses 2:12** · tema: perda da salvação
-  > A razão ou o fundamento do “temor” neste caso é, em geral, este: há perigo de perder a alma.
-  _Motivo:_ o autor afirma o perigo real de se perder
-- **Albert Barnes · Filipenses 2:13** · tema: predestinação
-  > Ele não nos compele nem nos força contra a nossa vontade. Ele nos leva a “querer” assim como a efetuar.
-  _Motivo:_ posição sobre a graça divina e o livre-arbítrio: influência moral, não força que compele
-- **Albert Barnes · Filipenses 2:13** · tema: predestinação
-  > Deve significar meramente que ele exerce tal influência que assegura este resultado.
-  _Motivo:_ conferir se “assegura este resultado” sugere graça irresistível
-- **Albert Barnes · Filipenses 2:15** · tema: ofensivo
-  > Os judeus estavam entre os mais amargos inimigos do evangelho, e fizeram talvez mais do que qualquer outro povo para embaraçar a causa da verdade e impedir a difusão da verdadeira religião.
-  _Motivo:_ juízo generalizante sobre o povo judeu
-- **Albert Barnes · Filipenses 2:27** · tema: dons
-  > e ele infere que o poder de curar os enfermos era conferido aos apóstolos apenas ocasionalmente, e não dependia de modo algum da vontade deles
-  _Motivo:_ posição (citando Paley) sobre o dom de cura nos apóstolos
-- **Albert Barnes · Filipenses 2:27** · tema: dons
-  > Restituindo-lhe a saúde, evidentemente não por milagre, mas pelo uso dos meios ordinários.
-  _Motivo:_ o autor afirma que a cura de Epafrodito não foi por milagre
-- **Albert Barnes · Filipenses 3:9** · tema: expiação
-  > (2.) Deus se propõe tratar o pecador justificado como se ele não tivesse pecado — e assim a sua justiça vem de Deus.
-  _Motivo:_ o autor define a “justiça que vem de Deus” como perdão, tratamento e graça santificadora, sem mencionar a justiça de Cristo atribuída ao crente; conferir
-- **Albert Barnes · Filipenses 3:11** · tema: escatologia
-  > Mas a expressão “a ressurreição dos mortos” também podia ser usada, num sentido mais restrito, para designar a ressurreição dos justos como um objetivo sumamente desejável; e esta podia ser assegurada pelo esforço.
-  _Motivo:_ distingue a ressurreição dos justos da ressurreição geral e diz que ela se assegura pelo esforço
-- **Albert Barnes · Filipenses 3:12** · tema: predestinação
-  > O fato de que ele assim nos deteve na nossa louca carreira de pecado; de que, pela sua graça, nos constrangeu a entrar no seu serviço; e de que tem em vista conceder-nos a coroa imortal, deve ser o mais alto motivo para o esforço.
-  _Motivo:_ pode sugerir chamado eficaz/graça irresistível (Cristo “constrange” e “agarra” o convertido); conferir
-- **Albert Barnes · Filipenses 3:12** · tema: perda da salvação
-  > A crença, portanto, de que Deus pretende salvar-nos é um dos mais altos incentivos ao esforço na causa da religião.
-  _Motivo:_ pode sugerir certeza garantida da salvação do crente; conferir
-- **Albert Barnes · Filipenses 3:15** · tema: perda da salvação
-  > Os que de algum modo conhecem a religião, ou que foram verdadeiramente convertidos, Deus os ensinará e guiará até que tenham pleno entendimento das coisas divinas.
-  _Motivo:_ pode implicar perseverança garantida de todo verdadeiro convertido
-- **Albert Barnes · Filipenses 3:20** · tema: escatologia
-  > Pode haver, de fato, diferença de opinião sobre o tempo em que ele virá e sobre a questão de se ele virá para reinar “literalmente” na terra
-  _Motivo:_ o autor trata como questão aberta o reino literal de Cristo na terra (milênio)
-- **Albert Barnes · Filipenses 3:21** · tema: batismo
-  > Não nos salvará termos nascido na igreja; termos tido pais piedosos; termos sido batizados cedo e consagrados a Deus; termos sido educados na escola dominical.
-  _Motivo:_ pressupõe o batismo de crianças como prática da igreja
-- **Albert Barnes · Filipenses 4:3** · tema: perda da salvação
-  > e toda a expressão se refere aos que estavam inscritos entre os verdadeiros amigos de Deus, ou que certamente seriam salvos.
-  _Motivo:_ o autor entende o livro da vida como garantia de salvação certa (perseverança garantida)
-- **Albert Barnes · Filipenses 4:3** · tema: perda da salvação
-  > Os nomes que estão escritos no livro da vida não serão riscados. Se a mão de Deus os registra ali, quem os poderá apagar?
-  _Motivo:_ o autor nega que um nome inscrito no livro da vida possa ser riscado (contra Ap 3:5 e o perigo de se desviar)
 - **Albert Barnes · Colossenses 3:3** · tema: perda da salvação
   > Ela tem esta garantia: está com o Redentor, e ele está na presença de Deus; e assim nada pode alcançá-la nem tirá-la.
   _Motivo:_ o autor afirma que a vida eterna do crente está tão segura que nada pode tirá-la (tendência à perseverança garantida)
@@ -247,6 +154,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Colossenses 3:11** · tema: ofensivo
   > Ninguém era excluído por pertencer à porção mais rude e incivilizada da humanidade.
   _Motivo:_ qualificação depreciativa de povos
+- **Albert Barnes · Colossenses 4:14** · tema: dons
+  > O poder miraculoso de curar, que o Salvador e os seus apóstolos possuíam, contribuiu muito para o êxito da sua pregação;
+  _Motivo:_ o autor trata o dom de cura como próprio do Salvador e dos apóstolos e, em seguida, põe a medicina como o equivalente moderno para os missionários (sugere cessação dos dons de cura)
+- **Albert Barnes · Colossenses 4:16** · tema: escatologia
+  > A ameaça expressa em {{Rev.3.16}} cumpriu-se, e Laodiceia não passa de um nome.
+  _Motivo:_ interpretação do Apocalipse: a carta a Laodiceia lida como profecia cumprida na ruína da cidade (citação de Riggs adotada pelo autor)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -715,6 +628,36 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
+- **Adam Clarke · Colossenses 1:6** · tema: ofensivo
+  > Que aquele povo em trevas o receba e ande na luz do Senhor!
+  _Motivo:_ refere-se ao povo chinês como “povo em trevas”
+- **Adam Clarke · Colossenses 1:12** · tema: tipologia
+  > Isto era um tipo do reino de Deus, no qual porções de felicidade eterna são distribuídas aos verdadeiros israelitas; àqueles que têm a circuncisão do coração pelo Espírito, cujo louvor vem de Deus e não dos homens.
+  _Motivo:_ a divisão de Canaã por sorte como tipo do reino de Deus
+- **Adam Clarke · Colossenses 1:15** · tema: cristologia
+  > ele está, como homem, à frente de toda a criação de Deus; nem pode, com alguma propriedade, ser considerado criatura, tendo ele mesmo criado todas as coisas e existido antes que qualquer coisa fosse feita.
+  _Motivo:_ aplica “primogênito” à natureza humana de Cristo (Clarke costuma negar a filiação eterna do Filho)
+- **Adam Clarke · Colossenses 1:18** · tema: cristologia
+  > agora ele passa a falar da sua natureza humana e a mostrar quão altamente ela é exaltada acima de todas as coisas criadas
+  _Motivo:_ distingue os versículos sobre a natureza divina e a humana de Cristo
+- **Adam Clarke · Colossenses 1:20** · tema: predestinação/eleição
+  > aprendemos por esta circunstância, bem como por muitas outras, que o seu propósito era salvar toda a raça humana.
+  _Motivo:_ afirma o propósito universal de salvação (contra a eleição limitada)
+- **Adam Clarke · Colossenses 1:22** · tema: obra do Espírito Santo
+  > Tendo-vos enchido do seu Espírito e escrito a sua lei nos vossos corações, de modo que o seu amor, derramado nos vossos corações, se torna o princípio e o motivo de toda ação.
+  _Motivo:_ obra santificadora do Espírito no crente
+- **Adam Clarke · Colossenses 1:23** · tema: perda da salvação
+  > Assim será se vós, que já crestes em Cristo Jesus, permanecerdes nessa fé, fundados no conhecimento e no amor de Deus, e firmes: tornados sólidos e perseverantemente constantes nesse estado de salvação.
+  _Motivo:_ a apresentação final depende de o crente permanecer na fé
+- **Adam Clarke · Colossenses 1:23** · tema: predestinação/eleição
+  > E, como ninguém fora excluído das ofertas de misericórdia, e Jesus Cristo provara a morte por todos os homens
+  _Motivo:_ expiação universal e oferta da salvação a todos
+- **Adam Clarke · Colossenses 1:27** · tema: obra do Espírito Santo
+  > Os homens podem disputar como quiserem sobre a perfeição cristã, mas sem ela nenhuma alma jamais verá a Deus. Quem não é salvo de todo pecado aqui não pode, para sua alegria, ver a Deus no além.
+  _Motivo:_ doutrina wesleyana da perfeição cristã (salvação de todo pecado nesta vida)
+- **Adam Clarke · Colossenses 1:27** · tema: predestinação/eleição
+  > Os apóstolos nunca restringiam as ofertas de salvação; faziam-nas francamente a todos, crendo que era vontade de Deus que todos cressem e fossem salvos
+  _Motivo:_ vontade salvífica universal
 - **Adam Clarke · Colossenses 3:11** · tema: expiação
   > todos os seres humanos foram igualmente comprados pelo seu sangue
   _Motivo:_ o autor afirma a redenção universal (Cristo morreu por todos)
@@ -733,6 +676,18 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Colossenses 3:17** · tema: religioes
   > Nenhum povo no universo se apega mais estritamente à letra deste conselho do que os maometanos
   _Motivo:_ o autor usa o costume islâmico (Bismillah) como ilustração
+- **Adam Clarke · Colossenses 4:3** · tema: predestinação/eleição
+  > muito menos podiam suportar ouvir que estavam para ser reprovados e os gentios eleitos em seu lugar
+  _Motivo:_ o autor fala de reprovação de Israel e eleição dos gentios em seu lugar
+- **Adam Clarke · Colossenses 4:5** · tema: ofensivo
+  > esta Igreja, digo, foi trazida a este padrão e provou-se pelas Escrituras que caiu da fé dos eleitos de Deus e é terrível e perigosamente corrupta
+  _Motivo:_ ataque polêmico à Igreja Católica Romana (“cercado anticristão e desumano”)
+- **Adam Clarke · Colossenses 4:11** · tema: ofensivo
+  > a pedra-chave do arco triunfal do papa de Roma é arrancada; este edifício da sua supremacia, portanto, não pode subsistir
+  _Motivo:_ polêmica contra o papado; nega que Pedro tenha estado em Roma
+- **Adam Clarke · Colossenses 4:12** · tema: obra do Espírito Santo
+  > Esta é uma persuasão tal como o Espírito de Deus, por meio do Evangelho, dá a todo homem sincero e fiel; e dela nasce a sólida felicidade do cristão genuíno.
+  _Motivo:_ o autor afirma a plena certeza dada pelo Espírito (testemunho do Espírito)
 - **Jamieson, Fausset e Brown · Filipenses 1:1** · tema: dons
   > O Espírito indicava assim que as igrejas deviam voltar os olhos para os seus próprios pastores, agora que os dons miraculosos estavam passando para a providência ordinária de Deus, e que a presença dos apóstolos inspirados, dispensadores desses dons, ia ser retirada [PALEY, <i>Horae Paulinae</i>].
   _Motivo:_ sugere a cessação dos dons miraculosos após a era apostólica
@@ -775,6 +730,21 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Filipenses 2:27** · tema: dons
   > A doença de Epafrodito prova que os apóstolos não tinham ordinariamente o dom permanente de milagres, assim como não tinham o de inspiração: ambos lhes eram concedidos só para cada ocasião particular, conforme o Espírito julgava conveniente.
   _Motivo:_ posição sobre o caráter ocasional dos dons de cura e da inspiração apostólica
+- **Jamieson, Fausset e Brown · Filipenses 3:2** · tema: ofensivo
+  > Os judeus consideravam os gentios “cães” ({{Mat.15.26}}); mas, pela sua própria incredulidade, deixaram de ser o verdadeiro Israel e se tornaram “cães” (cf. {{Isa.56.10-11}}).
+  _Motivo:_ o autor aplica aos judeus incrédulos o termo “cães” e afirma que deixaram de ser o verdadeiro Israel
+- **Jamieson, Fausset e Brown · Filipenses 3:3** · tema: obra do Espírito Santo
+  > O culto cristão é espiritual, procede das operações interiores do Espírito Santo, e não se refere a certos atos isolados, mas abrange a vida inteira ({{Rom.12.1}}).
+  _Motivo:_ o culto cristão como obra interior do Espírito Santo
+- **Jamieson, Fausset e Brown · Filipenses 3:9** · tema: expiação
+  > Por isso ela inclui a essência de uma nova disposição e pode facilmente passar para a ideia de santificação, embora as duas ideias sejam originalmente distintas.
+  _Motivo:_ Neander aproxima a justiça da fé (imputada) da santificação; conferir se não enfraquece a justiça de Cristo atribuída ao crente
+- **Jamieson, Fausset e Brown · Filipenses 3:11** · tema: escatologia
+  > a saber, a primeira ressurreição, a dos crentes na vinda de Cristo ({{1Co.15.23}}; {{1Th.4.15}}; {{Rev.20.5-6}}).
+  _Motivo:_ primeira ressurreição dos crentes na vinda de Cristo, distinta da dos demais mortos
+- **Jamieson, Fausset e Brown · Filipenses 3:20** · tema: tipologia
+  > e, assim como os israelitas ficavam do lado de fora do tabernáculo, esperando a volta de Arão (cf. {{Luk.1.21}}), assim nós devemos olhar para os céus, esperando de lá a Cristo.
+  _Motivo:_ Arão e o Santo dos Santos como figura de Cristo, Sumo Sacerdote
 - **Jamieson, Fausset e Brown · Filipenses 4:5** · tema: escatologia
   > A breve volta do Senhor é o grande motivo de toda graça cristã
   _Motivo:_ o autor interpreta “Perto está o Senhor” como a iminente segunda vinda de Cristo
