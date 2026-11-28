@@ -229,12 +229,33 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Tiago 1:19** · tema: predestinação
   > visto que pela sua simples bondade soberana, sem nenhum direito da nossa parte, nos foi conferida a alta honra de sermos feitos primícias das suas criaturas
   _Motivo:_ o autor reforça a eleição pela bondade soberana de Deus
+- **Albert Barnes · Tiago 2:5** · tema: predestinação
+  > É que Deus teve especial consideração por eles ao escolher os que haviam de ser seus filhos.
+  _Motivo:_ fala da escolha/eleição divina dos que seriam filhos de Deus (o autor nega parcialidade, mas o tema é eleição)
+- **Albert Barnes · Tiago 2:13** · tema: expiação
+  > A justiça não é desconsiderada, pois o grande Redentor da humanidade fez tudo o que é necessário para mantê-la
+  _Motivo:_ linguagem próxima da teoria governamental da expiação; não diz expressamente que Cristo levou o castigo em nosso lugar
+- **Albert Barnes · Tiago 2:26** · tema: inspiração
+  > Lutero sentiu que a dificuldade era tão grande que, no início da sua carreira, a considerou insuperável e negou a inspiração de Tiago
+  _Motivo:_ relata a negação da inspiração de Tiago por Lutero e a acusação de falsidade por um seguidor dele (o autor refuta)
 - **Albert Barnes · Tiago 3:1** · tema: obra do Espírito Santo
   > pois, embora um homem deva estar disposto a tornar-se instrutor público da religião quando chamado a isso pelo Espírito e pela Providência de Deus,
   _Motivo:_ o autor afirma que o chamado ao ministério vem do Espírito Santo e da Providência
 - **Albert Barnes · Tiago 3:7** · tema: ciencia
   > Pode-se afirmar com confiança que não há animal que não pudesse, com a devida habilidade e perseverança, ser tornado manso ou obediente à vontade do homem.
   _Motivo:_ afirmação zoológica da época apresentada como fato (inclusive a hiena e o crocodilo domados)
+- **Albert Barnes · Tiago 4:5** · tema: obra do Espírito Santo
+  > A interpretação mais óbvia é referi-la ao nosso espírito ou disposição tal como somos por natureza, e equivale a dizer que somos naturalmente propensos à inveja.
+  _Motivo:_ o autor rejeita que “o espírito que em nós habita” seja o Espírito Santo
+- **Albert Barnes · Tiago 4:6** · tema: predestinação/eleição
+  > a alguns dá mais graça para vencer as suas más paixões e subjugar as suas inclinações corruptas do que dá a outros.
+  _Motivo:_ o autor afirma que Deus concede graça desigual a uns e a outros
+- **Albert Barnes · Tiago 4:6** · tema: obra do Espírito Santo
+  > o fato de que somos levados a abraçá-la somente pela ação do Espírito Santo, e de que, se fôssemos deixados a nós mesmos, nunca teríamos um só pensamento reto ou desejo santo
+  _Motivo:_ posição sobre a ação do Espírito Santo na conversão e a incapacidade humana
+- **Albert Barnes · Tiago 4:11** · tema: sábado
+  > A explicação que melhor se ajusta às expressões aqui usadas é a que supõe que se refira a alguma diferença de opinião que existia entre os cristãos, especialmente entre os de origem judaica, acerca do caráter obrigatório das leis judaicas, quanto à circuncisão, aos dias santos, às observâncias cerimoniais, às distinções de alimentos etc.
+  _Motivo:_ o autor trata os dias santos judaicos como observância abolida pelo evangelho
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -703,439 +724,70 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Jamieson, Fausset e Brown · Hebreus 1:1** · tema: dons
-  > Cada um conhecia apenas em parte; mas, quando veio o que era perfeito, no Messias, o que era em parte foi aniquilado ({{1Co.13.12}}).
-  _Motivo:_ o autor aplica “o que é perfeito” de 1Co 13 à vinda do Messias, como se a profecia “em parte” já tivesse sido aniquilada
-- **Jamieson, Fausset e Brown · Hebreus 1:2** · tema: cristologia
-  > Cristo foi “constituído” (no conselho eterno de Deus) para a criação como um ofício; e o universo assim criado lhe foi designado como reino.
-  _Motivo:_ posição sobre o Filho constituído herdeiro e criador no conselho eterno
-- **Jamieson, Fausset e Brown · Hebreus 1:3** · tema: cristologia
-  > uma relação para com Deus e para conosco que há de chegar ao fim quando o seu objetivo tiver sido alcançado ({{1Co.15.28}})
-  _Motivo:_ o autor afirma que o assentar-se de Cristo como Mediador à direita de Deus terá fim
-- **Jamieson, Fausset e Brown · Hebreus 1:5** · tema: cristologia
-  > Mas o contexto refere-se a um ponto definido do tempo, a saber, aquele em que ele entrou na herança ({{Heb.1.4}}).
-  _Motivo:_ o autor refere o “hoje te gerei” à ressurreição, e não à geração eterna (embora afirme que ele sempre fora Filho)
-- **Jamieson, Fausset e Brown · Hebreus 1:5** · tema: tipologia
-  > é um tipo de Deus subjugar finalmente todos os inimigos debaixo do seu Filho
-  _Motivo:_ Davi e Salomão como tipos de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 1:6** · tema: tipologia
-  > assim o primogênito antitípico, o filho de Davi, há de ser adorado por todos os senhores inferiores
-  _Motivo:_ Davi como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 1:9** · tema: escatologia
-  > Um cumprimento mais pleno ainda está por vir, quando ele for VISIVELMENTE o Rei ungido sobre toda a terra (estabelecido pelo Pai) sobre o seu santo monte de Sião, {{Psa.2.6}}, {{Psa.2.8}}.
-  _Motivo:_ reinado visível futuro de Cristo sobre a terra, a partir de Sião
-- **Jamieson, Fausset e Brown · Hebreus 1:9** · tema: tipologia
-  > Assim Davi, seu tipo, foi ungido primeiro em Belém
-  _Motivo:_ Davi e Salomão como tipos de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 1:11** · tema: escatologia
-  > “Perecer” não significa aniquilação, assim como não o significou no caso do “mundo de então, que pereceu afogado em água” no tempo de Noé ({{2Pe.3.6}}).
-  _Motivo:_ o autor afirma que a terra será renovada depois do fogo, não aniquilada
-- **Jamieson, Fausset e Brown · Hebreus 1:14** · tema: predestinação
-  > os eleitos, que creem ou hão de crer
-  _Motivo:_ identifica os herdeiros da salvação com os eleitos que creem ou hão de crer
-- **Jamieson, Fausset e Brown · Hebreus 10:1** · tema: tipologia
-  > Assim, os sacrifícios expiatórios imperfeitos e contínuos anteriores a Cristo prenunciavam, e agora provam, a realidade da única e perfeita expiação antitípica de Cristo.
-  _Motivo:_ os sacrifícios da lei como figuras da expiação de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 10:4** · tema: tipologia
-  > Tipicamente, “o sangue dos touros” etc., sacrificados, tinha poder; mas somente em virtude do poder do único sacrifício real e antitípico de Cristo
-  _Motivo:_ o sangue dos sacrifícios como tipo do sacrifício de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 10:7** · tema: tipologia
-  > assim a mão de Deus determinou tudo o que foi feito a Cristo.
-  _Motivo:_ o bode do dia da expiação como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 10:7** · tema: predestinação
-  > Além da aliança de Deus com o homem pelo sangue de Cristo, houve outra aliança feita pelo Pai com o Filho desde a eternidade.
-  _Motivo:_ pacto eterno entre o Pai e o Filho (pacto da redenção)
-- **Jamieson, Fausset e Brown · Hebreus 10:10** · tema: predestinação
-  > Toda a obra da redenção procede da “vontade” de Deus Pai, como Causa Primeira, que decretou a redenção antes da fundação do mundo.
-  _Motivo:_ decreto eterno da redenção e vontade soberana absoluta
-- **Jamieson, Fausset e Brown · Hebreus 10:12** · tema: ceia
-  > A missa, que pretende ser a repetição frequente de um mesmo sacrifício do corpo de Cristo, fica assim refutada.
-  _Motivo:_ posição sobre a missa e a última ceia
-- **Jamieson, Fausset e Brown · Hebreus 10:12** · tema: cristologia
-  > pois Jesus há de entregar o trono mediador “quando todas as coisas lhe estiverem sujeitas”, e não se assentará nele para sempre.
-  _Motivo:_ o autor afirma que Cristo não ocupará para sempre o trono mediador
-- **Jamieson, Fausset e Brown · Hebreus 10:13** · tema: escatologia
-  > A sujeição completa dos seus inimigos será na sua segunda vinda, e daí até o juízo geral ({{Rev.19.1-20.15}}); depois vem a sujeição dele mesmo, como Cabeça da Igreja, ao Pai (cessando a economia mediadora quando o seu fim tiver sido alcançado), para que Deus seja tudo em todos.
-  _Motivo:_ ordem dos acontecimentos finais entre a segunda vinda e o juízo geral, e sujeição do Filho ao Pai
-- **Jamieson, Fausset e Brown · Hebreus 10:14** · tema: eleição
-  > A santificação (consagração a Deus) dos crentes eleitos ({{1Pe.1.2}}) é perfeita em Cristo, uma vez por todas
-  _Motivo:_ santificação ligada aos eleitos
-- **Jamieson, Fausset e Brown · Hebreus 10:20** · tema: tipologia
-  > ao despir-se da sua carne rasgada, o véu do templo, seu tipo, rasgou-se simultaneamente de alto a baixo
-  _Motivo:_ o véu do templo como figura da carne de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 10:22** · tema: batismo
-  > Os crentes, como sacerdotes para Deus, são lavados uma vez por todas no CORPO (em distinção dos “corações”) no batismo.
-  _Motivo:_ interpreta “o corpo lavado com água limpa” como o batismo
-- **Jamieson, Fausset e Brown · Hebreus 10:22** · tema: batismo
-  > O batismo do corpo, porém, não é o mero despojamento da imundícia material, nem um ato que opera por eficácia intrínseca, mas o selo sacramental, aplicado ao homem exterior, de uma lavagem espiritual
-  _Motivo:_ o batismo como selo sacramental
-- **Jamieson, Fausset e Brown · Hebreus 10:25** · tema: escatologia
-  > Os hebreus viviam então muito perto de um dos grandes tipos e antegostos dele, a destruição de Jerusalém
-  _Motivo:_ a destruição de Jerusalém como figura do dia do Senhor
-- **Jamieson, Fausset e Brown · Hebreus 10:26** · tema: perda da salvação
-  > mas um pecar deliberado contra o Espírito
-  _Motivo:_ apostasia de quem provou a graça do Espírito Santo
-- **Jamieson, Fausset e Brown · Hebreus 10:29** · tema: perda da salvação
-  > “Santificado”, no sentido mais pleno, pertence somente aos eleitos salvos. Mas em certo sentido pertence também aos que avançaram muito na experiência cristã e, contudo, caem por fim.
-  _Motivo:_ distingue os eleitos dos que caem, dando a entender que o eleito não se perde
-- **Jamieson, Fausset e Brown · Hebreus 10:29** · tema: ofensivo
-  > sabemos, pela história de Uriel Acosta, que se exigia deles uma blasfêmia contra Cristo.
-  _Motivo:_ afirmação sobre prática dos judeus em relação aos que voltavam ao judaísmo
-- **Jamieson, Fausset e Brown · Hebreus 10:29** · tema: perda da salvação
-  > não há subjetivamente renovação de mudança de mente ({{Heb.6.6}}), e objetivamente não há novo sacrifício pelos pecados
-  _Motivo:_ impossibilidade de arrependimento para o apóstata
-- **Jamieson, Fausset e Brown · Hebreus 10:32** · tema: batismo
-  > chegados ao “conhecimento da verdade” ({{Heb.10.26}}), em conexão com o batismo
-  _Motivo:_ liga a iluminação ao batismo e ao batismo espiritual
-- **Jamieson, Fausset e Brown · Hebreus 10:35** · tema: perda da salvação
-  > a não ser que eles a “lancem fora” voluntariamente
-  _Motivo:_ a confiança pode ser lançada fora pelo crente
-- **Jamieson, Fausset e Brown · Hebreus 10:38** · tema: perda da salvação
-  > Mesmo assim, isso não refutaria a perseverança final dos santos.
-  _Motivo:_ o autor defende a perseverança final dos santos
-- **Jamieson, Fausset e Brown · Hebreus 11:4** · tema: tipologia
-  > e como tipo do prometido esmagador da cabeça da serpente ({{Gen.3.15}}), o único sacrifício que havia de vir
-  _Motivo:_ os animais sacrificados como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 11:4** · tema: tipologia
-  > mas uma túnica de pele de um animal sacrificado, posta sobre Adão, tipificava a cobertura ou expiação (o hebraico para “expiar” significa “cobrir”) resultante do sacrifício de Cristo.
-  _Motivo:_ as túnicas de peles como figura da expiação de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 11:5** · tema: escatologia
-  > uma TRANSFORMAÇÃO como a que passará sobre os vivos na vinda de Cristo ({{1Co.15.51-52}})
-  _Motivo:_ a trasladação de Enoque comparada à transformação dos vivos na vinda de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 11:8** · tema: escatologia
-  > mas na vinda de Cristo essa mesma terra, que foi o cenário do combate do crente, será a herança de Cristo e dos seus santos.
-  _Motivo:_ a terra renovada como herança de Cristo e dos santos na sua vinda
-- **Jamieson, Fausset e Brown · Hebreus 11:16** · tema: obra do Espírito Santo
-  > sendo essa obediência, em primeiro lugar, o resultado da obra do seu Espírito neles
-  _Motivo:_ a obediência dos crentes como fruto da obra do Espírito
-- **Jamieson, Fausset e Brown · Hebreus 11:17** · tema: religioes
-  > esta foi evidentemente uma tradição derivada da oferta de Abraão e transmitida por meio de Esaú, ou Edom, filho de Isaque.
-  _Motivo:_ uso de tradição religiosa fenícia (Sanconíaton) como eco do sacrifício de Isaque
-- **Jamieson, Fausset e Brown · Hebreus 11:17** · tema: tipologia
-  > Abraão é um tipo do Pai que não poupou o seu Filho unigênito para cumprir o propósito divino de amor.
-  _Motivo:_ Abraão como figura do Pai
-- **Jamieson, Fausset e Brown · Hebreus 11:19** · tema: tipologia
-  > assim como, no dia da expiação, o bode morto e o bode emissário formavam juntos um só rito que representava a morte e a ressurreição de Cristo.
-  _Motivo:_ Isaque, o carneiro e os bodes do dia da expiação como figuras da morte e ressurreição de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 11:26** · tema: tipologia
-  > Israel tipificava Cristo; os sofrimentos de Israel eram sofrimentos de Cristo
-  _Motivo:_ Israel como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 11:39** · tema: escatologia
-  > A plena bem-aventurança do corpo e da alma não se dará até que se complete o número total dos eleitos, e todos juntos, sem que um preceda o outro, entrem na plena glória e felicidade.
-  _Motivo:_ estado intermediário e consumação ligada ao “número total dos eleitos”
-- **Jamieson, Fausset e Brown · Hebreus 11:39** · tema: escatologia
-  > “é provável que algum acréscimo de bem-aventurança tenha sido concedido às almas santas quando Cristo veio e cumpriu todas as coisas
-  _Motivo:_ especulação sobre acréscimo de bem-aventurança às almas dos santos do AT
-- **Jamieson, Fausset e Brown · Hebreus 11:40** · tema: predestinação
-  > e não alcançarão a plena e final glória no corpo e na alma (a regeneração da criação) até que se complete o número total dos eleitos (incluindo-nos com eles).
-  _Motivo:_ número fixo dos eleitos e consumação escatológica
-- **Jamieson, Fausset e Brown · Hebreus 11:40** · tema: escatologia
-  > {{Heb.9.12}} mostra que o sangue de Cristo, levado por ele ao santuário celestial, abriu pela primeira vez uma entrada no céu
-  _Motivo:_ o autor afirma que o céu só foi aberto aos santos do AT com a morte de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 12:15** · tema: perda da salvação
-  > A imagem é tirada de uma companhia de viajantes, um dos quais se atrasa e assim nunca chega ao fim da longa e trabalhosa jornada [CRISÓSTOMO].
-  _Motivo:_ o autor ensina que o crente pode ficar aquém da graça de Deus e não chegar ao fim
-- **Jamieson, Fausset e Brown · Hebreus 12:16** · tema: perda da salvação
-  > ele dá a entender que precisam exercer santo domínio próprio, se não quiserem, como Esaú, perdê-los.
-  _Motivo:_ o autor afirma que os cristãos podem perder os seus direitos espirituais de primogenitura
-- **Jamieson, Fausset e Brown · Hebreus 12:17** · tema: perda da salvação
-  > A linguagem é moldada para aplicar-se aos desprezadores profanos que voluntariamente lançam fora a graça e buscam o arrependimento (isto é, não o verdadeiro, mas o escape da pena do seu pecado), porém em vão.
-  _Motivo:_ o autor trata dos que lançam fora a graça e não acham arrependimento
-- **Jamieson, Fausset e Brown · Hebreus 12:22** · tema: profecia e escatologia
-  > e da qual a Jerusalém literal restaurada será futuramente a representante terrena, a ser sucedida pela eterna “nova Jerusalém, que desce do céu, da parte de Deus”
-  _Motivo:_ o autor afirma uma futura restauração da Jerusalém literal antes da nova Jerusalém (Israel/milênio)
-- **Jamieson, Fausset e Brown · Hebreus 12:22** · tema: tipologia
-  > O Messias é por excelência “o Primogênito” ({{Heb.1.6}}), e todos os crentes se tornam primogênitos por adoção. Compare o tipo, {{Num.3.12}}; {{Num.3.45}}; {{Num.3.50}}; {{1Pe.1.18}}.
-  _Motivo:_ os primogênitos de Israel como tipo de Cristo e dos crentes
-- **Jamieson, Fausset e Brown · Hebreus 12:23** · tema: profecia e escatologia
-  > Em nenhuma outra passagem se diz que os justos são aperfeiçoados antes da ressurreição e do completamento do número total dos eleitos ({{Rev.6.11}});
-  _Motivo:_ o autor discute o estado intermediário dos mortos e o “número total dos eleitos” (escatologia e eleição)
-- **Jamieson, Fausset e Brown · Hebreus 12:24** · tema: ceia/sacramentos
-  > Assim cai por terra a teoria romana da concomitância do sangue com o corpo, pretexto para dar apenas o pão aos leigos.
-  _Motivo:_ o autor (com Bengel) ensina que o sangue de Cristo está separado do corpo no céu e tira daí argumento sobre a Ceia
-- **Jamieson, Fausset e Brown · Hebreus 12:26** · tema: profecia e escatologia
-  > O abalo começou na primeira vinda do Messias; será completado na sua segunda vinda, com prodígios no mundo da natureza acompanhando a derrubada de todos os reinos que se opõem ao Messias.
-  _Motivo:_ interpretação escatológica do abalo do céu e da terra na segunda vinda
-- **Jamieson, Fausset e Brown · Hebreus 12:27** · tema: obra do Espírito Santo
-  > O Espírito, a semente do novo e celestial ser, não só da alma do crente, mas também do corpo futuro, é um princípio incriado e imortal.
-  _Motivo:_ o autor descreve o Espírito como semente do novo ser na alma e no corpo futuro do crente
-- **Jamieson, Fausset e Brown · Hebreus 13:10** · tema: ceia/sacramentos
-  > Que na Ceia do Senhor não se entende um comer literal do sacrifício de Cristo, mas um comer espiritual, vê-se comparando {{Heb.13.9}} com {{Heb.13.10}}: “com GRAÇA, NÃO com MANJARES”.
-  _Motivo:_ o autor define a natureza da Ceia do Senhor (comer espiritual; a mesa representa o altar, a cruz)
-- **Jamieson, Fausset e Brown · Hebreus 13:11** · tema: tipologia
-  > do qual a sua crucificação fora da porta de Jerusalém é um tipo.
-  _Motivo:_ os corpos das vítimas queimados fora do arraial como figura de Cristo padecendo fora da porta
-- **Jamieson, Fausset e Brown · Hebreus 13:12** · tema: tipologia
-  > Para que o Antítipo cumprisse o tipo.
-  _Motivo:_ Cristo como antítipo das ofertas pelo pecado queimadas fora do arraial
-- **Jamieson, Fausset e Brown · Hebreus 13:13** · tema: tipologia
-  > um vivo tipo do que os hebreus deviam fazer, a saber, sair do culto carnal da Jerusalém terrena para adorar a Deus em Cristo em espírito;
-  _Motivo:_ o tabernáculo levado para fora do arraial ({{Exo.33.7}}) como tipo
-- **Jamieson, Fausset e Brown · Hebreus 13:20** · tema: obra do Espírito Santo
-  > O seu ofício, como o Ungido do Espírito, fazendo dele o meio de nos comunicar o Espírito, a santa unção que desce da Cabeça sobre os membros (compare {{Act.2.36}}).
-  _Motivo:_ o autor trata de Cristo como o meio de comunicar o Espírito aos crentes
-- **Jamieson, Fausset e Brown · Hebreus 13:20** · tema: tipologia
-  > primariamente Moisés, antitipicamente Cristo;
-  _Motivo:_ Moisés, pastor das ovelhas, como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 2:4** · tema: dons
-  > Em grego, “variados poderes (miraculosos)” ({{2Co.12.12}}), concedidos aos apóstolos depois da ascensão.
-  _Motivo:_ o autor liga os poderes miraculosos aos apóstolos
-- **Jamieson, Fausset e Brown · Hebreus 2:4** · tema: obra do Espírito Santo
-  > O dom do Espírito Santo foi dado a Cristo sem medida ({{Jhn.3.34}}), mas a nós é distribuído em várias medidas e operações
-  _Motivo:_ distribuição dos dons do Espírito
-- **Jamieson, Fausset e Brown · Hebreus 2:4** · tema: dons
-  > A vontade livre e soberana de Deus, que atribui um dom do Espírito a um, outro a outro
-  _Motivo:_ os dons do Espírito distribuídos pela vontade soberana de Deus
-- **Jamieson, Fausset e Brown · Hebreus 2:5** · tema: escatologia
-  > Contudo, no mundo presente, natural e social, os anjos são, em certo sentido, governantes mediatos sob Deus; não assim no mundo futuro
-  _Motivo:_ posição sobre o governo dos anjos no mundo presente e no “mundo futuro”
-- **Jamieson, Fausset e Brown · Hebreus 2:9** · tema: cristologia
-  > a morte do corpo e a morte (espiritualmente) da alma, ao ser desamparado pelo Pai
-  _Motivo:_ o autor afirma que Cristo provou a morte espiritual da alma
-- **Jamieson, Fausset e Brown · Hebreus 2:10** · tema: predestinação
-  > a saber, no seu propósito eletivo
-  _Motivo:_ o “trazer muitos filhos à glória” entendido como propósito eletivo de Deus
-- **Jamieson, Fausset e Brown · Hebreus 2:10** · tema: tipologia
-  > assim como Josué, e não Moisés, conduziu o povo à Terra Santa, assim o nosso Josué, ou Jesus, nos conduzirá à herança celestial
-  _Motivo:_ Josué como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 2:11** · tema: predestinação
-  > Deus, no seu amor eletivo, pela obra consumada de Cristo, santifica-os perfeitamente para o serviço de Deus e para o céu, de uma vez por todas
-  _Motivo:_ santificação “de uma vez por todas” dos eleitos para o céu
-- **Jamieson, Fausset e Brown · Hebreus 2:11** · tema: obra do Espírito Santo
-  > depois, eles são progressivamente santificados pelo Espírito transformador
-  _Motivo:_ santificação progressiva pelo Espírito
-- **Jamieson, Fausset e Brown · Hebreus 2:13** · tema: predestinação
-  > indicam o seu direito e propriedade sobre eles desde a eternidade
-  _Motivo:_ os “filhos” considerados como tais no propósito eterno de Deus
-- **Jamieson, Fausset e Brown · Hebreus 2:13** · tema: tipologia
-  > Isaías (que significa “salvação de Jeová”) representava tipicamente o Messias
-  _Motivo:_ Isaías e seus filhos como tipos de Cristo e dos seus
-- **Jamieson, Fausset e Brown · Hebreus 2:14** · tema: predestinação
-  > os que existem no seu propósito eterno, embora não em existência efetiva
-  _Motivo:_ os filhos existentes no propósito eterno
-- **Jamieson, Fausset e Brown · Hebreus 2:14** · tema: tipologia
-  > assim Jesus tornou-se o nosso parente mais próximo pela humanidade que assumiu, a fim de ser o nosso Redentor
-  _Motivo:_ o resgatador parente mais próximo como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 2:17** · tema: predestinação
-  > os seus eleitos dentre toda a humanidade
-  _Motivo:_ os irmãos de Cristo identificados com os eleitos
-- **Jamieson, Fausset e Brown · Hebreus 2:17** · tema: expiação
-  > de nenhum deles se diz, no Antigo ou no Novo Testamento, que propiciou a Deus
-  _Motivo:_ o autor afirma que a justiça divina é propiciada, mas nega que a Escritura diga que o sacrifício “propiciou a Deus”
-- **Jamieson, Fausset e Brown · Hebreus 2:18** · tema: tipologia
-  > Ele é o Salomão antitípico
-  _Motivo:_ Salomão como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 3:5** · tema: tipologia
-  > Para que ele, nas suas instituições típicas, desse a Israel “testemunho das coisas” do evangelho
-  _Motivo:_ as instituições mosaicas como tipos do evangelho
-- **Jamieson, Fausset e Brown · Hebreus 3:6** · tema: perda da salvação
-  > devemos reter as nossas esperanças com tal firmeza que já nos regozijemos
-  _Motivo:_ condição de reter firme a esperança para ser casa de Deus
-- **Jamieson, Fausset e Brown · Hebreus 3:7** · tema: perda da salvação
-  > a que não percam, pela incredulidade, a participação na casa espiritual
-  _Motivo:_ o autor afirma que é possível perder pela incredulidade a participação na casa de Deus
-- **Jamieson, Fausset e Brown · Hebreus 3:8** · tema: predestinação
-  > Esta expressão só aqui é usada a respeito de um ato do próprio homem; geralmente, de um ato de Deus ({{Rom.9.18}}).
-  _Motivo:_ o endurecimento apresentado geralmente como ato de Deus
-- **Jamieson, Fausset e Brown · Hebreus 3:9** · tema: escatologia
-  > A lição que se pretende insinuar aos cristãos hebreus é que o “hoje” deles havia de durar somente entre a primeira pregação do evangelho e a iminente destruição de Jerusalém, a saber, QUARENTA ANOS
-  _Motivo:_ o autor liga os quarenta anos do deserto ao período até a destruição de Jerusalém
-- **Jamieson, Fausset e Brown · Hebreus 3:11** · tema: escatologia
-  > o repouso prometido aos que creem, na sua plena bem-aventurança, era, e ainda é, futuro
-  _Motivo:_ o repouso prometido entendido como futuro, ligado à herança da terra
-- **Jamieson, Fausset e Brown · Hebreus 3:12** · tema: perda da salvação
-  > Deus castiga tais apóstatas na mesma moeda: ele se aparta deles — a pior das desgraças.
-  _Motivo:_ o autor trata da apostasia e do castigo dos que se apartam de Deus
-- **Jamieson, Fausset e Brown · Hebreus 3:12** · tema: perda da salvação
-  > Apostatar de Cristo é apostatar do Deus vivo ({{Heb.2.3}}).
-  _Motivo:_ advertência sobre apostasia
-- **Jamieson, Fausset e Brown · Hebreus 3:15** · tema: perda da salvação
-  > considerando {{Heb.3.15}} como prova de que temos de “reter… a confiança… até ao fim” para sermos “participantes de Cristo”
-  _Motivo:_ perseverar até o fim como condição para ser participante de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 4:1** · tema: tipologia
-  > O descanso celestial de Deus, do qual Canaã é o tipo.
-  _Motivo:_ Canaã como tipo do descanso celestial
-- **Jamieson, Fausset e Brown · Hebreus 4:9** · tema: sábado
-  > Este versículo estabelece indiretamente que a obrigação do sábado ainda continua; pois o tipo continua até que o antítipo o substitua
-  _Motivo:_ o autor afirma que a obrigação do sábado continua para os cristãos até a volta de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 4:9** · tema: tipologia
-  > é Jesus, o antítipo de Josué, quem nos introduz no descanso celestial.
-  _Motivo:_ Josué como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 4:10** · tema: tipologia
-  > provavelmente alude em particular a Jesus, o Josué antitípico
-  _Motivo:_ Josué como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 4:14** · tema: tipologia
-  > o arquétipo e o antítipo do sumo sacerdote da lei.
-  _Motivo:_ o sumo sacerdote levítico como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 4:15** · tema: tipologia
-  > Compare Arão, o tipo, levando os nomes das doze tribos no peitoral do juízo sobre o coração
-  _Motivo:_ Arão como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 5:5** · tema: cristologia
-  > Cristo não se constituiu a si mesmo Filho de Deus, mas era desde a eternidade o unigênito do Pai.
-  _Motivo:_ o autor afirma a filiação eterna do Filho
-- **Jamieson, Fausset e Brown · Hebreus 5:5** · tema: tipologia
-  > A ligação entre filiação e sacerdócio é tipificada no título hebraico de sacerdotes dado aos filhos de Davi ({{2Sa.8.18}}).
-  _Motivo:_ os filhos de Davi como figura da união de filiação e sacerdócio em Cristo
-- **Jamieson, Fausset e Brown · Hebreus 5:6** · tema: tipologia
-  > O fato de Paulo escolher como tipo de Cristo alguém que não era da descendência de Abraão
-  _Motivo:_ Melquisedeque e o sacerdócio araônico como figuras de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 5:7** · tema: cristologia
-  > O cálice da morte do qual orou para ser livre não era a morte corporal, mas a espiritual, isto é, a separação (temporária) da sua alma humana da luz do rosto de Deus.
-  _Motivo:_ o autor interpreta o temor de Cristo como “morte espiritual”, separação temporária do Pai
-- **Jamieson, Fausset e Brown · Hebreus 6:2** · tema: batismo
-  > Emparelhada com a “imposição das mãos”, visto que esta se seguia ao batismo cristão, e corresponde ao rito da confirmação nas igrejas episcopais.
-  _Motivo:_ o autor liga a imposição das mãos ao batismo e ao rito da confirmação, com o dom do Espírito Santo
-- **Jamieson, Fausset e Brown · Hebreus 6:4** · tema: batismo
-  > Iluminados de uma vez por todas pela palavra de Deus ensinada em ligação com o “batismo”
-  _Motivo:_ o autor associa a iluminação ao batismo
-- **Jamieson, Fausset e Brown · Hebreus 6:4** · tema: dons
-  > a qual era então geralmente acompanhada da comunicação do Espírito Santo em dons miraculosos.
-  _Motivo:_ o autor situa os dons miraculosos do Espírito “então”, na imposição das mãos após o batismo
-- **Jamieson, Fausset e Brown · Hebreus 6:5** · tema: dons
-  > Os poderes deste novo mundo espiritual, em parte exibidos naquele tempo em milagres exteriores, e que então, como agora, consistem especialmente nas influências vivificadoras interiores do Espírito
-  _Motivo:_ o autor sugere que os milagres exteriores eram próprios daquele tempo
-- **Jamieson, Fausset e Brown · Hebreus 6:5** · tema: tipologia
-  > A promessa de Canaã a Israel, no Antigo Testamento, tipificava “a boa palavra” da promessa de Deus do descanso celestial ({{Heb.4.1-16}}).
-  _Motivo:_ Canaã como figura do descanso celestial
-- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: predestinação/eleição
-  > mas certamente não que sejam “os eleitos”, pois estes nunca podem cair, sendo escolhidos para a vida eterna ({{Jhn.10.28}}).
-  _Motivo:_ o autor afirma que os eleitos nunca podem cair (perseverança garantida)
-- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: perda da salvação
-  > Os eleitos permanecem em Cristo, ouvem e obedecem continuamente à sua voz, e não caem.
-  _Motivo:_ perseverança garantida dos eleitos
-- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: perda da salvação
-  > Tal pessoa nunca foi verdadeiramente um discípulo de Cristo guiado pelo Espírito ({{Rom.8.14-17}}).
-  _Motivo:_ o autor nega que quem cai tenha sido verdadeiro discípulo (citando Tholuck)
-- **Jamieson, Fausset e Brown · Hebreus 6:6** · tema: perda da salvação
-  > Esta passagem implica que pessoas podem ser em certo sentido “renovadas” e, contudo, cair definitivamente
-  _Motivo:_ o autor admite queda definitiva de quem foi em certo sentido renovado pelo Espírito
-- **Jamieson, Fausset e Brown · Hebreus 6:7** · tema: predestinação/eleição
-  > A chuva do céu cai tanto sobre os eleitos como sobre os apóstatas.
-  _Motivo:_ distinção entre eleitos e apóstatas
-- **Jamieson, Fausset e Brown · Hebreus 6:18** · tema: tipologia
-  > Quedes, isto é, “santo”, indica a santidade de Jesus, o nosso Refúgio.
-  _Motivo:_ as seis cidades de refúgio como figuras de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 6:20** · tema: tipologia
-  > assim como o sumo sacerdote araônico entrava no Lugar Santíssimo uma vez por ano para fazer propiciação pelo povo.
-  _Motivo:_ o sumo sacerdote araônico como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 7:2** · tema: tipologia
-  > a patriarcal foi a verdadeira precursora da de Cristo, a qual, como a de Melquisedeque, une a realeza e o sacerdócio
-  _Motivo:_ o sacerdócio de Melquisedeque como figura do de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 7:2** · tema: predestinação/eleição
-  > Melquisedeque é uma amostra de como Deus preserva, em meio à apostasia geral, um remanescente eleito.
-  _Motivo:_ menção ao remanescente eleito preservado por Deus
-- **Jamieson, Fausset e Brown · Hebreus 7:2** · tema: tipologia
-  > Não só o seu próprio nome, mas também o da cidade que governava tinha um significado típico, a saber, paz.
-  _Motivo:_ Melquisedeque, rei de justiça e de paz, como figura de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 7:3** · tema: tipologia
-  > o que, do ponto de vista típico, representa o sacerdócio eterno de Cristo, sem princípio nem fim.
-  _Motivo:_ longa exposição de Melquisedeque como tipo de Cristo; nega que fosse um ser sobre-humano, o Espírito Santo ou o Verbo
-- **Jamieson, Fausset e Brown · Hebreus 7:3** · tema: cristologia
-  > Como homem, Cristo não teve pai; como Deus, não teve mãe.
-  _Motivo:_ afirmação sobre as duas naturezas de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 7:8** · tema: tipologia
-  > assim também o sacerdócio levítico foi parentético e temporário, entre o sacerdócio tipicamente duradouro de Melquisedeque e a sua realização antitípica em nosso Sumo Sacerdote que permanece para sempre, Cristo.
-  _Motivo:_ tipo e antítipo no sacerdócio
-- **Jamieson, Fausset e Brown · Hebreus 7:10** · tema: cristologia
-  > Não assim Cristo, que recebeu de Abraão apenas a sua carne, e não também a mancha da carne.
-  _Motivo:_ concepção sobrenatural e isenção de Cristo do pecado original
-- **Jamieson, Fausset e Brown · Hebreus 7:25** · tema: perda da salvação
-  > donde se segue o resultado de que nunca podemos ser separados do amor de Deus em Cristo.
-  _Motivo:_ a intercessão contínua de Cristo apresentada como garantia de que o crente nunca pode se perder
-- **Jamieson, Fausset e Brown · Hebreus 7:25** · tema: predestinação/eleição
-  > Ele intercede somente pelos que se chegam a Deus por meio dele, não pelo mundo incrédulo
-  _Motivo:_ restrição da intercessão de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 7:26** · tema: cristologia
-  > Isso prova que Jesus é DEUS.
-  _Motivo:_ afirmação da divindade de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 8:2** · tema: tipologia
-  > Por meio do seu corpo glorificado, como tabernáculo, Cristo passa ao “Santo dos Santos” celestial
-  _Motivo:_ o tabernáculo como figura do corpo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 8:3** · tema: predestinação/eleição
-  > E dali é tornado eficaz para aspergir os crentes, como fim da eleição deles
-  _Motivo:_ a aspersão do sangue como fim da eleição
-- **Jamieson, Fausset e Brown · Hebreus 8:8** · tema: Israel
-  > e que há de cumprir-se mais plenamente no futuro, no retorno de Israel à sua própria terra
-  _Motivo:_ o autor espera restauração literal futura de Israel à sua terra
-- **Jamieson, Fausset e Brown · Hebreus 8:8** · tema: Israel
-  > Assim como ambos participaram do exílio, assim ambos participarão da restauração literal e espiritual.
-  _Motivo:_ restauração literal futura das dez tribos e de Judá
-- **Jamieson, Fausset e Brown · Hebreus 8:9** · tema: obra do Espírito Santo
-  > A nova aliança nos capacita a obedecer pelo impulso interior do Espírito, que produz amor por causa do perdão dos nossos pecados.
-  _Motivo:_ o Espírito como poder da obediência na nova aliança
-- **Jamieson, Fausset e Brown · Hebreus 8:9** · tema: tipologia
-  > exceto no tempo de Davi e nos primeiros anos de Salomão (o tipo do reinado do Messias)
-  _Motivo:_ Salomão como figura do reinado do Messias; a lei como quadro típico do evangelho
-- **Jamieson, Fausset e Brown · Hebreus 8:10** · tema: Israel
-  > e o estarão no reino literal de Israel restaurado, que há de vir.
-  _Motivo:_ o autor espera um reino literal de Israel restaurado no futuro
-- **Jamieson, Fausset e Brown · Hebreus 8:11** · tema: obra do Espírito Santo
-  > sob a nova aliança, o Espírito Santo ensina cada crente.
-  _Motivo:_ o Espírito Santo como mestre de cada crente na nova aliança
-- **Jamieson, Fausset e Brown · Hebreus 9:2** · tema: ceia
-  > assim a Eucaristia continua até a nossa entrada no Santo dos Santos celestial
-  _Motivo:_ relaciona os pães da proposição à Eucaristia
-- **Jamieson, Fausset e Brown · Hebreus 9:4** · tema: tipologia
-  > O rasgar do véu por Cristo trouxe os antítipos do altar, do candelabro e dos pães da proposição do lugar santo anterior para o lugar santíssimo, o céu.
-  _Motivo:_ mobília do tabernáculo como tipos
-- **Jamieson, Fausset e Brown · Hebreus 9:5** · tema: escatologia
-  > mas na maioria das vezes aos remidos eleitos, por meio dos quais Deus governará futuramente o mundo e manifestará a sua multiforme sabedoria: a humanidade redimida, reunindo em si e consigo as mais altas formas da vida criada subordinada; não anjos.
-  _Motivo:_ interpreta os querubins como os remidos que governarão o mundo, não anjos
-- **Jamieson, Fausset e Brown · Hebreus 9:5** · tema: ceia
-  > assim como na Ceia do Senhor os crentes, o Israel espiritual, participando todos do único pão e tornando-se um só pão e um só corpo, se apresentam diante do Senhor como consagrados a ele
-  _Motivo:_ interpretação da Ceia (Tholuck)
-- **Jamieson, Fausset e Brown · Hebreus 9:8** · tema: inspiração
-  > O próprio Moisés não compreendia o significado típico
-  _Motivo:_ afirma que Moisés não compreendia o sentido do que escreveu
-- **Jamieson, Fausset e Brown · Hebreus 9:11** · tema: tipologia
-  > assim Cristo entrou no lugar santíssimo celestial em seu corpo glorificado.
-  _Motivo:_ vestes do sumo sacerdote como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 9:12** · tema: tipologia
-  > A morte de Cristo é simbolizada pelo bode morto; a sua ressurreição para a vida, pelo bode vivo enviado.
-  _Motivo:_ bodes do dia da expiação como tipos
-- **Jamieson, Fausset e Brown · Hebreus 9:13** · tema: tipologia
-  > Assim como ela era morta fora do arraial, assim também Cristo
-  _Motivo:_ novilha vermelha como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 9:15** · tema: predestinação
-  > Os “chamados” são os “herdeiros” eleitos
-  _Motivo:_ identifica os chamados com os eleitos
-- **Jamieson, Fausset e Brown · Hebreus 9:16** · tema: predestinação
-  > as condições são cumpridas por Cristo, não por nós, exceto que devemos crer, mas até isto Deus opera em seu povo.
-  _Motivo:_ a fé como obra de Deus no eleito (pode sugerir graça irresistível)
-- **Jamieson, Fausset e Brown · Hebreus 9:16** · tema: cristologia
-  > a morte de Jesus simbolizaria a morte de Deus (?) na pessoa da vítima mediadora
-  _Motivo:_ opinião alheia que o autor rejeita, sobre a “morte de Deus”
-- **Jamieson, Fausset e Brown · Hebreus 9:16** · tema: ceia
-  > e um selo, o sacramento da Ceia do Senhor, o sinal do seu sangue com que o testamento é primariamente selado.
-  _Motivo:_ Ceia como sacramento e selo
-- **Jamieson, Fausset e Brown · Hebreus 9:19** · tema: tipologia
-  > Assim Jesus usou um manto escarlate, emblema dos pecados de tinta profunda que levava sobre si
-  _Motivo:_ escarlate como tipo
-- **Jamieson, Fausset e Brown · Hebreus 9:20** · tema: ceia
-  > Cristo selou o testamento com o seu sangue, do qual a Ceia do Senhor é o sinal sacramental.
-  _Motivo:_ Ceia como sinal sacramental
-- **Jamieson, Fausset e Brown · Hebreus 9:20** · tema: espirito
-  > e nos capacitará, pondo em nós o seu Espírito, a cumprir tudo em nossa santificação, agora progressiva e por fim completa.
-  _Motivo:_ obra do Espírito na santificação
-- **Jamieson, Fausset e Brown · Hebreus 9:23** · tema: escatologia
-  > A expiação de Cristo teve também o efeito de lançar Satanás fora do céu
-  _Motivo:_ Satanás lançado do céu pela expiação
-- **Jamieson, Fausset e Brown · Hebreus 9:26** · tema: ceia
-  > A ficção romana de um sacrifício INCRUENTO na missa contradiz a sua afirmação de que o sangue de Cristo está presente no vinho
-  _Motivo:_ polêmica contra a missa católica
-- **Jamieson, Fausset e Brown · Hebreus 9:26** · tema: escatologia
-  > A última era, além da qual não se deve esperar nenhuma outra antes da breve segunda vinda de Cristo
-  _Motivo:_ segunda vinda próxima; última era
-- **Jamieson, Fausset e Brown · Hebreus 9:27** · tema: escatologia
-  > O estado intermediário é um estado de expectativa alegre, ou então angustiada e temerosa, do “juízo”
-  _Motivo:_ estado intermediário e juízo
-- **Jamieson, Fausset e Brown · Hebreus 9:28** · tema: tipologia
-  > assim como Abraão não poupou Isaque, mas o ofereceu
-  _Motivo:_ Isaque como tipo de Cristo
-- **Jamieson, Fausset e Brown · Hebreus 9:28** · tema: predestinação
-  > Não em oposição a todos, mas a poucos.
-  _Motivo:_ alcance da expiação (“muitos”)
-- **Jamieson, Fausset e Brown · Hebreus 9:28** · tema: escatologia
-  > o seu ofício real será plenamente manifestado na sua segunda vinda e depois dela.
-  _Motivo:_ reino de Cristo após a segunda vinda
+- **Adam Clarke · Tiago 2:5** · tema: predestinação/eleição
+  > Estes creram no Senhor Jesus e acharam a sua salvação, enquanto os ricos o desprezaram, o negligenciaram e o perseguiram.
+  _Motivo:_ o autor interpreta a escolha dos pobres por Deus a partir da resposta de fé deles
+- **Adam Clarke · Tiago 2:7** · tema: ofensivo
+  > Aproveitavam toda ocasião para difamar o nome cristão e a fé cristã, e têm sido, desde o princípio até hoje, famosos pelas suas blasfêmias contra Cristo e a sua religião.
+  _Motivo:_ generalização negativa sobre os judeus até os dias atuais
+- **Adam Clarke · Tiago 2:14** · tema: inspiração
+  > Lutero, supondo que Tiago de fato ensinava a doutrina da justificação pelas obras, que o seu bom senso lhe mostrava ser absolutamente insuficiente para a salvação, foi levado a condenar a epístola inteiramente, como uma produção não autenticada pelo Espírito Santo e, por conseguinte, indigna de qualquer consideração; por isso a chamou <i>epistola straminea</i>, uma epístola de palha, boa apenas para ser queimada.
+  _Motivo:_ relata a rejeição da inspiração de Tiago por Lutero (o autor não a endossa)
+- **Adam Clarke · Tiago 2:22** · tema: perda da salvação
+  > Até a verdadeira fé logo morrerá, se quem a possui não viver no espírito de obediência.
+  _Motivo:_ o autor afirma que a fé verdadeira pode morrer
+- **Adam Clarke · Tiago 2:24** · tema: perda da salvação
+  > pois o Espírito de Deus teria sido entristecido, e o seu princípio de fé teria perecido.
+  _Motivo:_ o autor afirma que a desobediência faz perecer a fé do justificado
+- **Adam Clarke · Tiago 4:5** · tema: obra do Espírito Santo
+  > Todo cristão genuíno é habitação do Espírito Santo, e esse Espírito προς φθονον επιποθει, suscita fortes desejos contra a inveja; um homem não deve supor que é cristão se tem um coração invejoso ou cobiçoso.
+  _Motivo:_ o autor afirma que todo cristão genuíno é habitação do Espírito e que o Espírito age contra a inveja
+- **Adam Clarke · Tiago 4:7** · tema: predestinação
+  > Por mais forte que seja, Deus nunca lhe permite vencer o homem que continua a resistir-lhe; ele não pode forçar a vontade humana.
+  _Motivo:_ o autor afirma a liberdade da vontade humana diante da tentação
+- **Adam Clarke · Tiago 4:8** · tema: obra do Espírito Santo
+  > 2. Que Deus separa a culpa da sua consciência e o pecado da sua alma, e assim o torna santo interna e externamente.
+  _Motivo:_ o autor define a santificação como dupla: consagração do homem e purificação interior operada por Deus
+- **Jamieson, Fausset e Brown · Tiago 1:18** · tema: obra do Espírito Santo
+  > Espiritualmente: ato realizado de uma vez por todas ({{1Pe.1.3}}; {{1Pe.1.23}}).
+  _Motivo:_ a regeneração como ato realizado de uma vez por todas
+- **Jamieson, Fausset e Brown · Tiago 1:18** · tema: obra do Espírito Santo
+  > É o meio objetivo, assim como a fé é o meio de apropriação da regeneração, sendo o Espírito Santo o agente eficiente.
+  _Motivo:_ o Espírito Santo como agente eficiente da regeneração
+- **Jamieson, Fausset e Brown · Tiago 1:21** · tema: obra do Espírito Santo
+  > A palavra do evangelho, cujo atributo próprio é ser enxertada pelo Espírito Santo, de modo a ser incorporada vivamente ao crente
+  _Motivo:_ o Espírito Santo enxerta a palavra no crente
+- **Jamieson, Fausset e Brown · Tiago 1:25** · tema: obra do Espírito Santo
+  > O princípio do amor toma o lugar da letra da lei, de modo que, pelo Espírito, eles estão livres do jugo do pecado e livres para obedecer por instinto espontâneo
+  _Motivo:_ a liberdade do crente pela obra do Espírito em relação à lei
+- **Jamieson, Fausset e Brown · Tiago 5:1** · tema: escatologia
+  > primariamente, na destruição de Jerusalém; por fim, na sua vinda visível para julgar o mundo.
+  _Motivo:_ o autor aplica as misérias primariamente à destruição de Jerusalém e por fim à vinda visível de Cristo
+- **Jamieson, Fausset e Brown · Tiago 5:7** · tema: obra do Espírito Santo
+  > A chuva serôdia que há de preceder a vindoura colheita espiritual será provavelmente outro derramamento do Espírito Santo semelhante ao do Pentecostes.
+  _Motivo:_ o autor interpreta a chuva serôdia como futuro derramamento do Espírito antes da colheita final
+- **Jamieson, Fausset e Brown · Tiago 5:9** · tema: escatologia
+  > Refere-se primariamente à vinda do Senhor para destruir Jerusalém; e, em última instância, à sua nova vinda visível para o juízo.
+  _Motivo:_ interpretação da vinda do Senhor como primariamente a destruição de Jerusalém
+- **Jamieson, Fausset e Brown · Tiago 5:14** · tema: dons
+  > Agora que o dom miraculoso de cura foi retirado na maior parte, usar o sinal onde falta a realidade seria superstição sem sentido.
+  _Motivo:_ o autor afirma que o dom de cura foi em grande parte retirado e que a unção com azeite hoje seria superstição
+- **Jamieson, Fausset e Brown · Tiago 5:14** · tema: dons
+  > “Usem o azeite os que pelas suas orações podem obter a cura dos enfermos; os que não podem fazer isso, abstenham-se de usar o sinal vazio” [WHITAKER].
+  _Motivo:_ citação que desaconselha a unção com óleo onde não há o dom de cura
+- **Jamieson, Fausset e Brown · Tiago 5:14** · tema: sacramentos
+  > A extrema-unção romana é ministrada àqueles cuja vida já é dada por perdida, para curar a alma, ao passo que a unção de Tiago era para curar o corpo.
+  _Motivo:_ posição sobre a unção com óleo e a extrema-unção
+- **Jamieson, Fausset e Brown · Tiago 5:15** · tema: sacramentos
+  > A absolvição dos enfermos, mantida na Igreja da Inglaterra, refere-se aos pecados que o enfermo confessa ({{Jas.5.16}}) e dos quais se arrepende
+  _Motivo:_ o autor aprova a absolvição dos enfermos praticada na Igreja da Inglaterra
+- **Jamieson, Fausset e Brown · Tiago 5:16** · tema: sacramentos
+  > A Igreja da Inglaterra a recomenda em certos casos.
+  _Motivo:_ posição sobre a confissão a ministros
+- **Jamieson, Fausset e Brown · Tiago 5:16** · tema: dons
+  > mas o seu pedido particular pela cura de outro era então provavelmente concedido quando ele era alguém que possuía um carisma especial do Espírito.
+  _Motivo:_ o autor liga a cura pela oração a um carisma especial daquela época
+- **Jamieson, Fausset e Brown · Tiago 5:18** · tema: escatologia
+  > Três anos e meio é também o tempo em que profetizam as duas testemunhas
+  _Motivo:_ relação com as duas testemunhas do Apocalipse
 
