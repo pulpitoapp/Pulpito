@@ -139,6 +139,54 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
+- **Albert Barnes · Colossenses 1:0** · tema: inspiração
+  > Nem há nada de improvável ou absurdo na suposição de que um livro inspirado tenha se perdido.
+  _Motivo:_ o autor afirma que uma epístola inspirada de Paulo (a de Laodiceia) se perdeu
+- **Albert Barnes · Colossenses 1:8** · tema: obra do Espírito Santo
+  > Não era mera afeição natural, mas amor operado no coração deles pela ação do Espírito Santo.
+  _Motivo:_ afirma o amor cristão como obra do Espírito Santo
+- **Albert Barnes · Colossenses 1:13** · tema: obra do Espírito Santo
+  > Essa mudança se faz na regeneração, pela qual passamos do reino das trevas para o reino da luz;
+  _Motivo:_ posição sobre a regeneração como a transferência ao reino da luz
+- **Albert Barnes · Colossenses 1:15** · tema: cristologia
+  > A expressão não significa que ele foi “gerado antes de todas as criaturas”, como muitas vezes se explica, mas refere-se ao simples fato de que ele ocupa a posição mais alta sobre a criação.
+  _Motivo:_ o autor rejeita a leitura de “primogênito” como geração eterna do Filho (Barnes nega a filiação eterna)
+- **Albert Barnes · Colossenses 1:20** · tema: expiação
+  > O único efeito do sangue da expiação sobre as “coisas” do céu, ao efetuar a reconciliação, é tornar compatível que Deus esteja em paz com os pecadores.
+  _Motivo:_ visão governamental da expiação, sem afirmar o castigo substitutivo
+- **Albert Barnes · Colossenses 1:21** · tema: expiação
+  > Toda a mudança para produzir isto é da parte do homem, pois Deus não pode mudar, e não há razão por que devesse mudar, se pudesse.
+  _Motivo:_ reconciliação apresentada só como mudança no homem
+- **Albert Barnes · Colossenses 1:22** · tema: expiação
+  > vindicando a sua verdade e a sua justiça e mantendo os princípios do seu governo tanto como se o próprio pecador tivesse sofrido a pena da lei
+  _Motivo:_ teoria governamental: a morte de Cristo equivale a, mas não é, a pena levada em nosso lugar
+- **Albert Barnes · Colossenses 1:22** · tema: expiação
+  > A lei não os acusará, pois a morte do seu Redentor fez tanto para honrá-la quanto o teria feito o castigo deles mesmos;
+  _Motivo:_ mesma visão governamental da expiação
+- **Albert Barnes · Colossenses 1:23** · tema: perda da salvação
+  > O sentido é que será impossível ser salvo, a não ser que continuemos a levar uma vida digna do evangelho.
+  _Motivo:_ a salvação final condicionada à perseverança (concorda com o critério, mas é posição doutrinária)
+- **Albert Barnes · Colossenses 1:28** · tema: predestinação
+  > Ele o cria adequado para salvar todo homem;
+  _Motivo:_ o evangelho oferecido e adequado a todos (expiação universal)
+- **Albert Barnes · Colossenses 2:12** · tema: batismo
+  > A crença nisto é mostrada pelo nosso batismo, qualquer que seja o modo em que essa ordenança seja realizada, e tão bem mostrada num modo como em outro.
+  _Motivo:_ o autor afirma que o modo do batismo (imersão ou outro) é indiferente
+- **Albert Barnes · Colossenses 2:14** · tema: tipologia
+  > visto que tudo o que elas se destinavam a tipificar fora agora cumprido de maneira melhor.
+  _Motivo:_ o autor afirma que as ordenanças mosaicas tipificavam o que se cumpriu em Cristo
+- **Albert Barnes · Colossenses 2:16** · tema: sábado
+  > Estes mandamentos são, pela própria natureza da lei moral, de obrigação perpétua e universal.
+  _Motivo:_ o autor sustenta que o mandamento do sábado continua obrigatório e que o texto se refere só aos sábados cerimoniais
+- **Albert Barnes · Colossenses 2:17** · tema: tipologia
+  > Entre as próprias coisas que estão em Cristo e as que apenas as representavam ou prefiguravam, há tanta diferença quanto entre um corpo e uma sombra
+  _Motivo:_ o autor apresenta as festas e ritos do AT como sombras que prefiguravam Cristo
+- **Albert Barnes · Colossenses 2:18** · tema: perda da salvação
+  > O único modo de assegurar o prêmio era prosseguir na corrida que então corriam;
+  _Motivo:_ o autor afirma que a coroa pode ser perdida por quem volta atrás; conferir o alcance (prêmio ou salvação)
+- **Albert Barnes · Colossenses 2:23** · tema: escatologia
+  > Ele voltará do céu; ressuscitará todos os mortos; e subirá de novo, à vista do universo, aos seus céus nativos, com todas as suas hostes resgatadas
+  _Motivo:_ visão escatológica de volta de Cristo com ressurreição geral e retorno imediato ao céu, sem milênio nem arrebatamento
 - **Albert Barnes · Colossenses 3:3** · tema: perda da salvação
   > Ela tem esta garantia: está com o Redentor, e ele está na presença de Deus; e assim nada pode alcançá-la nem tirá-la.
   _Motivo:_ o autor afirma que a vida eterna do crente está tão segura que nada pode tirá-la (tendência à perseverança garantida)
@@ -688,67 +736,28 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Colossenses 4:12** · tema: obra do Espírito Santo
   > Esta é uma persuasão tal como o Espírito de Deus, por meio do Evangelho, dá a todo homem sincero e fiel; e dela nasce a sólida felicidade do cristão genuíno.
   _Motivo:_ o autor afirma a plena certeza dada pelo Espírito (testemunho do Espírito)
-- **Jamieson, Fausset e Brown · Filipenses 1:1** · tema: dons
-  > O Espírito indicava assim que as igrejas deviam voltar os olhos para os seus próprios pastores, agora que os dons miraculosos estavam passando para a providência ordinária de Deus, e que a presença dos apóstolos inspirados, dispensadores desses dons, ia ser retirada [PALEY, <i>Horae Paulinae</i>].
-  _Motivo:_ sugere a cessação dos dons miraculosos após a era apostólica
-- **Jamieson, Fausset e Brown · Filipenses 1:6** · tema: perda da salvação
-  > Assim como Deus não rejeitou Israel para sempre, embora o castigasse por algum tempo, assim também não rejeitará o Israel espiritual ({{Deu.33.3}}; {{Isa.27.3}}; {{1Pe.1.5}}).
-  _Motivo:_ o autor apresenta a perseverança dos santos como garantida (obra que Deus certamente concluirá)
-- **Jamieson, Fausset e Brown · Filipenses 1:6** · tema: escatologia
-  > A vinda do Senhor, que Deus quis que em todas as épocas da igreja fosse considerada próxima, deve ser o alvo posto diante da mente dos crentes, mais do que a sua própria morte.
-  _Motivo:_ posição sobre a iminência da vinda do Senhor
-- **Jamieson, Fausset e Brown · Filipenses 1:23** · tema: escatologia
-  > A vida eterna parcial se dá no intervalo entre a morte e o segundo advento de Cristo; a perfeita, nesse advento [BISPO PEARSON].
-  _Motivo:_ estado intermediário dos mortos e negação do sono da alma
-- **Jamieson, Fausset e Brown · Filipenses 1:25** · tema: dons
-  > Por indicações proféticas do Espírito.
-  _Motivo:_ atribui a Paulo revelação profética do Espírito sobre o seu futuro
-- **Jamieson, Fausset e Brown · Filipenses 1:29** · tema: predestinação
-  > A fé é dom de Deus ({{Eph.2.8}}), não operada na alma pela vontade do homem, mas pelo Espírito Santo ({{Jhn.1.12-13}}).
-  _Motivo:_ a fé como dom exclusivo de Deus, sem participação da vontade humana
-- **Jamieson, Fausset e Brown · Filipenses 2:6** · tema: cristologia
-  > pois ele nunca se esvaziou da plenitude da sua divindade, ou do seu “SER igual a Deus”; mas entre o seu estar “em FORMA (isto é, a gloriosa manifestação exterior) de Deus” e o seu “tomar a forma de servo”
-  _Motivo:_ interpretação do esvaziamento (kenosis) de Cristo
-- **Jamieson, Fausset e Brown · Filipenses 2:6** · tema: tipologia
-  > Um vislumbre dele “em forma de Deus”, antes da sua encarnação, foi dado a Moisés ({{Exo.24.10-11}}), a Arão etc.
-  _Motivo:_ aparição de Cristo pré-encarnado no Antigo Testamento
-- **Jamieson, Fausset e Brown · Filipenses 2:7** · tema: tipologia
-  > ver a nota em {{Heb.10.5}}; cf. {{Exo.21.5-6}} e {{Psa.40.6}}, o que prova que foi no momento em que assumiu um corpo que ele tomou “a forma de servo”
-  _Motivo:_ o servo de orelha furada e a venda pelo preço de um escravo como figuras de Cristo
-- **Jamieson, Fausset e Brown · Filipenses 2:11** · tema: cristologia
-  > O grande fim do ofício e do reino mediador de Cristo, que cessará quando esse fim tiver sido plenamente alcançado
-  _Motivo:_ afirma que o reino mediador de Cristo cessará
-- **Jamieson, Fausset e Brown · Filipenses 2:12** · tema: perda da salvação
-  > não temor servil, mas trêmula ansiedade de não ficar aquém do alvo
-  _Motivo:_ o temor de ficar aquém da promessa (Hb 4:1)
-- **Jamieson, Fausset e Brown · Filipenses 2:13** · tema: predestinação
-  > Não podemos por nós mesmos abraçar o evangelho da graça: “o querer” ({{Psa.110.3}}; {{2Co.3.5}}) vem unicamente do dom de Deus a quem ele quer ({{Jhn.6.44}}; {{Jhn.6.65}}); assim também o poder de “efetuar” (antes, “operar eficazmente”, pois o grego é o mesmo de “opera em”), isto é, a perseverança eficaz até o fim, é inteiramente dom de Deus ({{Php.1.6}}; {{Heb.13.21}}).
-  _Motivo:_ graça eficaz dada a quem Deus quer e perseverança como dom exclusivo de Deus
-- **Jamieson, Fausset e Brown · Filipenses 2:17** · tema: escatologia
-  > pois em todas as épocas Cristo quis que os cristãos estivessem preparados para a sua vinda como próxima
-  _Motivo:_ iminência da vinda de Cristo
-- **Jamieson, Fausset e Brown · Filipenses 2:27** · tema: dons
-  > A doença de Epafrodito prova que os apóstolos não tinham ordinariamente o dom permanente de milagres, assim como não tinham o de inspiração: ambos lhes eram concedidos só para cada ocasião particular, conforme o Espírito julgava conveniente.
-  _Motivo:_ posição sobre o caráter ocasional dos dons de cura e da inspiração apostólica
-- **Jamieson, Fausset e Brown · Filipenses 3:2** · tema: ofensivo
-  > Os judeus consideravam os gentios “cães” ({{Mat.15.26}}); mas, pela sua própria incredulidade, deixaram de ser o verdadeiro Israel e se tornaram “cães” (cf. {{Isa.56.10-11}}).
-  _Motivo:_ o autor aplica aos judeus incrédulos o termo “cães” e afirma que deixaram de ser o verdadeiro Israel
-- **Jamieson, Fausset e Brown · Filipenses 3:3** · tema: obra do Espírito Santo
-  > O culto cristão é espiritual, procede das operações interiores do Espírito Santo, e não se refere a certos atos isolados, mas abrange a vida inteira ({{Rom.12.1}}).
-  _Motivo:_ o culto cristão como obra interior do Espírito Santo
-- **Jamieson, Fausset e Brown · Filipenses 3:9** · tema: expiação
-  > Por isso ela inclui a essência de uma nova disposição e pode facilmente passar para a ideia de santificação, embora as duas ideias sejam originalmente distintas.
-  _Motivo:_ Neander aproxima a justiça da fé (imputada) da santificação; conferir se não enfraquece a justiça de Cristo atribuída ao crente
-- **Jamieson, Fausset e Brown · Filipenses 3:11** · tema: escatologia
-  > a saber, a primeira ressurreição, a dos crentes na vinda de Cristo ({{1Co.15.23}}; {{1Th.4.15}}; {{Rev.20.5-6}}).
-  _Motivo:_ primeira ressurreição dos crentes na vinda de Cristo, distinta da dos demais mortos
-- **Jamieson, Fausset e Brown · Filipenses 3:20** · tema: tipologia
-  > e, assim como os israelitas ficavam do lado de fora do tabernáculo, esperando a volta de Arão (cf. {{Luk.1.21}}), assim nós devemos olhar para os céus, esperando de lá a Cristo.
-  _Motivo:_ Arão e o Santo dos Santos como figura de Cristo, Sumo Sacerdote
-- **Jamieson, Fausset e Brown · Filipenses 4:5** · tema: escatologia
-  > A breve volta do Senhor é o grande motivo de toda graça cristã
-  _Motivo:_ o autor interpreta “Perto está o Senhor” como a iminente segunda vinda de Cristo
-- **Jamieson, Fausset e Brown · Filipenses 4:11** · tema: obra do Espírito Santo
-  > Eu, de minha parte, aprendi, pelo ensino do Espírito Santo e pelos tratos da Providência
-  _Motivo:_ o autor atribui ao ensino do Espírito Santo o contentamento de Paulo
+- **Jamieson, Fausset e Brown · Colossenses 3:1** · tema: batismo
+  > (a saber, na vossa conversão e no vosso batismo, {{Rom.6.4}})
+  _Motivo:_ o autor liga a ressurreição com Cristo à conversão e ao batismo
+- **Jamieson, Fausset e Brown · Colossenses 3:3** · tema: predestinação
+  > A nossa “vida” está “reservada” para nós em Deus ({{Col.1.5}}) e está assegurada pelo decreto daquele que é invisível ao mundo ({{2Ti.4.8}}).
+  _Motivo:_ a vida do crente assegurada por decreto divino (pode sugerir perseverança garantida)
+- **Jamieson, Fausset e Brown · Colossenses 3:4** · tema: escatologia
+  > A Igreja verdadeira será visível como Igreja perfeita e reinante quando Cristo for visivelmente manifestado como a sua Cabeça reinante.
+  _Motivo:_ posição sobre a Igreja reinante e o reino milenar, com polêmica contra Roma e o papado
+- **Jamieson, Fausset e Brown · Colossenses 3:11** · tema: escatologia
+  > Na vinda de Cristo, quando Satanás já não dominar a carne e o mundo, as nações na carne e o mundo, em felicidade milenar, serão súditos voluntários de Cristo e dos seus santos glorificados
+  _Motivo:_ pré-milenarismo: primeira ressurreição e nações em felicidade milenar
+- **Jamieson, Fausset e Brown · Colossenses 3:11** · tema: Israel
+  > Tão expressamente quanto a Escritura abole agora a distinção entre judeu e grego quanto aos privilégios religiosos, assim também prediz expressamente que, na nova ordem de coisas que há de vir, Israel será a primeira das nações cristãs
+  _Motivo:_ Israel como Igreja central do mundo cristianizado no milênio
+- **Jamieson, Fausset e Brown · Colossenses 3:11** · tema: ofensivo
+  > O cristianismo comunica aos mais incivilizados a única fonte de cultura social e moral sadia.
+  _Motivo:_ expressões depreciativas sobre povos (“rude cita”, “incivilizados”)
+- **Jamieson, Fausset e Brown · Colossenses 3:12** · tema: predestinação
+  > A eleição desde a eternidade precede a santificação no tempo; os santificados, sentindo o amor de Deus, imitam-no [BENGEL].
+  _Motivo:_ eleição desde a eternidade
+- **Jamieson, Fausset e Brown · Colossenses 3:15** · tema: cristologia
+  > Portanto, Cristo é Deus.
+  _Motivo:_ afirmação da divindade de Cristo a partir da variante textual
 
