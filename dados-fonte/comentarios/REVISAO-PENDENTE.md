@@ -160,54 +160,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Tito 1:0** · tema: eleição
-  > agindo segundo o plano eterno de Deus para a salvação dos eleitos
-  _Motivo:_ o autor descreve o apostolado como execução do plano eterno de Deus para salvar os eleitos
-- **Albert Barnes · Tito 1:1** · tema: eleição
-  > Deus os escolhera para a salvação, mas tencionava que isso se desse em ligação com o seu crer;
-  _Motivo:_ o autor afirma uma eleição para a salvação anterior à fé (cumprida pela pregação e pelo crer)
-- **Albert Barnes · Tito 1:1** · tema: eleição
-  > É propósito de Deus salvar o seu povo, mas ele não pretende salvá-lo como infiéis ou incrédulos.
-  _Motivo:_ propósito de Deus de salvar um povo escolhido; confirmar se o sentido é compatível com o ensino da Igreja
-- **Albert Barnes · Tito 1:0** · tema: ofensivo
-  > pela indolência dos turcos e pelo estado degradado dos gregos
-  _Motivo:_ generalização depreciativa sobre turcos e gregos
-- **Albert Barnes · Tito 1:12** · tema: ofensivo
-  > Eles eram apenas mais destacados naquilo que era comum entre os antigos pagãos, e no que é quase universal entre os pagãos de hoje.
-  _Motivo:_ generalização de que a mentira é quase universal entre os povos pagãos atuais
-- **Albert Barnes · Tito 2:10** · tema: ofensivo
-  > isto é, não devia furtar — vício a que, como todos sabem, os servos, e especialmente os escravos, estão particularmente expostos.
-  _Motivo:_ generalização depreciativa sobre servos e escravos
-- **Albert Barnes · Tito 2:11** · tema: predestinação
-  > que ninguém foi excluído da oferta; que se fez provisão para todos, e todos podiam vir e ser salvos.
-  _Motivo:_ o autor afirma a oferta universal da salvação (posição sobre eleição; concorda com o critério)
-- **Albert Barnes · Tito 2:13** · tema: cristologia
-  > Pouca dúvida pode haver, se alguma, de que por “o grande Deus” o apóstolo se referia aqui ao Senhor Jesus, pois não é doutrina do Novo Testamento que Deus mesmo, como tal, ou em distinção do seu Filho encarnado, aparecerá no último dia.
-  _Motivo:_ posição sobre a pessoa de Cristo e a manifestação de Deus no último dia
-- **Albert Barnes · Tito 2:13** · tema: cristologia
-  > Se assim é, então isto fornece uma prova importante da divindade de Cristo.
-  _Motivo:_ o autor usa a passagem como prova da divindade de Cristo
-- **Albert Barnes · Tito 3:5** · tema: predestinação
-  > Mesmo então Deus poderia justamente negá-la, se quisesse, e nenhuma culpa lhe seria imputada se nos deixasse afundar na ruína.
-  _Motivo:_ a salvação concedida ou negada pela vontade soberana de Deus, mesmo após arrependimento e fé
-- **Albert Barnes · Tito 3:5** · tema: perda da salvação
-  > (2.) uma vez começada, certamente será completada.
-  _Motivo:_ o autor afirma que a obra da salvação, uma vez começada, certamente será completada (perseverança garantida)
-- **Albert Barnes · Tito 3:5** · tema: batismo
-  > Digo que era o emblema, não o meio de purificar a alma do pecado.
-  _Motivo:_ posição sobre o batismo como emblema da regeneração, não seu meio
-- **Albert Barnes · Tito 3:5** · tema: batismo
-  > Em quase nenhum outro ponto se fez tanto dano na igreja como pela aplicação da palavra regeneração ao batismo.
-  _Motivo:_ o autor rejeita a regeneração batismal
-- **Albert Barnes · Tito 3:5** · tema: obra do Espírito Santo
-  > A “renovação do Espírito Santo” significa, naturalmente, aquela que o Espírito Santo produz, reconhecendo o fato, ensinado em toda parte nas Escrituras, de que o Espírito Santo é o Autor da nova criação.
-  _Motivo:_ posição sobre a obra do Espírito Santo na regeneração
-- **Albert Barnes · Tito 3:6** · tema: obra do Espírito Santo
-  > Não há aqui nenhuma alusão particular ao dia de Pentecostes; mas o sentido é que o Espírito Santo tinha sido concedido ricamente a todos os que se tinham convertido do erro dos seus caminhos, em qualquer tempo ou lugar.
-  _Motivo:_ o autor identifica o derramamento do Espírito com a conversão de todo crente, não com o Pentecostes (batismo com o Espírito Santo)
-- **Albert Barnes · Tito 3:15** · tema: inspiração
-  > Elas não fazem parte dos escritos inspirados, mas são da natureza de “notas e comentários”, e estão constantemente fazendo algo, talvez muito, para perpetuar o erro.
-  _Motivo:_ o autor afirma que as subscrições impressas nas Bíblias contêm erros (não são texto bíblico)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
