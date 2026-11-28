@@ -706,6 +706,36 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 2 Timóteo 4:22** · tema: cristologia
   > Esta é uma oração dirigida a Cristo por um dos mais eminentes dos seus apóstolos; mais uma prova da falsidade da afirmação de que nunca se oferece oração a Cristo no Novo Testamento.
   _Motivo:_ o autor defende a oração dirigida a Cristo (posição sobre a pessoa de Cristo)
+- **Adam Clarke · Tito 1:0** · tema: ofensivo
+  > Isso era costume entre os legisladores antigos que tinham de lidar com um povo ignorante e rude, e tem sido praticado desde os dias de Minos até os de Maomé.
+  _Motivo:_ o autor equipara Maomé a legisladores que fingiam receber leis de um deus
+- **Adam Clarke · Tito 1:0** · tema: ofensivo
+  > mas, embora os execráveis turcos professem conceder aos cristãos o livre exercício da sua religião, não lhes permitem reparar as suas igrejas.
+  _Motivo:_ expressão ofensiva contra os turcos
+- **Adam Clarke · Tito 1:0** · tema: ofensivo
+  > Não é estranho que as potências marítimas da Europa não tenham expulsado esses opressores do gênero humano desta e de cada palmo de terra cristã que usurparam pela traição e pela violência, e que continuam a governar com despotismo e crueldade?
+  _Motivo:_ o autor ataca os turcos e defende sua expulsão pela força
+- **Adam Clarke · Tito 1:1** · tema: predestinação
+  > Os cristãos, que agora haviam sido escolhidos no lugar dos judeus, os quais, por sua obstinada rejeição do Messias, foram reprovados, isto é, lançados fora do favor divino.
+  _Motivo:_ o autor interpreta a eleição como coletiva (cristãos no lugar dos judeus) e fala da reprovação dos judeus
+- **Adam Clarke · Tito 1:2** · tema: predestinação
+  > Já vimos muitas vezes que a expressão “a fundação do mundo” significa a economia judaica, e “antes da fundação do mundo”, os tempos anteriores à entrega da lei.
+  _Motivo:_ o autor reinterpreta “antes da fundação do mundo” como o tempo anterior à lei de Moisés
+- **Adam Clarke · Tito 1:3** · tema: cristologia
+  > esta é mais uma prova de que São Paulo cria que Jesus Cristo é Deus.
+  _Motivo:_ o autor afirma a divindade de Cristo a partir da expressão “Deus, nosso Salvador”
+- **Adam Clarke · Tito 1:15** · tema: perda da salvação
+  > Na sua consciência, e incrédulos, απιστοις, infiéis tanto à graça oferecida como à recebida, nada é puro — não têm parte em Cristo, e a ira de Deus permanece sobre eles.
+  _Motivo:_ o autor admite que se pode ser infiel à graça já recebida
+- **Adam Clarke · Tito 1:16** · tema: ofensivo
+  > Por isso se tornaram orgulhosos, sem caridade e intolerantes; e nessa disposição continuam até o dia de hoje.
+  _Motivo:_ generalização negativa sobre os judeus até hoje
+- **Adam Clarke · Tito 1:16** · tema: ofensivo
+  > Características notavelmente aplicáveis aos judeus através de todas as suas gerações.
+  _Motivo:_ generalização negativa sobre os judeus de todas as gerações
+- **Adam Clarke · Tito 1:16** · tema: obra do Espírito Santo
+  > mas nenhuma erudição humana, nenhuma nomeação eclesiástica, nenhum modo de ordenação, seja papista, episcopal, protestante ou presbiteriano, jamais pode suprir a unção divina, sem a qual ele nunca poderá converter e edificar as almas dos homens.
+  _Motivo:_ o autor afirma que só a unção divina, e não a ordenação, habilita o ministro
 - **Adam Clarke · Tito 3:1** · tema: ofensivo
   > Para um conselho como o que aqui se dá, o conhecido caráter dos cretenses é razão suficiente: “Eram sempre mentirosos, feras ferozes e glutões preguiçosos.”
   _Motivo:_ o autor aplica aos cretenses como povo o caráter de mentirosos, feras e glutões
@@ -802,4 +832,10 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Tito 1:12** · tema: ofensivo
   > “Cretizar” era proverbial para mentir, como “corintizar” o era para ser dissoluto.
   _Motivo:_ generalização depreciativa sobre os cretenses (e coríntios)
+- **Jamieson, Fausset e Brown · Tito 2:12** · tema: escatologia
+  > O mundo (cosmos) não chegará ao fim quando terminar esta presente era (aeon), ou curso das coisas.
+  _Motivo:_ o autor afirma que o mundo continuará após o fim desta era
+- **Jamieson, Fausset e Brown · Tito 2:13** · tema: cristologia
+  > predicada de Jeová, que, como seu Senhor manifestado, conduziu os israelitas pelo deserto, sem dúvida a Segunda Pessoa da Trindade.
+  _Motivo:_ o autor identifica Cristo com o “grande Deus” e com o Jeová que guiou Israel no deserto
 
