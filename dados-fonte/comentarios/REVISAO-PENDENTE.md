@@ -154,6 +154,36 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
+- **Albert Barnes · 1 Timóteo 1:0** · tema: inspiração
+  > Não penso que isto deva ser entendido como uma predição inspirada, que afirmasse com certeza absoluta que ele nunca mais os veria, mas antes que ele exprimia o seu receio de que assim fosse, pelas circunstâncias então existentes ({{Act.20.22-23}}).
+  _Motivo:_ o autor afirma que a palavra de Paulo em Atos 20:25 não foi predição inspirada
+- **Albert Barnes · 1 Timóteo 1:0** · tema: obra do Espírito Santo
+  > foi preeminentemente onde Deus derramou o seu Espírito em copiosa medida sobre os que ocupavam o sagrado ofício
+  _Motivo:_ afirmação sobre o derramamento do Espírito sobre o ministério
+- **Albert Barnes · 1 Timóteo 1:6** · tema: perda da salvação
+  > Não significa que eles alguma vez tivessem tido aquilo de que se diz que se desviaram — pois não se segue que um homem que erra um alvo alguma vez o tenha acertado —, mas apenas que eles falharam quanto às coisas referidas e se voltaram para palavras vãs.
+  _Motivo:_ o autor nega que os que se desviaram tivessem antes possuído a fé verdadeira
+- **Albert Barnes · 1 Timóteo 1:12** · tema: obra do Espírito Santo
+  > é por ter sido de tal modo dirigido pelo Espírito e pela providência de Deus que foi posto no ministério
+  _Motivo:_ o chamado ao ministério como direção do Espírito
+- **Albert Barnes · 1 Timóteo 1:12** · tema: dons
+  > Não é necessário supor aqui, como muitos fizeram, que ele se refere a um poder miraculoso que lhe foi conferido
+  _Motivo:_ o autor afasta a referência a poder miraculoso no ministério de Paulo
+- **Albert Barnes · 1 Timóteo 1:15** · tema: predestinação
+  > (2.) Porque Cristo morreu por todos. Se ele tivesse morrido somente por uma parte da raça humana, e pudesse salvar somente uma parte, não se poderia dizer com nenhuma propriedade que a doutrina era digna da aceitação de “todos”.
+  _Motivo:_ o autor defende a expiação universal contra a expiação limitada
+- **Albert Barnes · 1 Timóteo 1:18** · tema: dons
+  > Não é absolutamente necessário supor que essas predições, referidas pela palavra profecias, fossem inspiradas, pois a palavra pode ser usada num sentido popular, como muitas vezes o é hoje.
+  _Motivo:_ o autor sugere que as profecias sobre Timóteo podem não ter sido inspiradas, só prognósticos humanos
+- **Albert Barnes · 1 Timóteo 1:18** · tema: dons
+  > Como havia, porém, profetas na igreja cristã ({{Act.11.27}}; {{1Co.14.32}}), e como é possível que em alguns casos eles fossem inspirados para predizer acontecimentos futuros
+  _Motivo:_ posição hesitante sobre o dom de profecia na igreja primitiva
+- **Albert Barnes · 1 Timóteo 1:19** · tema: perda da salvação
+  > Há uma destruição total da fé — como um navio que bate numa rocha e afunda fica inteiramente arruinado.
+  _Motivo:_ naufrágio na fé: possibilidade de perder a fé
+- **Albert Barnes · 1 Timóteo 1:20** · tema: dons
+  > O significado aqui é que Paulo os excomungou, e não improvavelmente trouxe sobre eles, entregando-os a Satanás, algumas enfermidades físicas, para que fossem corrigidos.
+  _Motivo:_ interpretação da entrega a Satanás como enfermidade física infligida pelo apóstolo
 - **Albert Barnes · 1 Timóteo 2:4** · tema: predestinação
   > A palavra “quer” não pode ser tomada aqui em sentido absoluto, denotando um decreto como aquele pelo qual ele quis a criação do mundo, pois então isso certamente se cumpriria.
   _Motivo:_ posição sobre a vontade de Deus e a eleição: Deus deseja a salvação de todos, sem decreto absoluto; a culpa de não ser salvo é do homem
@@ -235,6 +265,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 1 Timóteo 5:22** · tema: sábado
   > não devemos fornecer capital para o tráfico de escravos, ou para a fabricação de bebidas embriagantes, ou para um empreendimento que tenha em vista a violação do dia de descanso.
   _Motivo:_ trata a violação do “Sabbath” (dia de descanso) como pecado para cristãos
+- **Albert Barnes · 1 Timóteo 6:10** · tema: perda da salvação
+  > Não está necessariamente implícito que tenham sido alguma vez cristãos verdadeiros.
+  _Motivo:_ pode implicar que os que apostatam nunca foram verdadeiros crentes (perseverança dos santos)
+- **Albert Barnes · 1 Timóteo 6:12** · tema: obra do Espírito Santo
+  > Isto é, pelo Espírito de Deus e pela própria natureza da tua profissão.
+  _Motivo:_ afirmação sobre o chamado pelo Espírito; conferir se não sugere chamado eficaz irresistível
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -703,73 +739,19 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:5** · tema: profecia e escatologia
-  > “Dignos” indica que, embora os homens sejam justificados pela fé, serão julgados “segundo as suas obras”
-  _Motivo:_ juízo segundo as obras dos justificados
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:9** · tema: profecia e escatologia
-  > Ser lançado fora da presença do Senhor é a ideia que está na raiz da morte eterna
-  _Motivo:_ natureza da morte eterna
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:11** · tema: predestinação/eleição
-  > A vocação aqui não é meramente o primeiro chamado efetivo, mas todo o ato eletivo de Deus, que se origina no seu “propósito e graça que nos foi dada em Cristo Jesus antes dos tempos dos séculos” e tem a sua consumação na glória.
-  _Motivo:_ a vocação como todo o ato eletivo de Deus, da eternidade à glória
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:3** · tema: profecia e escatologia
-  > Assim como Cristo esteve primeiro em mistério e depois foi revelado
-  _Motivo:_ o autor afirma um Anticristo pessoal futuro
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:3** · tema: profecia e escatologia
-  > Sem dúvida, “a apostasia” do romanismo (o abstrato) é um dos maiores exemplos da ação do mistério da iniquidade
-  _Motivo:_ identifica o romanismo/papado como precursor do Anticristo
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
-  > assim, o quarto e último reino mundial, sob o qual vivemos agora, terá uma cabeça final
-  _Motivo:_ interpretação dos reinos de Daniel e de Roma
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
-  > assim a Igreja degenerada (tornada uma “prostituta”), aliando-se ao poder mundial ímpio
-  _Motivo:_ interpretação da prostituta e da besta do Apocalipse
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
-  > e se assentará no templo em Jerusalém
-  _Motivo:_ citação de Irineu sobre o reinado dos santos (milênio)
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
-  > É provável que, assim como o Messias foi revelado entre os judeus em Jerusalém, assim o Antimessias apareça entre eles quando forem restaurados à sua própria terra e depois de terem reconstruído o seu templo em Jerusalém.
-  _Motivo:_ Israel restaurado, templo reconstruído, semana profética
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
-  > O Anticristo, durante os primeiros três anos e meio da semana profética, guardará a aliança
-  _Motivo:_ semana profética de Daniel
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:6** · tema: profecia e escatologia
-  > o poder que tem impedido o homem do pecado de chegar ao seu pleno e final desenvolvimento é a influência moral e conservadora dos Estados políticos
-  _Motivo:_ identificação do que detém o Anticristo
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:6** · tema: obra do Espírito Santo
-  > a plena energia do Espírito na Igreja visível
-  _Motivo:_ o Espírito na Igreja como possível poder que detém
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:7** · tema: profecia e escatologia
-  > Também a Igreja cristã, no decorrer do tempo, possuída pelo demônio da idolatria romanista
-  _Motivo:_ esquema histórico da apostasia da Igreja
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:8** · tema: profecia e escatologia
-  > assim o reinado do Filho de Davi em Sião e sobre toda a terra há de ser introduzido por juízos sobre o mundo cristão apóstata
-  _Motivo:_ reinado de Cristo em Sião (milênio)
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:11** · tema: predestinação/eleição
-  > Deus envia judicialmente dureza de coração sobre os que rejeitaram a verdade
-  _Motivo:_ endurecimento judicial (após rejeição da verdade)
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:13** · tema: predestinação/eleição
-  > “Antes da fundação do mundo”
-  _Motivo:_ eleição desde antes da fundação do mundo
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:13** · tema: predestinação/eleição
-  > indicando que ele os adotou no seu propósito eterno
-  _Motivo:_ eleição no propósito eterno
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:13** · tema: obra do Espírito Santo
-  > primeiro consagrando-os eternamente à perfeita santidade em Cristo, de uma vez por todas
-  _Motivo:_ santificação do Espírito sobre os eleitos
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: predestinação/eleição
-  > A escolha soberana de Deus a respeito dos crentes, longe de ser motivo de inércia da parte deles
-  _Motivo:_ escolha soberana e perseverança
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: inspiração
-  > Nem mesmo os ditos dos apóstolos eram todos inspirados
-  _Motivo:_ afirma que nem todo dito apostólico era inspirado
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: dons espirituais
-  > Quando o cânon ficou completo, a infalibilidade dos homens vivos foi transferida para a Palavra escrita
-  _Motivo:_ inspiração oral cessou com o cânon (cessacionismo implícito)
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: batismo
-  > tais como o Dia do Senhor cristão, o batismo de crianças e a genuinidade do cânon da Escritura
-  _Motivo:_ defende o batismo de crianças
-- **Jamieson, Fausset e Brown · 2 Tessalonicenses 3:5** · tema: obra do Espírito Santo
-  > Se “o Senhor” for aqui o Espírito Santo ({{2Co.3.17}}), as três Pessoas da Trindade ocorrerão neste versículo.
-  _Motivo:_ identifica possivelmente o Senhor com o Espírito Santo
+- **Adam Clarke · 1 Timóteo 2:4** · tema: predestinação
+  > Diante de tal declaração, como pode alguma alma cristã supor que Deus alguma vez reprovou incondicional e eternamente algum homem?
+  _Motivo:_ o autor rejeita a reprovação incondicional e afirma que Deus quer a salvação de todos
+- **Adam Clarke · 1 Timóteo 2:6** · tema: predestinação
+  > Tão certo como Deus criou todos os homens, tão certo Jesus Cristo morreu por todos os homens.
+  _Motivo:_ o autor afirma a expiação universal (Cristo morreu por toda alma humana)
+- **Adam Clarke · 1 Timóteo 2:7** · tema: sacramentos
+  > A palavra não implica nenhuma imposição de mãos, quer por bispo, quer por presbitério, como vulgarmente se supõe.
+  _Motivo:_ o autor nega que o termo implique ordenação por imposição de mãos
+- **Adam Clarke · 1 Timóteo 2:13** · tema: ofensivo
+  > Nisto se deve buscar a parte principal da inferioridade natural da mulher.
+  _Motivo:_ o autor afirma uma inferioridade natural da mulher com base na estrutura do corpo
+- **Adam Clarke · 1 Timóteo 2:14** · tema: ofensivo
+  > Deus não só a tornou inapta para ele, mas a sujeitou expressamente ao governo do homem.
+  _Motivo:_ o autor afirma que a mulher foi feita inapta para governar
 
