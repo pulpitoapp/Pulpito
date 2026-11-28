@@ -163,6 +163,63 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 2 Tessalonicenses 1:11** · tema: predestinação
   > O apóstolo ora para que se exerça tanto poder quanto seja suficiente para assegurar o objetivo.
   _Motivo:_ conferir se a ideia de um poder que “assegura” a obra na alma não sugere graça irresistível
+- **Albert Barnes · 2 Tessalonicenses 2:3** · tema: escatologia
+  > A maioria dos comentaristas protestantes a referiu à grande apostasia sob o papado; e pelo “homem do pecado” supõem que haja alusão ao Pontífice Romano, o papa.
+  _Motivo:_ o autor identifica a apostasia e o homem do pecado com o papado
+- **Albert Barnes · 2 Tessalonicenses 2:3** · tema: escatologia
+  > A nenhuma sucessão de homens que jamais viveram se poderia aplicar o apelativo “o homem do pecado” com tanta propriedade como a esta sucessão.
+  _Motivo:_ conclui que o homem do pecado é a sucessão dos papas
+- **Albert Barnes · 2 Tessalonicenses 2:3** · tema: ofensivo
+  > Nenhum outro foi tão amplamente e por tanto tempo o patrono da superstição;
+  _Motivo:_ longo ataque ao papado e ao caráter dos papas (lista de vícios), linguagem polêmica anticatólica
+- **Albert Barnes · 2 Tessalonicenses 2:4** · tema: escatologia
+  > Como se pode duvidar de que a referência aqui seja ao papado?
+  _Motivo:_ interpreta o assentar-se no templo como as pretensões do papa
+- **Albert Barnes · 2 Tessalonicenses 2:7** · tema: escatologia
+  > e há, portanto, toda a evidência de que estes são os acontecimentos a que o Espírito da inspiração se referia.
+  _Motivo:_ identifica o que detém com o poder civil/Império Romano e sua remoção com a mudança da capital para Constantinopla
+- **Albert Barnes · 2 Tessalonicenses 2:8** · tema: escatologia
+  > o triunfo final sobre ele estaria reservado ao próprio Filho de Deus, na sua segunda volta ao nosso mundo.
+  _Motivo:_ destruição do Anticristo (papado) gradual pelo evangelho e final na segunda vinda
+- **Albert Barnes · 2 Tessalonicenses 2:9** · tema: escatologia
+  > O sistema que ele preside é originado por Satanás e sustentado por aquelas coisas que somente ele pode realizar.
+  _Motivo:_ atribui o sistema papal a Satanás
+- **Albert Barnes · 2 Tessalonicenses 2:9** · tema: ceia/sacramentos
+  > há o poder reivindicado de realizar um milagre à vontade do sacerdote, pela mudança do pão e do vinho no “corpo e sangue, alma e divindade” do Senhor Jesus.
+  _Motivo:_ trata a transubstanciação como pretenso milagre do homem do pecado
+- **Albert Barnes · 2 Tessalonicenses 2:10** · tema: ofensivo
+  > Ninguém que tenha lido as <i>Lettres provinciales</i> (Cartas provinciais) de Pascal pode jamais duvidar de que esta descrição se aplica ao sistema dos jesuítas;
+  _Motivo:_ linguagem polêmica contra jesuítas e o papado
+- **Albert Barnes · 2 Tessalonicenses 2:11** · tema: predestinação
+  > A razão original, então, de abraçarem esse sistema e de se apegarem a ele não foi um decreto arbitrário da parte de Deus, mas o fato de não amarem a verdade.
+  _Motivo:_ o autor nega decreto arbitrário; a operação do erro é Deus retirar o freio
+- **Albert Barnes · 2 Tessalonicenses 2:12** · tema: predestinação
+  > Não se pode provar pelas Escrituras que Deus envie sobre os homens operações do erro a fim de que sejam condenados.
+  _Motivo:_ nega que Deus envie engano com o propósito de condenar
+- **Albert Barnes · 2 Tessalonicenses 2:13** · tema: predestinação
+  > A doutrina da eleição eterna, portanto, é verdadeira.
+  _Motivo:_ afirma eleição eterna e pessoal
+- **Albert Barnes · 2 Tessalonicenses 2:13** · tema: predestinação
+  > A doutrina da eleição pessoal, portanto, é verdadeira.
+  _Motivo:_ afirma eleição pessoal
+- **Albert Barnes · 2 Tessalonicenses 2:13** · tema: predestinação
+  > Quaisquer que sejam, portanto, os sentimentos com que os que não foram escolhidos para a salvação encaram esta doutrina,
+  _Motivo:_ fala de pessoas “não escolhidas para a salvação”; conferir se sugere reprovação
+- **Albert Barnes · 2 Tessalonicenses 2:14** · tema: predestinação
+  > Isto é, Deus vos escolheu para a salvação desde a eternidade, e fez do evangelho, tal como pregado por nós, o meio de levar a efeito esse propósito eterno.
+  _Motivo:_ eleição eterna efetivada pelo chamado do evangelho; conferir se sugere chamado infalível
+- **Albert Barnes · 2 Tessalonicenses 2:15** · tema: predestinação
+  > Em vista do fato de que assim fostes escolhidos desde a eternidade,
+  _Motivo:_ eleição eterna
+- **Albert Barnes · 2 Tessalonicenses 2:17** · tema: escatologia
+  > Supondo agora que ele se refira ao papado, de acordo com a exposição que foi feita,
+  _Motivo:_ observações finais assumem que o capítulo trata do papado
+- **Albert Barnes · 2 Tessalonicenses 2:17** · tema: escatologia
+  > parece-me claro que o apóstolo não considerava aquele sistema de que falava como tendo nenhuma das marcas de uma verdadeira igreja;
+  _Motivo:_ nega que o sistema papal seja igreja verdadeira
+- **Albert Barnes · 2 Tessalonicenses 2:17** · tema: ofensivo
+  > daqueles monstros de incesto, ambição, cobiça e sangue que ocuparam o trono papal?
+  _Motivo:_ linguagem ofensiva sobre os papas
 - **Albert Barnes · 2 Tessalonicenses 3:4** · tema: perda da salvação
   > a sua confiança não está em coisa alguma neles mesmos, mas inteiramente na fidelidade de Deus.
   _Motivo:_ a perseverança dos crentes é apoiada só na fidelidade de Deus, com {{Php.1.6}}; pode sugerir perseverança garantida — confirmar
@@ -175,6 +232,27 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 2 Tessalonicenses 3:6** · tema: ofensivo
   > Quão diferente dos anátemas fulminados pelo papado, e da entrega do herege ao poder civil!
   _Motivo:_ polêmica contra a Igreja Católica
+- **Albert Barnes · 1 Timóteo 2:4** · tema: predestinação
+  > A palavra “quer” não pode ser tomada aqui em sentido absoluto, denotando um decreto como aquele pelo qual ele quis a criação do mundo, pois então isso certamente se cumpriria.
+  _Motivo:_ posição sobre a vontade de Deus e a eleição: Deus deseja a salvação de todos, sem decreto absoluto; a culpa de não ser salvo é do homem
+- **Albert Barnes · 1 Timóteo 2:4** · tema: predestinação
+  > Esta passagem não pode significar, como muitos supuseram, que Deus quer que toda espécie de homens seja salva, ou que alguns pecadores de toda posição e classe possam ser salvos, porque:
+  _Motivo:_ rejeita a leitura calvinista restritiva de “todos os homens” e defende provisão universal da salvação
+- **Albert Barnes · 1 Timóteo 2:5** · tema: ofensivo
+  > Pode-se acrescentar também que a doutrina dos papistas, de que os santos ou a Virgem Maria podem agir como mediadores para nos obter bênçãos, é falsa.
+  _Motivo:_ usa o termo pejorativo “papistas” e chama de idolatria a oração aos santos
+- **Albert Barnes · 1 Timóteo 2:14** · tema: ofensivo
+  > Mostrara uma prontidão em ceder à tentação, uma fraqueza de resistência, uma flexibilidade de caráter que mostravam que ela não estava adaptada à posição de chefia, e que tornavam próprio que ela ocupasse para sempre depois uma situação subordinada.
+  _Motivo:_ generalização sobre a mulher como mais fraca diante da tentação
+- **Albert Barnes · 1 Timóteo 2:14** · tema: ofensivo
+  > Está sem dúvida implícito aqui que o homem, em geral, tem um poder de resistir a certas espécies de tentação superior ao que a mulher possui, e que por isso a chefia lhe pertence propriamente.
+  _Motivo:_ afirma inferioridade geral da mulher diante da tentação
+- **Albert Barnes · 1 Timóteo 2:15** · tema: tipologia
+  > As objeções a esta interpretação, porém, embora ela seja sustentada por nomes muito respeitáveis, parecem-me insuperáveis.
+  _Motivo:_ rejeita a leitura que liga “dar à luz” ao nascimento do Messias prometido em Gn 3:15
+- **Albert Barnes · 1 Timóteo 2:15** · tema: perda da salvação
+  > O objetivo do apóstolo é evidentemente mostrar que a mulher tem de permanecer no fiel serviço de Deus se quiser ser salva — doutrina sobre a qual se insiste em toda parte no Novo Testamento com referência a todas as pessoas.
+  _Motivo:_ afirma a necessidade de perseverar para ser salvo
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -670,84 +748,57 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 2 Tessalonicenses 1:12** · tema: obra do Espírito Santo
   > seria desonroso para Deus administrar a salvação mesquinha defendida e esperada pela generalidade dos cristãos.
   _Motivo:_ o autor critica quem não espera a salvação plena de todo pecado nesta vida (perfeição cristã)
+- **Adam Clarke · 2 Tessalonicenses 2:2** · tema: escatologia
+  > Por isso sou levado a pensar que o apóstolo, nas palavras seguintes, reconhecidamente obscuras, tem ambos em vista, sem falar de nenhum deles exclusivamente;
+  _Motivo:_ o autor aplica a profecia tanto à destruição de Jerusalém quanto ao juízo final
+- **Adam Clarke · 2 Tessalonicenses 2:8** · tema: escatologia
+  > Portanto, é evidente que a sua morte não será súbita, mas gradual, porque é pela pregação da verdade que ele há de ser desmascarado, derrubado e finalmente destruído.
+  _Motivo:_ o autor interpreta a destruição do homem do pecado como gradual, pela pregação
+- **Adam Clarke · 2 Tessalonicenses 2:10** · tema: ofensivo
+  > Isto tem sido verdade a respeito de todos os judeus, desde os dias do apóstolo até agora.
+  _Motivo:_ generalização sobre todos os judeus como os que perecem
+- **Adam Clarke · 2 Tessalonicenses 2:13** · tema: predestinação
+  > No vosso chamado, Deus mostrou o propósito que havia formado desde o princípio de chamar os gentios aos mesmos privilégios que os judeus,
+  _Motivo:_ o autor interpreta a eleição do v. 13 como propósito de chamar os gentios
+- **Adam Clarke · 2 Tessalonicenses 2:13** · tema: obra do Espírito Santo
+  > 3. Deviam receber o Espírito de Deus ao crerem na verdade.
+  _Motivo:_ o autor descreve a recepção do Espírito e a santificação na ordem da salvação
+- **Adam Clarke · 2 Tessalonicenses 2:15** · tema: perda da salvação
+  > pois este chamado não levava necessária e irresistivelmente à fé;
+  _Motivo:_ o autor nega a graça irresistível
+- **Adam Clarke · 2 Tessalonicenses 2:15** · tema: perda da salvação
+  > e em qualquer dessas etapas eles poderiam ter parado e nunca ter terminado a sua carreira cristã.
+  _Motivo:_ o autor afirma que o crente pode parar e não completar a carreira cristã
+- **Adam Clarke · 2 Tessalonicenses 2:15** · tema: ofensivo
+  > esta passagem nunca pode, com alguma propriedade, ser trazida para apoiar as tradições não apostólicas e antiapostólicas da Igreja Romana,
+  _Motivo:_ polêmica contra a Igreja Romana
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
+  > 1. A maioria dos escritores protestantes entende o conjunto como referente aos papas e à Igreja de Roma, ou a todo o sistema do papado.
+  _Motivo:_ resenha das interpretações do homem do pecado e do Anticristo
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
+  > Se a apostasia é com razão imputada à Igreja de Roma, segue-se como consequência que o homem do pecado é o papa;
+  _Motivo:_ Newton identifica o homem do pecado com o papado
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: ofensivo
+  > O imperador pagão de Roma pode ter matado os seus milhares de cristãos inocentes; mas o bispo cristão de Roma matou os seus dez milhares.
+  _Motivo:_ ataque polêmico ao papado
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: ofensivo
+  > Uma profecia como esta é uma prova ilustre da revelação divina e um excelente antídoto contra o veneno do papado.
+  _Motivo:_ polêmica contra o catolicismo
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
+  > que esta profecia, que desde o princípio esteve registrada, tomada em conjunto com o seu cumprimento, verificado pelo testemunho concorde da história,
+  _Motivo:_ Macknight dá a profecia por cumprida nos bispos de Roma (interpretação historicista)
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
+  > Ora, assim como nas profecias de Daniel os impérios governados por uma sucessão de reis são indicados por um só emblema,
+  _Motivo:_ Macknight interpreta o homem do pecado como uma sucessão de pessoas, não um indivíduo
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
+  > contudo, devo reconhecer que a parte mais incisiva das evidências aqui aduzidas tende a fixar o conjunto na Igreja Romana, e em nenhuma outra.
+  _Motivo:_ conclusão do autor: o homem do pecado aplica-se à Igreja Romana
+- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: ofensivo
+  > Seja o que for que se tenha em vista aqui pelas palavras “mistério da iniquidade”, podemos afirmar com segurança que é um mistério da iniquidade negar ao povo comum o uso das Sagradas Escrituras;
+  _Motivo:_ polêmica contra a Igreja Romana
 - **Adam Clarke · 2 Tessalonicenses 3:12** · tema: ofensivo
   > Testemunha disso é a grande massa do povo da Inglaterra, que, pela sua dependência da taxa dos pobres, de laboriosa, independente e respeitável que era, tornou-se ociosa, devassa e velhaca; propagadora e perpetradora de crimes; um descrédito para a nação e uma maldição para a sociedade.
   _Motivo:_ generalização depreciativa sobre os pobres da Inglaterra assistidos pela taxa dos pobres
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
-  > “A vossa eleição” significa que Deus vos elegeu, como crentes individuais, para a vida eterna
-  _Motivo:_ o autor afirma eleição individual para a vida eterna
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:5** · tema: predestinação/eleição
-  > O fato de Deus ter feito com que a nossa pregação entre vós fosse acompanhada de tal “poder” é a prova de que sois “eleitos de Deus”
-  _Motivo:_ o poder da pregação como prova da eleição
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:5** · tema: obra do Espírito Santo
-  > Na eficácia do Espírito Santo, que nos revestia de poder
-  _Motivo:_ o Espírito Santo como poder na pregação e produtor do amor
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:6** · tema: predestinação/eleição
-  > É a segunda prova da sua eleição de Deus
-  _Motivo:_ o testemunho alegre na tribulação como prova da eleição
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:6** · tema: obra do Espírito Santo
-  > é o mesmo óleo com que ele, pelo Espírito, unge também os seus companheiros
-  _Motivo:_ a unção do Espírito sobre os crentes
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:10** · tema: profecia e escatologia
-  > porque os dois adventos são considerados fases diferentes da mesma vinda; e a segunda vinda terá, ligadas a ela, características inteiramente novas
-  _Motivo:_ o autor interpreta os dois adventos como fases de uma só vinda
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:12** · tema: profecia e escatologia
-  > Que há de ser estabelecido na vinda do Senhor.
-  _Motivo:_ o reino de Deus estabelecido na vinda do Senhor
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:13** · tema: predestinação/eleição
-  > Também que a fé é obra da graça divina está implícito na ação de graças de Paulo.
-  _Motivo:_ a fé como obra da graça divina
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:15** · tema: ofensivo
-  > JOSEFO [<i>Contra Apião</i>, 2.14] apresenta alguém chamando-os de “ateus e misantropos, os mais estúpidos dos bárbaros”; e TÁCITO [<i>Histórias</i>, 5.5]: “Têm um ódio hostil a todos os outros homens”.
-  _Motivo:_ citações depreciativas sobre os judeus como povo
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:16** · tema: profecia e escatologia
-  > O impedirem a pregação do evangelho aos gentios foi a última medida acrescentada à sua iniquidade, continuamente acumulada, que os tornou plenamente maduros para a vingança.
-  _Motivo:_ juízo divino sobre Israel; ira sobre os judeus até o extremo
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:18** · tema: obra do Espírito Santo
-  > Em todo caso, o Espírito Santo e a providência de Deus dominaram a oposição de Satanás para promover o seu próprio propósito.
-  _Motivo:_ o Espírito Santo dirigindo e impedindo os planos missionários
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:3** · tema: predestinação/eleição
-  > Pelo conselho de Deus
-  _Motivo:_ os cristãos destinados à aflição pelo conselho de Deus
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:10** · tema: profecia e escatologia
-  > As suas opiniões doutrinárias quanto à proximidade da vinda de Cristo e quanto ao estado dos que haviam adormecido, e a sua prática em alguns pontos, precisavam de correção
-  _Motivo:_ o autor considera errada a expectativa dos tessalonicenses quanto à proximidade da vinda de Cristo
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:11** · tema: cristologia
-  > o que implica que o sujeito, o Pai e o Filho, são um só no Ser essencial, e não em mera unidade de vontade
-  _Motivo:_ unidade essencial do Pai e do Filho
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:12** · tema: obra do Espírito Santo
-  > “O Senhor” pode ser aqui o Espírito Santo; assim se apelará às Três Pessoas da Trindade
-  _Motivo:_ o Espírito Santo como “o Senhor” e o seu ofício de confirmar em santidade
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:13** · tema: profecia e escatologia
-  > Incluindo tanto os santos anjos como os santos eleitos dentre os homens
-  _Motivo:_ a vinda de Cristo com os seus santos
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:8** · tema: obra do Espírito Santo
-  > “Dá” implica que a santificação não é meramente uma obra realizada de uma vez por todas no passado, mas uma obra presente e progressiva.
-  _Motivo:_ o Espírito dado continuamente para a santificação
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:8** · tema: predestinação/eleição
-  > Assim diz o Catecismo da Igreja da Inglaterra: “santifica (presente) todo o povo eleito de Deus”.
-  _Motivo:_ citação de catecismo anglicano sobre o povo eleito
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:9** · tema: obra do Espírito Santo
-  > Não precisamos escrever, pois vós mesmos sois ensinados, e isso por Deus, a saber, no coração, pelo Espírito Santo
-  _Motivo:_ o ensino interior do Espírito Santo
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:11** · tema: profecia e escatologia
-  > A sua expectativa da vinda imediata de Cristo levou alguns entusiastas entre eles a negligenciar o trabalho diário e a depender da generosidade dos outros.
-  _Motivo:_ expectativa da vinda iminente de Cristo
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:13** · tema: profecia e escatologia
-  > Observe que a glória e a principal esperança da Igreja não se hão de realizar na morte, mas na vinda do Senhor
-  _Motivo:_ estado dos mortos (sono do corpo) e glorificação conjunta na vinda de Cristo
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:15** · tema: profecia e escatologia
-  > O Espírito revelou depois por meio de Paulo aquilo que não é incompatível com a expectativa, aqui ensinada, da vinda do Senhor a qualquer momento
-  _Motivo:_ vinda a qualquer momento e apostasia como acontecimento precursor
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:16** · tema: profecia e escatologia
-  > O “primeiro” aqui não se refere à primeira ressurreição, em contraste com a dos “outros mortos”.
-  _Motivo:_ o autor distingue primeira ressurreição e ressurreição dos demais (milênio)
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:17** · tema: profecia e escatologia
-  > arrebatados para a região logo acima da terra, onde se dará o encontro
-  _Motivo:_ interpretação do arrebatamento como encontro nos ares com o Senhor que desce à terra
-- **Jamieson, Fausset e Brown · 1 Tessalonicenses 4:17** · tema: profecia e escatologia
-  > o reinado de Cristo na terra com os seus santos ({{1Co.6.2-3}}), o juízo final e a glorificação dos seus santos no novo céu e na nova terra.
-  _Motivo:_ reinado de Cristo na terra com os santos (milênio)
 - **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:5** · tema: profecia e escatologia
   > “Dignos” indica que, embora os homens sejam justificados pela fé, serão julgados “segundo as suas obras”
   _Motivo:_ juízo segundo as obras dos justificados
@@ -757,4 +808,64 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:11** · tema: predestinação/eleição
   > A vocação aqui não é meramente o primeiro chamado efetivo, mas todo o ato eletivo de Deus, que se origina no seu “propósito e graça que nos foi dada em Cristo Jesus antes dos tempos dos séculos” e tem a sua consumação na glória.
   _Motivo:_ a vocação como todo o ato eletivo de Deus, da eternidade à glória
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:3** · tema: profecia e escatologia
+  > Assim como Cristo esteve primeiro em mistério e depois foi revelado
+  _Motivo:_ o autor afirma um Anticristo pessoal futuro
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:3** · tema: profecia e escatologia
+  > Sem dúvida, “a apostasia” do romanismo (o abstrato) é um dos maiores exemplos da ação do mistério da iniquidade
+  _Motivo:_ identifica o romanismo/papado como precursor do Anticristo
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
+  > assim, o quarto e último reino mundial, sob o qual vivemos agora, terá uma cabeça final
+  _Motivo:_ interpretação dos reinos de Daniel e de Roma
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
+  > assim a Igreja degenerada (tornada uma “prostituta”), aliando-se ao poder mundial ímpio
+  _Motivo:_ interpretação da prostituta e da besta do Apocalipse
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
+  > e se assentará no templo em Jerusalém
+  _Motivo:_ citação de Irineu sobre o reinado dos santos (milênio)
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
+  > É provável que, assim como o Messias foi revelado entre os judeus em Jerusalém, assim o Antimessias apareça entre eles quando forem restaurados à sua própria terra e depois de terem reconstruído o seu templo em Jerusalém.
+  _Motivo:_ Israel restaurado, templo reconstruído, semana profética
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:4** · tema: profecia e escatologia
+  > O Anticristo, durante os primeiros três anos e meio da semana profética, guardará a aliança
+  _Motivo:_ semana profética de Daniel
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:6** · tema: profecia e escatologia
+  > o poder que tem impedido o homem do pecado de chegar ao seu pleno e final desenvolvimento é a influência moral e conservadora dos Estados políticos
+  _Motivo:_ identificação do que detém o Anticristo
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:6** · tema: obra do Espírito Santo
+  > a plena energia do Espírito na Igreja visível
+  _Motivo:_ o Espírito na Igreja como possível poder que detém
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:7** · tema: profecia e escatologia
+  > Também a Igreja cristã, no decorrer do tempo, possuída pelo demônio da idolatria romanista
+  _Motivo:_ esquema histórico da apostasia da Igreja
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:8** · tema: profecia e escatologia
+  > assim o reinado do Filho de Davi em Sião e sobre toda a terra há de ser introduzido por juízos sobre o mundo cristão apóstata
+  _Motivo:_ reinado de Cristo em Sião (milênio)
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:11** · tema: predestinação/eleição
+  > Deus envia judicialmente dureza de coração sobre os que rejeitaram a verdade
+  _Motivo:_ endurecimento judicial (após rejeição da verdade)
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:13** · tema: predestinação/eleição
+  > “Antes da fundação do mundo”
+  _Motivo:_ eleição desde antes da fundação do mundo
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:13** · tema: predestinação/eleição
+  > indicando que ele os adotou no seu propósito eterno
+  _Motivo:_ eleição no propósito eterno
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:13** · tema: obra do Espírito Santo
+  > primeiro consagrando-os eternamente à perfeita santidade em Cristo, de uma vez por todas
+  _Motivo:_ santificação do Espírito sobre os eleitos
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: predestinação/eleição
+  > A escolha soberana de Deus a respeito dos crentes, longe de ser motivo de inércia da parte deles
+  _Motivo:_ escolha soberana e perseverança
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: inspiração
+  > Nem mesmo os ditos dos apóstolos eram todos inspirados
+  _Motivo:_ afirma que nem todo dito apostólico era inspirado
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: dons espirituais
+  > Quando o cânon ficou completo, a infalibilidade dos homens vivos foi transferida para a Palavra escrita
+  _Motivo:_ inspiração oral cessou com o cânon (cessacionismo implícito)
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 2:15** · tema: batismo
+  > tais como o Dia do Senhor cristão, o batismo de crianças e a genuinidade do cânon da Escritura
+  _Motivo:_ defende o batismo de crianças
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 3:5** · tema: obra do Espírito Santo
+  > Se “o Senhor” for aqui o Espírito Santo ({{2Co.3.17}}), as três Pessoas da Trindade ocorrerão neste versículo.
+  _Motivo:_ identifica possivelmente o Senhor com o Espírito Santo
 
