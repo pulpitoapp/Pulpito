@@ -124,6 +124,9 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 2 Coríntios 5:21** · tema: expiação
   > não teriam dado esta falsa visão de uma passagem que foi feita fundamento de uma doutrina sumamente blasfema, a saber, que os nossos pecados foram imputados a Cristo e que ele foi objeto próprio da indignação da justiça divina, porque estava enegrecido pelo pecado imputado;
   _Motivo:_ o autor chama de blasfema a doutrina da imputação dos nossos pecados a Cristo (embora afirme que Cristo sofreu o castigo em nosso lugar)
+- **Adam Clarke · Efésios 5:27** · tema: expiação
+  > supondo ingenuamente que a sua santidade está no seu fiador, porque não está neles mesmos!
+  _Motivo:_ o autor rejeita a ideia de uma santidade atribuída ao crente pelo seu fiador (Cristo) sem santidade pessoal
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
   _Motivo:_ o autor sustenta que havia regeneração pelo Espírito também no Antigo Testamento
@@ -136,6 +139,78 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
+- **Albert Barnes · Efésios 1:0** · tema: predestinação
+  > Da grande doutrina da predestinação ele se aproxima como de uma doutrina importantíssima e vital; expõe-na livre e plenamente e insiste nela como a base da esperança do cristão e o fundamento da gratidão e do louvor eternos.
+  _Motivo:_ o autor apresenta a predestinação (no sentido calvinista) como tema central da epístola
+- **Albert Barnes · Efésios 1:3** · tema: predestinação
+  > é possível aos cristãos ter tais ideias da doutrina da predestinação eterna que lhes deem as mais elevadas concepções da glória do caráter divino.
+  _Motivo:_ defesa da predestinação eterna
+- **Albert Barnes · Efésios 1:3** · tema: predestinação
+  > Esta observação é importante, porque mostra que o plano, ou decreto, de Deus se referia a indivíduos, e não apenas a nações.
+  _Motivo:_ eleição individual por decreto, contra a leitura de eleição de nações para privilégios
+- **Albert Barnes · Efésios 1:3** · tema: dons
+  > suponho antes que ele se refere ao que se chama de graças cristãs, e não aos dons extraordinários concedidos a poucos.
+  _Motivo:_ trata os dons extraordinários como concedidos só a poucos
+- **Albert Barnes · Efésios 1:4** · tema: predestinação
+  > A palavra “nos” aqui mostra que o apóstolo se referia a indivíduos, e não a comunidades.
+  _Motivo:_ eleição individual e incondicional
+- **Albert Barnes · Efésios 1:4** · tema: predestinação
+  > Se o plano foi formado antes do mundo, não importa se um momento, uma hora, um ano ou milhões de anos antes, o plano está igualmente fixado, e o acontecimento é igualmente necessário.
+  _Motivo:_ decreto eterno que torna os acontecimentos necessários
+- **Albert Barnes · Efésios 1:4** · tema: predestinação
+  > O QUE ELE DE FATO FAZ, ELE SEMPRE TEVE A INTENÇÃO DE FAZER — que é a doutrina dos decretos eternos, e toda ela.
+  _Motivo:_ doutrina dos decretos eternos
+- **Albert Barnes · Efésios 1:4** · tema: predestinação
+  > Ser ordenado para a vida eterna é a mais alta expressão de amor — pois que amor maior Deus poderia nos mostrar?
+  _Motivo:_ ordenação para a vida eterna por decreto
+- **Albert Barnes · Efésios 1:5** · tema: predestinação
+  > Se é justo condenar um pecador à desgraça, era justo ter a intenção de fazê-lo.
+  _Motivo:_ intenção eterna de condenar (reprovação)
+- **Albert Barnes · Efésios 1:5** · tema: predestinação
+  > Quando, portanto, ele converte e salva uma alma, é claro que sempre teve a intenção de fazê-lo.
+  _Motivo:_ conversão como execução de decreto eterno particular
+- **Albert Barnes · Efésios 1:5** · tema: predestinação
+  > Não foi porque o homem tivesse algum controle sobre ele, nem porque o homem tenha sido consultado na decisão, nem porque ela se baseasse nas boas obras do homem, reais ou previstas.
+  _Motivo:_ eleição incondicional, não baseada em previsão
+- **Albert Barnes · Efésios 1:5** · tema: predestinação
+  > Por razões sábias, que Deus não nos comunicou, ele resolveu levar à salvação pelo menos uma parte da raça humana.
+  _Motivo:_ eleição de apenas uma parte da humanidade
+- **Albert Barnes · Efésios 1:5** · tema: predestinação
+  > Viu que todos, por si mesmos, rejeitariam a oferta e que, a menos que se usassem alguns meios eficazes, o sangue da expiação seria derramado em vão.
+  _Motivo:_ graça eficaz aplicada só aos eleitos
+- **Albert Barnes · Efésios 1:6** · tema: predestinação
+  > E os que não são escolhidos não têm o direito de queixar-se, pois:
+  _Motivo:_ distinção entre escolhidos e não escolhidos por decreto
+- **Albert Barnes · Efésios 1:6** · tema: predestinação
+  > Se ele fosse deixado a si mesmo, toda a raça rejeitaria as ofertas de misericórdia e pereceria.
+  _Motivo:_ incapacidade total como base da eleição incondicional
+- **Albert Barnes · Efésios 1:9** · tema: predestinação
+  > Era um mistério até que foi dada a conhecer pela conversão efetiva daqueles que Deus escolhera.
+  _Motivo:_ eleição revelada pela conversão efetiva dos escolhidos
+- **Albert Barnes · Efésios 1:10** · tema: ciencia
+  > A interpretação mais simples e óbvia, porém, é sem dúvida a correta, e esta é supor que se refere aos santos habitantes de outros mundos.
+  _Motivo:_ especulação sobre habitantes de outros mundos apresentada como certa
+- **Albert Barnes · Efésios 1:11** · tema: predestinação
+  > Todo objeto e todo acontecimento está sob o seu domínio e está de acordo com o seu plano eterno.
+  _Motivo:_ determinação de todos os acontecimentos pelo plano eterno (embora o autor afirme a liberdade humana)
+- **Albert Barnes · Efésios 1:11** · tema: predestinação
+  > Deixa aqueles que nos parecem estar às portas do reino, e eles permanecem impassíveis e sem ser tocados.
+  _Motivo:_ Deus deixa de lado alguns segundo a sua vontade soberana
+- **Albert Barnes · Efésios 1:13** · tema: batismo
+  > tiveram a plena evidência do favor de Deus na descida do Espírito Santo prometido e nas suas influências miraculosas.
+  _Motivo:_ interpreta o selo do Espírito pela descida do Espírito com línguas e profecia em Atos 19
+- **Albert Barnes · Efésios 1:13** · tema: obra do Espírito Santo
+  > Ao mesmo tempo, há um selo do Espírito Santo que é comum a todos os cristãos.
+  _Motivo:_ distingue o selo miraculoso do selo comum a todos os cristãos
+- **Albert Barnes · Efésios 1:19** · tema: predestinação
+  > O mesmo poder que se requer para ressuscitar os mortos é necessário para converter um pecador.
+  _Motivo:_ conversão como ato de onipotência (pode sugerir graça irresistível)
+- **Albert Barnes · Efésios 1:23** · tema: cristologia
+  > “Esta”, diz Calvino (<i>in loc.</i>), “é a mais alta honra da igreja: que o Filho de Deus se considere, em certo sentido, imperfeito, a menos que esteja unido a nós.”
+  _Motivo:_ citação de Calvino sobre o Filho ser “imperfeito” sem a igreja
+- **Albert Barnes · Efésios 1:23** · tema: obra do Espírito Santo
+  > Que ideias justas da exaltação do Redentor só se obtêm pela influência do Espírito de Deus sobre o coração
+  _Motivo:_ afirma a necessidade da iluminação do Espírito para conhecer a Cristo
 - **Albert Barnes · Efésios 2:2** · tema: ciencia
   > E quem pode dizer que controle pode ter sido dado a tais espíritos caídos sobre as regiões da atmosfera — sobre as nuvens, as tempestades e o ar pestilento?
   _Motivo:_ o autor sustenta como verdadeira a opinião de que demônios habitam a atmosfera e especula que controlem nuvens, tempestades e ar pestilento
@@ -763,147 +838,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · Efésios 1:4** · tema: predestinação
-  > Como ele decretou desde o princípio do mundo, e teve em vista desde o começo do sistema religioso dos judeus (o que a expressão às vezes significa), trazer-nos, a nós gentios, ao conhecimento deste glorioso estado de salvação por Cristo Jesus.
-  _Motivo:_ o autor interpreta a eleição como escolha coletiva dos gentios para os privilégios do evangelho, não de indivíduos
-- **Adam Clarke · Efésios 1:5** · tema: predestinação
-  > Aqui a palavra é usada para indicar o propósito fixo ou a predeterminação de Deus de conceder aos gentios a bênção da adoção de filhos por Jesus Cristo, adoção que antes fora concedida ao povo judeu
-  _Motivo:_ o autor explica a predestinação como determinação de Deus de admitir os gentios à igreja (sentido coletivo, não decreto individual)
-- **Adam Clarke · Efésios 1:5** · tema: tipologia
-  > assim ele usa os termos pelos quais se indicavam a partilha e o estabelecimento deles, para mostrar que aquilo que ele assim planejara e tipificara, agora o cumprira segundo a predeterminação original
-  _Motivo:_ a partilha da terra prometida como tipo da herança espiritual dos gentios
-- **Adam Clarke · Efésios 1:11** · tema: predestinação
-  > estão eles agora prestes a ser definitivamente cortados, e a parte que crê a ser novamente eleita e posta na posse das bênçãos prometidas a Abraão e à sua descendência espiritual, pela fé; pois sem uma nova eleição não podem obter a posse desses privilégios espirituais.
-  _Motivo:_ o autor fala de os judeus serem cortados e de uma nova eleição pela fé
-- **Adam Clarke · Efésios 1:11** · tema: tipologia
-  > Tudo isso mostra que os israelitas eram um povo típico; a sua terra, o modo de possuí-la, o seu código civil e religioso etc., tudo típico
-  _Motivo:_ Israel e a terra prometida como tipos do povo de Deus no evangelho
-- **Adam Clarke · Efésios 1:13** · tema: obra do Espírito Santo
-  > pois Deus não tem filho que não seja participante do Espírito Santo, e quem tem este Espírito tem o selo de Deus de que pertence à família celestial.
-  _Motivo:_ o autor afirma que todo filho de Deus recebe o Espírito Santo como selo
-- **Adam Clarke · Efésios 1:14** · tema: obra do Espírito Santo
-  > E quem puder apresentar este penhor, este testemunho do Espírito, no dia do juízo, terá entrada abundante no santíssimo.
-  _Motivo:_ o testemunho do Espírito como penhor da herança
-- **Adam Clarke · Efésios 1:21** · tema: escatologia
-  > ele seria sempre exaltado acima de todos aqueles poderes e autoridades que o Anticristo pudesse introduzir na igreja cristã, como papas, cardeais, arcebispos, bispos, deões e cônegos ímpios
-  _Motivo:_ citação de Schoettgen que associa o Anticristo à hierarquia papal
-- **Adam Clarke · Efésios 2:8** · tema: predestinação
-  > Este, portanto, é o verdadeiro estado da questão: Deus dá o poder, o homem usa o poder assim dado e traz glória a Deus; sem o poder nenhum homem pode crer; com ele, qualquer homem pode.
-  _Motivo:_ o autor distingue o poder de crer (dom de Deus) do ato de crer (do homem) e nega que a fé seja produzida necessariamente
-- **Adam Clarke · Efésios 2:8** · tema: obra do Espírito Santo
-  > e, tendo crido pelo poder do Espírito Santo, recebestes o Espírito Santo da promessa e fostes por ele selados
-  _Motivo:_ o selo do Espírito Santo após a fé
-- **Adam Clarke · Efésios 2:10** · tema: perda da salvação
-  > e quem não é santo em sua vida não está salvo pela graça de Cristo.
-  _Motivo:_ o autor condiciona o estado de salvação à santidade de vida
-- **Adam Clarke · Efésios 2:13** · tema: tipologia
-  > E, assim como os judeus de outrora se aproximavam de Deus pelo sangue dos seus sacrifícios, assim vós vos aproximais dele pelo sangue de Cristo.
-  _Motivo:_ os sacrifícios do AT como figura do sangue de Cristo
-- **Adam Clarke · Efésios 2:15** · tema: tipologia
-  > lei que foi feita meramente com o propósito de manter os judeus como povo distinto e de apontar para o Filho de Deus até que ele viesse.
-  _Motivo:_ a lei cerimonial como figura que apontava para Cristo
-- **Adam Clarke · Efésios 2:15** · tema: tipologia
-  > Tal oferta pacífica foi a morte de Cristo, e por ela a paz é restituída à terra.
-  _Motivo:_ a oferta pacífica como figura da morte de Cristo
-- **Adam Clarke · Efésios 2:18** · tema: obra do Espírito Santo
-  > Nenhuma alma pode ter acesso a Deus senão por Jesus Cristo, e ele não introduz senão os que recebem o seu Espírito Santo.
-  _Motivo:_ o autor afirma que só os que recebem o Espírito Santo têm acesso ao Pai
-- **Adam Clarke · Efésios 2:19** · tema: tipologia
-  > A casa de Deus é o templo; o templo era um tipo da igreja cristã; esta tornou-se agora a casa de Deus
-  _Motivo:_ o templo como tipo da igreja
-- **Adam Clarke · Efésios 2:22** · tema: tipologia
-  > Segundo o modelo deste foi construído o templo espiritual, a igreja cristã; e Deus havia de habitar num como habitara no outro.
-  _Motivo:_ o tabernáculo e o templo como modelo da igreja
-- **Adam Clarke · Efésios 3:8** · tema: obra do Espírito Santo
-  > o Espírito Santo que nele habitava abre-lhe à mente cada vez mais daquelas riquezas
-  _Motivo:_ o autor afirma uma revelação progressiva do Espírito ao apóstolo ao longo do seu ministério
-- **Adam Clarke · Efésios 3:9** · tema: cristologia
-  > Nenhuma inferioridade de Cristo pode ser alegada com base numa cláusula de cuja falsidade há a mais forte evidência.
-  _Motivo:_ o autor trata como espúrias as palavras “por meio de Jesus Cristo” e discute a inferioridade de Cristo
-- **Adam Clarke · Efésios 3:11** · tema: escatologia
-  > que a dispensação do evangelho começasse quando a judaica terminasse, e só terminasse com a própria vida
-  _Motivo:_ o autor afirma o término da dispensação judaica (Israel) substituída pela do evangelho
-- **Adam Clarke · Efésios 3:13** · tema: perda da salvação
-  > as pessoas que não estavam bem firmadas na fé corriam contínuo perigo de se desviar dela
-  _Motivo:_ o autor afirma o perigo real de o crente se desviar da fé
-- **Adam Clarke · Efésios 3:14** · tema: tipologia
-  > invoca aquele a quem o primeiro templo foi dedicado, e que fizera dele um tipo da Igreja do evangelho
-  _Motivo:_ o templo de Salomão como tipo da Igreja
-- **Adam Clarke · Efésios 3:16** · tema: obra do Espírito Santo
-  > Pela energia soberana do Espírito Santo. Somente esta fonte de energia espiritual pode suprir a força espiritual necessária
-  _Motivo:_ o autor afirma a obra fortalecedora do Espírito Santo
-- **Adam Clarke · Efésios 3:17** · tema: tipologia
-  > o apóstolo compara o corpo ou Igreja dos verdadeiros crentes a um templo, o qual, como o de Salomão, é edificado para ser morada de Deus no Espírito
-  _Motivo:_ o templo de Salomão como figura da Igreja
-- **Adam Clarke · Efésios 3:18** · tema: escatologia
-  > Assim vemos que o Pai, o Filho e todos os verdadeiros crentes nele hão de estar assentados no mesmo trono!
-  _Motivo:_ o autor interpreta Ap 3:21 quanto ao destino final dos crentes
-- **Adam Clarke · Efésios 3:19** · tema: obra do Espírito Santo
-  > consequentemente isso implica que a alma será esvaziada do pecado, que o pecado não terá domínio sobre ela nem existência nela
-  _Motivo:_ o autor defende a doutrina wesleyana da perfeição cristã (purificação total do pecado)
-- **Adam Clarke · Efésios 3:20** · tema: obra do Espírito Santo
-  > por aquele poder do Espírito Santo, την ενεργουμενην, que opera fortemente em nós
-  _Motivo:_ o autor descreve a obra do Espírito expulsando o mal e purificando os afetos
-- **Adam Clarke · Efésios 3:21** · tema: obra do Espírito Santo
-  > Isso implica necessariamente que eles sejam salvos de todo pecado, interior e exterior, nesta vida
-  _Motivo:_ o autor defende a santificação inteira nesta vida e critica quem ensina a permanência do pecado no crente
-- **Adam Clarke · Efésios 4:1** · tema: perda da salvação
-  > Do mesmo modo, se um homem não andar de modo digno da sua vocação celestial, isto é, de acordo com as suas prescrições, o seu espírito e o seu propósito, não é provável que tenha a sua alma salva para a vida eterna.
-  _Motivo:_ o autor condiciona a salvação final ao andar digno e critica a confiança apenas na fé sã
-- **Adam Clarke · Efésios 4:5** · tema: batismo
-  > Ministrado em nome da santa Trindade; indicativo das influências, privilégios e efeitos da religião cristã.
-  _Motivo:_ o autor define a fórmula e o significado do batismo
-- **Adam Clarke · Efésios 4:7** · tema: dons
-  > Graça pode significar aqui um ofício particular
-  _Motivo:_ o autor interpreta a graça dada a cada um como ofício e dom correspondente
-- **Adam Clarke · Efésios 4:12** · tema: dons
-  > Os mesmos ofícios e dons ainda são necessários, e Deus os dá; mas aqueles que os recebem não conhecem o seu lugar.
-  _Motivo:_ o autor afirma que os ofícios e dons (apóstolos, profetas etc.) continuam a ser dados por Deus
-- **Adam Clarke · Efésios 4:13** · tema: obra do Espírito Santo
-  > Muitos pregadores, e multidões de pessoas que professam a religião, se empenham em descobrir quantas imperfeições e infidelidades, e quanta pecaminosidade interior, são compatíveis com um estado seguro na religião
-  _Motivo:_ o autor defende a santificação plena (perfeição cristã) como padrão do evangelho
-- **Adam Clarke · Efésios 4:19** · tema: ofensivo
-  > e tal é o estado daquelas nações que ainda não receberam o evangelho
-  _Motivo:_ o autor generaliza a depravação extrema a todas as nações não evangelizadas
-- **Adam Clarke · Efésios 4:24** · tema: obra do Espírito Santo
-  > Não é este ou aquele grau de bem moral que a alma deve receber por Jesus Cristo; é a imagem inteira de Deus
-  _Motivo:_ o autor afirma a restauração plena da imagem de Deus no crente (santificação inteira)
-- **Adam Clarke · Efésios 4:28** · tema: ofensivo
-  > Supõe-se que, entre os rabinos, o furto não era inteiramente reprovado, contanto que se desse uma parte aos pobres.
-  _Motivo:_ generalização negativa sobre os rabinos judeus
-- **Adam Clarke · Efésios 4:30** · tema: perda da salvação
-  > podem ceder ao pecado e assim entristecer este Espírito Santo de tal modo que ele retire tanto a sua luz como a sua presença
-  _Motivo:_ o autor afirma que o crente pode cair e o Espírito Santo se retirar dele
-- **Adam Clarke · Efésios 4:30** · tema: obra do Espírito Santo
-  > O Espírito Santo na alma do crente é o selo de Deus, posto no seu coração para testificar que ele é propriedade de Deus
-  _Motivo:_ o autor explica o selo do Espírito Santo
-- **Adam Clarke · Efésios 5:14** · tema: predestinação
-  > eram capazes de ouvir o evangelho e, sob aquela influência que sempre o acompanha quando é pregado fielmente, podiam discernir a sua excelência e descobrir que ele é o poder de Deus para a sua salvação
-  _Motivo:_ o autor afirma a capacidade do homem não convertido de responder ao evangelho sob a graça que o acompanha (graça preveniente, livre-arbítrio)
-- **Adam Clarke · Efésios 5:18** · tema: obra do Espírito Santo
-  > em vez de se encherem de vinho, a se encherem do Espírito de Deus
-  _Motivo:_ o autor explica o enchimento do Espírito em contraste com o êxtase pagão dos sacerdotes de Baco
-- **Adam Clarke · Efésios 5:26** · tema: batismo
-  > O batismo, acompanhado das influências purificadoras do Espírito Santo.
-  _Motivo:_ o autor interpreta a “lavagem da água” como o batismo com água acompanhado da ação do Espírito Santo
-- **Adam Clarke · Efésios 5:26** · tema: batismo
-  > A doutrina de Cristo crucificado, pela qual se administra o batismo, se cancela o pecado e a alma é purificada de toda injustiça
-  _Motivo:_ o autor liga a administração do batismo ao cancelamento do pecado
-- **Adam Clarke · Efésios 5:27** · tema: expiação
-  > supondo ingenuamente que a sua santidade está no seu fiador, porque não está neles mesmos!
-  _Motivo:_ o autor rejeita a ideia de uma santidade atribuída ao crente pelo seu fiador (Cristo) sem santidade pessoal
-- **Adam Clarke · Efésios 5:32** · tema: ceia/sacramentos
-  > a Igreja de Roma fez do matrimônio um sacramento, o que, tal como ela o usa, de modo nenhum é o sentido do original
-  _Motivo:_ o autor nega que o matrimônio seja sacramento
-- **Adam Clarke · Efésios 5:33** · tema: tipologia
-  > Adão, em quem começou a raça humana, era uma imagem natural de Cristo, em quem a raça humana havia de ser restaurada
-  _Motivo:_ Adão e a formação de Eva como figuras de Cristo e da Igreja (citação de Macknight)
-- **Adam Clarke · Efésios 5:33** · tema: ceia/sacramentos
-  > a esse sentido simbólico da formação de Eva, nosso Senhor, creio eu, aludiu quando instituiu a sua ceia
-  _Motivo:_ interpretação da instituição da ceia e dos seus dois símbolos (citação de Macknight)
-- **Adam Clarke · Efésios 5:33** · tema: ceia/sacramentos
-  > Do casamento a Igreja de Roma fez um sacramento, e é um dos sete que essa Igreja reconhece. Que é uma ordenança de Deus é suficientemente evidente; que ele não o fez sacramento não é menos evidente.
-  _Motivo:_ o autor nega que o casamento seja sacramento
 - **Jamieson, Fausset e Brown · Efésios 1:1** · tema: predestinação
   > A santificação por Deus é aqui posta antes da fé do homem.
   _Motivo:_ o autor coloca a separação nos propósitos eternos de Deus antes da fé
@@ -940,4 +874,100 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Efésios 1:19** · tema: predestinação
   > O mesmo poder sobre-humano que foi necessário e exercido para ressuscitar Cristo dentre os mortos ({{Eph.1.20}}) foi necessário e exercido para nos fazer crer.
   _Motivo:_ a fé atribuída a um poder divino comparável à ressurreição (possível graça irresistível)
+- **Jamieson, Fausset e Brown · Efésios 2:1** · tema: predestinação
+  > Um cadáver vivo: sem a presença graciosa do Espírito de Deus na alma, e assim incapaz de pensar, querer ou fazer qualquer coisa santa.
+  _Motivo:_ incapacidade total do homem natural de querer o bem
+- **Jamieson, Fausset e Brown · Efésios 2:2** · tema: escatologia
+  > A ascensão de Cristo parece ter lançado Satanás fora do céu ({{Rev.12.5}}, {{Rev.12.9-10}}, {{Rev.12.12-13}}), onde até então ele fora o acusador dos irmãos ({{Job.1.6-11}}).
+  _Motivo:_ interpretação de Apocalipse 12 aplicada à ascensão
+- **Jamieson, Fausset e Brown · Efésios 2:2** · tema: escatologia
+  > Mas uma poderosa purificação do ar será efetuada pela vinda de Cristo” [AUBERLEN], pois Satanás será preso ({{Rev.12.12-13}}, {{Rev.12.15}}, {{Rev.12.17}}; {{Rev.20.2-3}}).
+  _Motivo:_ prisão de Satanás na vinda de Cristo (Apocalipse 20)
+- **Jamieson, Fausset e Brown · Efésios 2:5** · tema: perda da salvação
+  > A salvação, para o cristão, não é coisa a ser esperada no futuro, mas já realizada ({{1Jn.3.14}}).
+  _Motivo:_ salvação apresentada como estado já realizado; pode sugerir segurança garantida
+- **Jamieson, Fausset e Brown · Efésios 2:8** · tema: predestinação
+  > O início, assim como o aumento, da fé vem do Espírito de Deus, não só por uma proposição externa da palavra, mas por uma iluminação interior na alma [PEARSON].
+  _Motivo:_ a fé como dom do Espírito; equilibrado logo depois com os meios de que o homem deve fazer uso
+- **Jamieson, Fausset e Brown · Efésios 2:10** · tema: predestinação
+  > Deus assinala de antemão, nos seus propósitos, para cada um, as boas obras particulares, e o tempo e o modo que ele julga melhores.
+  _Motivo:_ preordenação das boas obras de cada crente
+- **Jamieson, Fausset e Brown · Efésios 2:14** · tema: tipologia
+  > O seu título “Siló” significa o mesmo ({{Gen.49.10}}).
+  _Motivo:_ Siló de Gênesis 49 aplicado a Cristo
+- **Jamieson, Fausset e Brown · Efésios 2:18** · tema: ceia/sacramentos
+  > Ele é também fatal para a teoria de sacerdotes sacrificadores no evangelho, só por meio dos quais o povo poderia aproximar-se de Deus.
+  _Motivo:_ o autor rejeita o sacerdócio sacramental
+- **Jamieson, Fausset e Brown · Efésios 2:20** · tema: tipologia
+  > As preciosas pedras de fundamento do templo ({{1Ki.5.17}}) tipificavam a mesma verdade (compare {{Jer.51.26}}).
+  _Motivo:_ pedras do templo como figura de Cristo e da Igreja
+- **Jamieson, Fausset e Brown · Efésios 4:4** · tema: escatologia
+  > Há de haver ainda uma Igreja não apenas potencialmente, mas realmente católica, ou universal; então a Igreja e o mundo terão a mesma extensão.
+  _Motivo:_ o autor afirma uma futura Igreja universal coextensiva com o mundo, realizada na manifestação de Cristo
+- **Jamieson, Fausset e Brown · Efésios 4:4** · tema: escatologia
+  > Mas a sua unidade ainda não é visível, assim como a Cabeça não é visível; mas há de aparecer quando ele aparecer
+  _Motivo:_ unidade visível da Igreja só na volta de Cristo
+- **Jamieson, Fausset e Brown · Efésios 4:5** · tema: batismo
+  > O “batismo” é especificado por ser o sacramento pelo qual somos incorporados ao “único corpo”.
+  _Motivo:_ o batismo como selo sacramental da fé e meio de incorporação ao corpo
+- **Jamieson, Fausset e Brown · Efésios 4:5** · tema: ceia/sacramentos
+  > Não a Ceia do Senhor, que é um ato de comunhão amadurecida da parte dos que já estão incorporados, “um símbolo de união, não de unidade” [ELLICOTT].
+  _Motivo:_ posição sobre a natureza da Ceia e dos sacramentos
+- **Jamieson, Fausset e Brown · Efésios 4:6** · tema: obra do Espírito Santo
+  > pois outras partes da Escritura provam que o Espírito não está “em todos” os homens, mas somente nos crentes
+  _Motivo:_ habitação do Espírito restrita aos crentes
+- **Jamieson, Fausset e Brown · Efésios 4:8** · tema: tipologia
+  > No Salmo, refere-se a DEUS, representado pela arca, que estava sendo levada em triunfo a Sião por Davi
+  _Motivo:_ a subida da arca a Sião como figura da ascensão de Cristo
+- **Jamieson, Fausset e Brown · Efésios 4:8** · tema: tipologia
+  > No sentido antitípico, os inimigos de Cristo, o Filho de Davi: o diabo, a morte, a maldição e o pecado
+  _Motivo:_ os cativos de Davi como figura dos inimigos vencidos por Cristo
+- **Jamieson, Fausset e Brown · Efésios 4:8** · tema: escatologia
+  > a ascensão no meio dos anjos que o acompanhavam, tendo como sua contraparte o segundo advento no meio de “milhares de anjos” ({{Psa.68.17}}), acompanhado da restauração de Israel ({{Psa.68.22}}), da destruição dos inimigos de Deus e da ressurreição ({{Psa.68.20-21}}; {{Psa.68.23}}), e da conversão dos reinos do mundo ao Senhor em Jerusalém ({{Psa.68.29-34}}).
+  _Motivo:_ o autor lê no Salmo 68 a restauração de Israel e o reinado em Jerusalém na segunda vinda
+- **Jamieson, Fausset e Brown · Efésios 4:9** · tema: cristologia
+  > Contudo, tudo o que sabemos com certeza é que a sua alma, na morte, desceu ao Hades, isto é, passou pela condição comum dos espíritos dos homens que partiram.
+  _Motivo:_ posição sobre a descida de Cristo ao Hades
+- **Jamieson, Fausset e Brown · Efésios 4:9** · tema: ciencia
+  > (alguns conjecturam que a região dos perdidos está nas partes centrais do nosso globo)
+  _Motivo:_ especulação sobre a localização do inferno no centro da terra (apresentada como conjectura de outros)
+- **Jamieson, Fausset e Brown · Efésios 4:10** · tema: cristologia
+  > “Cristo, como Deus, está presente em toda parte; como homem glorificado, pode estar presente em qualquer parte” [ELLICOTT].
+  _Motivo:_ distinção sobre a presença de Cristo segundo as suas naturezas
+- **Jamieson, Fausset e Brown · Efésios 4:11** · tema: dons
+  > Assim como os apóstolos, profetas e evangelistas eram ministros especiais e extraordinários, assim os “pastores e doutores” são os ministros ordinários e fixos de um rebanho particular
+  _Motivo:_ o autor trata apóstolos e profetas como ministérios extraordinários do passado, o que sugere a cessação desses dons
+- **Jamieson, Fausset e Brown · Efésios 4:11** · tema: dons
+  > Quanto à revelação, o “evangelista” testificava infalivelmente do passado; o “profeta”, infalivelmente do futuro. O profeta recebia tudo do Espírito
+  _Motivo:_ posição sobre a natureza do dom de profecia
+- **Jamieson, Fausset e Brown · Efésios 4:19** · tema: predestinação/eleição
+  > entregando-os Deus a ela pela retirada da sua graça preveniente; o seu pecado tornou-se assim o seu castigo.
+  _Motivo:_ Deus entrega os pecadores retirando a graça, embora o autor frise que não contra a vontade deles
+- **Jamieson, Fausset e Brown · Efésios 4:23** · tema: obra do Espírito Santo
+  > O espírito, neste sentido, não é atribuído aos não regenerados ({{1Th.5.23}}).
+  _Motivo:_ posição sobre o espírito humano renovado pelo Espírito
+- **Jamieson, Fausset e Brown · Efésios 4:30** · tema: obra do Espírito Santo
+  > Este versículo refere-se aos crentes, que entristecem o Espírito com incoerências como as de que se fala no contexto
+  _Motivo:_ os crentes podem entristecer o Espírito
+- **Jamieson, Fausset e Brown · Efésios 4:30** · tema: perda da salvação
+  > o grego implica que o selamento já foi feito uma vez por todas.
+  _Motivo:_ selamento definitivo do crente, que pode ser lido como segurança incondicional
+- **Jamieson, Fausset e Brown · Efésios 4:30** · tema: perda da salvação
+  > Guardados em segurança para o dia da redenção
+  _Motivo:_ o selo como garantia até o dia da redenção
+- **Jamieson, Fausset e Brown · Efésios 6:12** · tema: dons
+  > Paulo não faz menção alguma da possessão demoníaca, de modo que, no tempo em que escreveu, ela parece ter cessado; provavelmente ficou restrita ao período da encarnação do Senhor e da fundação da sua Igreja.
+  _Motivo:_ o autor afirma que a possessão demoníaca cessou e ficou restrita à época de Cristo e dos apóstolos (tema de libertação/expulsão de demônios hoje)
+- **Jamieson, Fausset e Brown · Efésios 6:12** · tema: escatologia
+  > pois eles foram, até a ascensão ({{Rev.12.5}}; {{Rev.12.9-10}}), habitantes “dos lugares celestiais” ({{Job.1.7}}), e estão agora nas regiões do ar, que são chamadas céus.
+  _Motivo:_ interpretação de Apocalipse 12 (expulsão de Satanás do céu situada na ascensão)
+- **Jamieson, Fausset e Brown · Efésios 6:14** · tema: obra do Espírito Santo
+  > A justiça de Cristo operada em nós pelo Espírito.
+  _Motivo:_ posição sobre a obra do Espírito na justiça do crente (justiça operada, não só atribuída)
+- **Jamieson, Fausset e Brown · Efésios 6:17** · tema: perda da salvação
+  > não uma esperança incerta, mas uma que não traz consigo a vergonha da decepção ({{Rom.5.5}}).
+  _Motivo:_ esperança da salvação descrita como não incerta; conferir com o critério sobre desvio
+- **Jamieson, Fausset e Brown · Efésios 6:18** · tema: obra do Espírito Santo
+  > É ele em nós, como Espírito de adoção, quem ora e nos capacita a orar ({{Rom.8.15}}; {{Rom.8.26}}; {{Gal.4.6}}; {{Jud.1.20}}).
+  _Motivo:_ posição sobre a oração no Espírito
 
