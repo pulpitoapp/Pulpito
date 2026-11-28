@@ -43,6 +43,21 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 2 Coríntios 5:21** · tema: expiação
   > Isto, suponho, é o que geralmente se quer dizer quando se diz que “os nossos pecados lhe foram imputados”; e, embora essa linguagem não seja usada na Bíblia, e embora esteja sujeita a grande má compreensão e deturpação, se este é o seu sentido, não pode haver objeção a ela.
   _Motivo:_ o autor reinterpreta a imputação dos pecados a Cristo como “tratamento como se”
+- **Albert Barnes · Gálatas 2:16** · tema: expiação
+  > Não é que a justiça do Senhor Jesus seja transferida ao seu povo.
+  _Motivo:_ o autor nega que a justiça de Cristo seja transferida/imputada ao crente
+- **Albert Barnes · Gálatas 2:16** · tema: expiação
+  > Todas as imputações de Deus são segundo a verdade; e ele sempre nos considerará pessoalmente indignos e pecadores.
+  _Motivo:_ o autor rejeita a imputação da justiça de Cristo ao crente
+- **Albert Barnes · Gálatas 3:13** · tema: expiação
+  > Não se pode querer dizer que o Senhor Jesus tenha suportado propriamente a pena da lei. Os seus sofrimentos foram em lugar da pena, e não a própria pena.
+  _Motivo:_ o autor nega que Cristo tenha levado o castigo propriamente dito em nosso lugar (teoria governamental da expiação)
+- **Albert Barnes · Gálatas 3:13** · tema: expiação
+  > pode-se encontrar nos escritos dos que sustentam a doutrina da imputação no sentido mais estrito uma linguagem que é pouco menos que blasfêmia.
+  _Motivo:_ o autor critica a doutrina da imputação do pecado a Cristo e reprova as expressões de Lutero
+- **Albert Barnes · Gálatas 3:13** · tema: expiação
+  > Se esta interpretação da passagem é correta, segue-se que ela nunca deve ser usada como se implicasse, em algum sentido, que Cristo era culpado, ou que merecia o mal, ou que era objeto do desagrado divino, ou que Deus derramou sobre ele toda a sua ira.
+  _Motivo:_ o autor nega que a ira de Deus tenha sido derramada sobre Cristo na cruz
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
   _Motivo:_ especulação sobre a salvação final de Esaú
@@ -121,135 +136,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Gálatas 1:6** · tema: perda da salvação
-  > Aprenda-se daqui que homens que professam piedade, e aparentemente ardentemente afeiçoados ao evangelho, podem logo ser pervertidos nas suas opiniões e alienados daqueles que os chamaram ao evangelho e a quem professavam amar ternamente.
-  _Motivo:_ o autor trata do desvio de convertidos aparentemente fervorosos (fala em quem “professa” piedade)
-- **Albert Barnes · Gálatas 1:15** · tema: predestinação
-  > O sentido é que Deus, nos seus propósitos secretos, o separara para ser apóstolo.
-  _Motivo:_ o autor fala de destinação de Paulo por propósito secreto de Deus desde o nascimento
-- **Albert Barnes · Gálatas 1:15** · tema: predestinação
-  > e pode ser — como é moralmente certo pela história do passado — que muito dele esteja consagrado também pelo propósito e pela intenção divina para a nobre causa da virtude e da religião pura.
-  _Motivo:_ o autor afirma propósito divino prévio que destina pessoas à conversão e ao serviço
-- **Albert Barnes · Gálatas 1:15** · tema: batismo
-  > muito desse talento foi consagrado a ele no batismo e pelos propósitos e orações dos pais
-  _Motivo:_ o autor pressupõe o batismo de crianças como consagração a Deus
-- **Albert Barnes · Gálatas 2:14** · tema: inspiração
-  > A inspiração, embora guardasse os apóstolos de ensinar o erro, não os guardava necessariamente do pecado.
-  _Motivo:_ o autor delimita o alcance da inspiração: os apóstolos eram guardados do erro doutrinário, mas não do pecado na conduta
-- **Albert Barnes · Gálatas 2:16** · tema: expiação
-  > Não é que a justiça do Senhor Jesus seja transferida ao seu povo.
-  _Motivo:_ o autor nega que a justiça de Cristo seja transferida/imputada ao crente
-- **Albert Barnes · Gálatas 2:16** · tema: expiação
-  > Todas as imputações de Deus são segundo a verdade; e ele sempre nos considerará pessoalmente indignos e pecadores.
-  _Motivo:_ o autor rejeita a imputação da justiça de Cristo ao crente
-- **Albert Barnes · Gálatas 2:16** · tema: expiação
-  > A razão disso é que o Senhor Jesus realizou pela sua morte, em relação à lei e ao governo de Deus, os mesmos efeitos felizes que seriam realizados pela morte do próprio pecador.
-  _Motivo:_ o autor explica a expiação pela teoria governamental (efeitos sobre o governo moral de Deus), embora afirme que Cristo morreu em nosso lugar
-- **Albert Barnes · Gálatas 3:1** · tema: ceia
-  > Não vejo razão, porém, para duvidar de que Paulo pretende incluir também a celebração da Ceia do Senhor, na qual o Senhor Jesus é tão claramente exibido como Salvador crucificado.
-  _Motivo:_ o autor inclui a Ceia do Senhor na “apresentação” de Cristo crucificado
-- **Albert Barnes · Gálatas 3:2** · tema: obra do Espírito Santo
-  > O Espírito Santo lhes fora conferido na sua conversão, {{Act.10.44}}, {{Act.11.16}}; e isso era para eles prova do favor de Deus e de que eram aceitos por ele.
-  _Motivo:_ o autor afirma que o Espírito Santo é recebido na conversão
-- **Albert Barnes · Gálatas 3:2** · tema: dons
-  > Assim foi quanto aos dotes miraculosos comunicados pelo Espírito Santo nos primeiros tempos da igreja; pois os milagres que foram operados, o conhecimento de línguas concedido e a conversão de milhares do erro dos seus caminhos provavam que o sistema vinha do céu; e isso é verdade agora.
-  _Motivo:_ o autor situa os dons miraculosos e as línguas nos primeiros tempos da igreja, dando a entender que eram próprios daquela época
-- **Albert Barnes · Gálatas 3:13** · tema: expiação
-  > Não se pode querer dizer que o Senhor Jesus tenha suportado propriamente a pena da lei. Os seus sofrimentos foram em lugar da pena, e não a própria pena.
-  _Motivo:_ o autor nega que Cristo tenha levado o castigo propriamente dito em nosso lugar (teoria governamental da expiação)
-- **Albert Barnes · Gálatas 3:13** · tema: expiação
-  > pode-se encontrar nos escritos dos que sustentam a doutrina da imputação no sentido mais estrito uma linguagem que é pouco menos que blasfêmia.
-  _Motivo:_ o autor critica a doutrina da imputação do pecado a Cristo e reprova as expressões de Lutero
-- **Albert Barnes · Gálatas 3:13** · tema: expiação
-  > Se esta interpretação da passagem é correta, segue-se que ela nunca deve ser usada como se implicasse, em algum sentido, que Cristo era culpado, ou que merecia o mal, ou que era objeto do desagrado divino, ou que Deus derramou sobre ele toda a sua ira.
-  _Motivo:_ o autor nega que a ira de Deus tenha sido derramada sobre Cristo na cruz
-- **Albert Barnes · Gálatas 3:14** · tema: obra do Espírito Santo
-  > Inclui evidentemente a ação miraculosa do Espírito Santo; e todas as suas influências em renovar o coração, em santificar a alma e em consolar o povo de Deus.
-  _Motivo:_ o autor define a promessa do Espírito e a sua ação miraculosa
-- **Albert Barnes · Gálatas 3:16** · tema: inspiração
-  > A dificuldade, portanto, é que a observação de Paulo aqui parece um artifício de argumentação, ou uma sutileza mais digna de um rabino judeu frívolo do que de um raciocinador sério ou de um homem inspirado.
-  _Motivo:_ o autor discute se o argumento de Paulo é sólido e cita Jerônimo dizendo que o apóstolo usou um argumento falso (o autor defende Paulo no fim)
-- **Albert Barnes · Gálatas 3:16** · tema: ofensivo
-  > pois certamente o raciocínio muito pueril dos rabinos judeus não é boa autoridade para vindicar a autoridade de um apóstolo.
-  _Motivo:_ expressões depreciativas sobre os rabinos judeus e os “estúpidos gálatas”
-- **Albert Barnes · Gálatas 3:17** · tema: inspiração
-  > ele tomou a estimativa que estava em uso comum, sem se deter nem se embaraçar com a indagação de se ela era estritamente exata ou não.
-  _Motivo:_ o autor admite que Paulo pode ter usado uma cronologia não exata
-- **Albert Barnes · Gálatas 3:19** · tema: sábado
-  > Grande parte das leis de Moisés deixaria então, de fato, de ser obrigatória.
-  _Motivo:_ o autor distingue leis mosaicas que cessaram da lei moral que continua
-- **Albert Barnes · Gálatas 3:24** · tema: tipologia
-  > Os sacrifícios e as ofertas destinavam-se a prefigurar o Messias e a apresentá-lo ao mundo.
-  _Motivo:_ os sacrifícios do Antigo Testamento como figuras de Cristo
-- **Albert Barnes · Gálatas 3:27** · tema: batismo
-  > Isto é, foram batizados com referência a ele, ou recebendo-o como Salvador.
-  _Motivo:_ o autor explica o sentido do batismo “em Cristo”
-- **Albert Barnes · Gálatas 3:28** · tema: ofensivo
-  > Não vejo nesta passagem evidência alguma de que a religião cristã pretendesse abolir a escravidão
-  _Motivo:_ posição do autor sobre a escravidão (embora conclua que a doutrina levaria à emancipação)
-- **Albert Barnes · Gálatas 3:28** · tema: religioes
-  > Assim, na Índia, o brâmane é considerado, pelo seu nascimento, o favorito do céu, e supõe-se que todos os outros sejam de uma classe degradada.
-  _Motivo:_ comparação com o hinduísmo como ilustração
-- **Albert Barnes · Gálatas 3:28** · tema: ofensivo
-  > Assim era entre os antigos gregos e romanos; assim é entre os selvagens da América; assim é na China, na Índia e nas ilhas do mar; assim é considerada no Alcorão e em todos os países maometanos.
-  _Motivo:_ generalizações depreciativas sobre povos (“selvagens”) e referência ao Alcorão
-- **Albert Barnes · Gálatas 4:6** · tema: obra do Espírito Santo
-  > O “espírito” aqui mencionado não significa, segundo suponho, o Espírito Santo como tal, nem os dons miraculosos do Espírito Santo, mas o espírito que os tornava semelhantes ao Senhor Jesus
-  _Motivo:_ o autor nega que “o Espírito de seu Filho” em Gl 4:6 seja o Espírito Santo
-- **Albert Barnes · Gálatas 4:10** · tema: sábado
-  > Não é interpretação justa supor que o apóstolo se refira ao sábado propriamente dito, pois este fazia parte do Decálogo e foi guardado pelo próprio Salvador e também pelos apóstolos.
-  _Motivo:_ o autor afirma que o sábado do Decálogo não está entre os dias abolidos, sugerindo que continua obrigatório
-- **Albert Barnes · Gálatas 4:21** · tema: tipologia
-  > Mas Paulo não pretende dizer, segundo suponho, que a história do filho de Agar e do filho de Sara fosse mera alegoria, ou que a narrativa de Moisés tivesse sido destinada a representar as diferentes condições dos que estavam debaixo da lei e debaixo do evangelho.
-  _Motivo:_ o autor nega que a narrativa de Agar e Sara tenha sido figura do evangelho
-- **Albert Barnes · Gálatas 4:24** · tema: tipologia
-  > Nenhum desígnio desses aparece na narrativa de Moisés, e é evidente que ele não tinha tal intenção.
-  _Motivo:_ o autor nega caráter figurado/típico à narrativa de Agar e Isaque
-- **Albert Barnes · Gálatas 4:24** · tema: ceia/sacramentos
-  > Assim, na instituição da Ceia do Senhor: “Tomai, comei; isto É o meu corpo” ({{Mat.26.26}}); isto é, isto representa o meu corpo.
-  _Motivo:_ o autor afirma posição simbólica sobre os elementos da ceia
-- **Albert Barnes · Gálatas 4:31** · tema: tipologia
-  > De modo algum se afirma que a história de Agar e Sara em Gênesis tivesse alguma referência original ao evangelho.
-  _Motivo:_ o autor nega referência figurada original ao evangelho
-- **Albert Barnes · Gálatas 4:31** · tema: tipologia
-  > fazendo de cada fato da sua história uma alegoria, e de cada estaca e coluna do tabernáculo e do templo um tipo.
-  _Motivo:_ o autor censura a leitura tipológica do tabernáculo e do templo
-- **Albert Barnes · Gálatas 5:2** · tema: sacramentos
-  > Quem não conhece o perigo de depender de orações, esmolas, sacramentos, extrema-unção, penitência e formas vazias para a salvação?
-  _Motivo:_ o autor adverte contra depender dos sacramentos e critica práticas da comunhão papal
-- **Albert Barnes · Gálatas 5:4** · tema: perda da salvação
-  > Esta passagem, portanto, não pode ser invocada para provar que algum verdadeiro cristão tenha de fato caído da graça, a menos que prove também que o homem pode ser justificado pelas obras da lei, contrariando as repetidas declarações do próprio Paulo.
-  _Motivo:_ o autor nega que “caístes da graça” mostre que um verdadeiro cristão pode se perder
-- **Albert Barnes · Gálatas 5:16** · tema: obra do Espírito Santo
-  > a de que o único meio de vencer os desejos e inclinações corruptos da nossa natureza é submeter-se às influências do Espírito Santo.
-  _Motivo:_ o autor ensina que o homem pode resistir ao Espírito e que só cedendo a ele vence a carne
-- **Albert Barnes · Gálatas 5:17** · tema: predestinação
-  > Se o homem não pudesse agir de outro modo senão como de fato age, não seria culpado.
-  _Motivo:_ o autor discute capacidade/incapacidade do homem e se o cristão pode resistir ao Espírito Santo
-- **Albert Barnes · Gálatas 5:20** · tema: ciencia
-  > O apóstolo não garante a existência real da feitiçaria; mas diz que aquilo que era conhecido como tal era uma prova da natureza corrupta do homem e era um dos seus frutos.
-  _Motivo:_ o autor trata a feitiçaria como mera impostura, sem realidade espiritual
-- **Albert Barnes · Gálatas 5:20** · tema: ofensivo
-  > porque nas nações selvagens a farmácia ou medicina consistia em grande parte em encantamentos mágicos.
-  _Motivo:_ expressão “nações selvagens”
-- **Albert Barnes · Gálatas 5:22** · tema: obra do Espírito Santo
-  > Por isso Paulo não as atribui ao nosso próprio coração, mesmo quando renovado.
-  _Motivo:_ o autor afirma que as virtudes são produzidas só pela ação do Espírito, não pelo coração renovado
-- **Albert Barnes · Gálatas 6:1** · tema: perda da salvação
-  > Paulo não fala da possibilidade de restaurar alguém que forma deliberadamente o plano de pecar; ele não supõe que tal homem pudesse ser cristão, nem que fosse próprio falar em restaurar tal homem.
-  _Motivo:_ o autor sugere que quem peca deliberadamente nunca foi cristão, em vez de ver nisso um servo que se desviou
-- **Albert Barnes · Gálatas 6:9** · tema: perda da salvação
-  > Aquele que se torna verdadeiro cristão torna-se tal PARA A ETERNIDADE.
-  _Motivo:_ o autor afirma que quem desiste nunca foi verdadeiro cristão e que o verdadeiro cristão o é para sempre (perseverança garantida)
-- **Albert Barnes · Gálatas 6:16** · tema: escatologia
-  > A verdadeira igreja de Deus; todos os que são os seus verdadeiros adoradores.
-  _Motivo:_ o autor identifica o “Israel de Deus” com a igreja (posição sobre Israel)
-- **Albert Barnes · Gálatas 6:18** · tema: dons
-  > É bem provável que as visões celestiais, ou a luz sobrenatural que o cegou na sua conversão, tenham deixado fraqueza e doença nos órgãos diretamente afetados; e, a menos que o milagre que restituiu a vista a Paulo tenha removido também um defeito secundário natural decorrente da lesão temporária que os órgãos haviam sofrido, deve ter havido depois uma predisposição para o mal de que ele parece ter sofrido.
-  _Motivo:_ especulação de que a cura milagrosa de Paulo teria sido incompleta e de que o espinho na carne era uma oftalmia
-- **Albert Barnes · Gálatas 6:18** · tema: ofensivo
-  > LUTERO, <i>On the Epistle to the Galatians</i> (Sobre a Epístola aos Gálatas), é “um forte antídoto contra a noção papista da justificação pelas obras”.
-  _Motivo:_ expressão pejorativa (“papista”) dirigida aos católicos
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
