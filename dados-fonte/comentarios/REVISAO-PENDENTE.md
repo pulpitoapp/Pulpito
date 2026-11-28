@@ -34,6 +34,15 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Romanos 4:5** · tema: cristologia
   > Não se quer dizer que a justiça de Cristo lhes seja transferida de modo a tornar-se pessoalmente deles
   _Motivo:_ o autor rejeita a transferência da justiça de Cristo ao crente; posição doutrinária sobre a justificação
+- **Albert Barnes · 2 Coríntios 5:14** · tema: expiação
+  > que suportou tanto sofrimento, e que Deus, pelas suas grandes dores substitutivas, fez uma tal expressão do seu ódio ao pecado, que atendeu ao mesmo fim, em expressar o seu senso do mal do pecado e em refrear outros da transgressão, como se os culpados sofressem pessoalmente a penalidade plena da lei.
+  _Motivo:_ visão “governamental” da expiação: o sofrimento de Cristo atende ao mesmo fim, em vez de ser o próprio castigo
+- **Albert Barnes · 2 Coríntios 5:19** · tema: expiação
+  > lançará sobre eles, com severidade implacável — ou de algum modo —, o pecado de Adão?
+  _Motivo:_ o autor põe em dúvida a imputação do pecado de Adão
+- **Albert Barnes · 2 Coríntios 5:21** · tema: expiação
+  > Isto, suponho, é o que geralmente se quer dizer quando se diz que “os nossos pecados lhe foram imputados”; e, embora essa linguagem não seja usada na Bíblia, e embora esteja sujeita a grande má compreensão e deturpação, se este é o seu sentido, não pode haver objeção a ela.
+  _Motivo:_ o autor reinterpreta a imputação dos pecados a Cristo como “tratamento como se”
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
   _Motivo:_ especulação sobre a salvação final de Esaú
@@ -106,189 +115,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · 2 Coríntios 1:21** · tema: obra do Espírito Santo
-  > E, como os cristãos são em toda parte representados como estando sob a influência do Espírito Santo, como aqueles sobre os quais o Espírito Santo é derramado, são representados como “ungidos”.
-  _Motivo:_ o autor identifica a unção do Espírito com a condição comum de todo cristão
-- **Albert Barnes · 2 Coríntios 1:22** · tema: perda da salvação
-  > Deus lhes concede o seu Espírito Santo como penhor certo de que são seus e serão aprovados e salvos no último dia.
-  _Motivo:_ o selo do Espírito apresentado como garantia certa da salvação final
-- **Albert Barnes · 2 Coríntios 1:22** · tema: obra do Espírito Santo
-  > Nisto nada há de miraculoso, nem da natureza de revelação direta. Consiste nas operações ordinárias do Espírito no coração,
-  _Motivo:_ o autor nega caráter sobrenatural/experiência distinta ao selo do Espírito, reduzindo-o às operações ordinárias da conversão
-- **Albert Barnes · 2 Coríntios 1:22** · tema: perda da salvação
-  > Deus dá assim ao seu povo a certeza de que será salvo; e por esse “penhor” torna seguro o seu direito à vida eterna.
-  _Motivo:_ o penhor do Espírito apresentado como garantia de que o crente será salvo
-- **Albert Barnes · 2 Coríntios 1:24** · tema: perda da salvação
-  > Mas o cristão tem um “penhor”, uma garantia, de que o céu é seu.
-  _Motivo:_ nas observações finais, o penhor como garantia de que o céu pertence ao cristão
-- **Albert Barnes · 2 Coríntios 13:5** · tema: predestinação
-  > Não há aqui alusão ao sentido que às vezes se dá à palavra réprobo, de ser rejeitado ou abandonado por Deus, ou destinado por ele à ruína eterna segundo um propósito eterno. Seja qual for a verdade nesse assunto, nada se ensina aqui a respeito dele.
-  _Motivo:_ o autor deixa em aberto a reprovação por decreto eterno
-- **Albert Barnes · 2 Coríntios 13:14** · tema: obra do Espírito Santo
-  > Ele dá amor, alegria, paz, longanimidade, benignidade, bondade, fé ({{Gal.5.22}}), bem como dons miraculosos; e Paulo ora para que estas coisas fossem comunicadas livremente a toda a igreja em comum, para que todos participassem delas, todos as compartilhassem.
-  _Motivo:_ o autor associa a comunhão do Espírito aos dons, inclusive miraculosos
-- **Albert Barnes · 2 Coríntios 2:16** · tema: religioes
-  > É provável que a linguagem aqui usada seja tomada de expressões semelhantes que eram comuns entre os judeus.
-  _Motivo:_ o autor ilustra o versículo com citações de escritos rabínicos (Debarim Rabbah, Taanith) sobre a lei como “aroma de vida/de morte”
-- **Albert Barnes · 2 Coríntios 3:8** · tema: obra do Espírito Santo
-  > é por meio do ministério que o Espírito Santo é comunicado, o coração renovado e a alma salva.
-  _Motivo:_ o autor afirma que o Espírito Santo é comunicado aos homens por meio da pregação/ministério do evangelho
-- **Albert Barnes · 2 Coríntios 3:13** · tema: tipologia
-  > Isso foi feito por meio de tipos e figuras obscuros, semelhantes a um véu lançado sobre um objeto deslumbrante e esplêndido.
-  _Motivo:_ o autor vê o véu de Moisés e as instituições mosaicas como tipos que ocultavam a glória do Messias
-- **Albert Barnes · 2 Coríntios 3:14** · tema: ofensivo
-  > O fato de os judeus serem assim embotados e obtusos é muitas vezes afirmado no Novo Testamento.
-  _Motivo:_ linguagem depreciativa generalizada sobre os judeus
-- **Albert Barnes · 2 Coríntios 3:15** · tema: ofensivo
-  > e o caráter e a conduta dos judeus hoje concordam tão inteiramente com a descrição que ele faz deles no seu tempo
-  _Motivo:_ o autor aplica aos judeus do seu tempo a cegueira descrita por Paulo, de modo generalizante
-- **Albert Barnes · 2 Coríntios 3:16** · tema: escatologia
-  > Parece estar implícito que a sua conversão será uma conversão do povo em geral; uma conversão quase simultânea; uma conversão em massa. Temos razão para esperar tal conversão da nação judaica.
-  _Motivo:_ o autor afirma uma futura conversão em massa da nação judaica (Israel)
-- **Albert Barnes · 2 Coríntios 3:17** · tema: cristologia
-  > Assim explicada, não significa, absoluta e abstratamente, que o Senhor Jesus era “um Espírito”, mas que ele era a suma, a essência, o fim e o propósito dos ritos mosaicos
-  _Motivo:_ o autor interpreta “o Senhor é o Espírito” como Cristo sendo o sentido/substância do AT, não como identificação com o Espírito
-- **Albert Barnes · 2 Coríntios 3:18** · tema: obra do Espírito Santo
-  > que é somente pelo Espírito Santo que o coração é mudado e purificado.
-  _Motivo:_ o autor afirma que só o Espírito Santo muda o coração; a contemplação da verdade sem ele seria vã
-- **Albert Barnes · 2 Coríntios 3:18** · tema: obra do Espírito Santo
-  > Ele contende com os homens somente em ligação com o evangelho;
-  _Motivo:_ o autor restringe a ação do Espírito Santo ao âmbito da pregação do evangelho e fala em ficar “fora da possibilidade de salvação”
-- **Albert Barnes · 2 Coríntios 3:18** · tema: tipologia
-  > E é nosso privilégio ver a que elas se referiam e como prefiguravam o Messias e o seu evangelho.
-  _Motivo:_ o autor afirma que as instituições de Moisés prefiguravam o Messias
-- **Albert Barnes · 2 Coríntios 3:18** · tema: escatologia
-  > Eles ainda serão convertidos ao Messias que os seus pais mataram e que eles rejeitaram por tanto tempo;
-  _Motivo:_ o autor afirma a futura conversão dos judeus; expressão “que os seus pais mataram” também pode soar ofensiva
-- **Albert Barnes · 2 Coríntios 3:18** · tema: ofensivo
-  > há a mesma cegueira e escuridão quanto ao verdadeiro sentido das suas Escrituras.
-  _Motivo:_ generalização sobre os judeus de hoje
-- **Albert Barnes · 2 Coríntios 4:6** · tema: dons
-  > Nem o Espírito de Deus dá ou revela agora à mente luz alguma que não se encontre na palavra de Deus e que não seja comunicada por esse meio.
-  _Motivo:_ o autor nega que o Espírito Santo revele hoje algo além da Escritura (posição sobre revelação/profecia atual)
-- **Albert Barnes · 2 Coríntios 4:6** · tema: obra do Espírito Santo
-  > Isso é feito especial e principalmente pelas influências do Espírito Santo.
-  _Motivo:_ o autor descreve a obra iluminadora do Espírito Santo na conversão
-- **Albert Barnes · 2 Coríntios 4:6** · tema: predestinação
-  > Exige o exercício da mesma Onipotência; e a mudança é muitas vezes igualmente notável e surpreendente.
-  _Motivo:_ compara a conversão a um ato criador onipotente, o que pode sugerir graça irresistível; conferir
-- **Albert Barnes · 2 Coríntios 5:0** · tema: predestinação
-  > e, como todos podiam ser salvos, sentiam-se obrigados a oferecer os termos da salvação a tantos quantos fosse possível
-  _Motivo:_ o autor afirma que a salvação é possível para todos (expiação geral)
-- **Albert Barnes · 2 Coríntios 5:1** · tema: perda da salvação
-  > E isso prova que pode haver certeza da vida eterna, ou uma evidência tal de aceitação diante de Deus que não deixe dúvida quanto à admissão final no céu.
-  _Motivo:_ certeza da salvação final; conferir com o ensino sobre o perigo de se desviar
-- **Albert Barnes · 2 Coríntios 5:2** · tema: escatologia
-  > Ele supõe que toda esta passagem se refere ao fato de que, na vinda do Redentor, o corpo será transformado sem passar pela morte
-  _Motivo:_ opinião de Locke sobre a transformação na vinda de Cristo, que o autor relata
-- **Albert Barnes · 2 Coríntios 5:3** · tema: escatologia
-  > Será revestido ali do seu corpo glorificado apropriado e terá ali uma habitação apropriada.
-  _Motivo:_ o autor fala do estado da alma depois da morte e do corpo glorificado no céu
-- **Albert Barnes · 2 Coríntios 5:5** · tema: obra do Espírito Santo
-  > isto é, pelas influências do Espírito e pela sua ação no coração, ele os criara, por assim dizer, para isso, e os tornara aptos para isso.
-  _Motivo:_ o autor atribui a preparação para o céu à ação do Espírito
-- **Albert Barnes · 2 Coríntios 5:5** · tema: obra do Espírito Santo
-  > Ele nos deu o Espírito Santo como penhor ou garantia da herança eterna.
-  _Motivo:_ o autor trata o Espírito como penhor da herança
-- **Albert Barnes · 2 Coríntios 5:8** · tema: escatologia
-  > Isto prova também que os espíritos dos santos, quando partem, estão com o Redentor; isto é, são imediatamente levados ao céu.
-  _Motivo:_ o autor afirma o estado intermediário e rejeita o sono da alma e o purgatório
-- **Albert Barnes · 2 Coríntios 5:8** · tema: ofensivo
-  > seja num estado de purgatório, como supõem os papistas
-  _Motivo:_ “papistas” é termo pejorativo para os católicos
-- **Albert Barnes · 2 Coríntios 5:10** · tema: escatologia
-  > Tudo além da sepultura é recompensa ou castigo; não é provação.
-  _Motivo:_ o autor afirma que o destino é fixado nesta vida
-- **Albert Barnes · 2 Coríntios 5:14** · tema: expiação
-  > que suportou tanto sofrimento, e que Deus, pelas suas grandes dores substitutivas, fez uma tal expressão do seu ódio ao pecado, que atendeu ao mesmo fim, em expressar o seu senso do mal do pecado e em refrear outros da transgressão, como se os culpados sofressem pessoalmente a penalidade plena da lei.
-  _Motivo:_ visão “governamental” da expiação: o sofrimento de Cristo atende ao mesmo fim, em vez de ser o próprio castigo
-- **Albert Barnes · 2 Coríntios 5:14** · tema: predestinação
-  > demonstra também que a expiação foi geral e não tinha, considerada em si mesma, limitação alguma
-  _Motivo:_ o autor defende a expiação geral contra a expiação limitada
-- **Albert Barnes · 2 Coríntios 5:14** · tema: predestinação
-  > E, se não há salvação provida para todos, e nenhuma possibilidade de que todos aqueles a quem a oferta chega sejam salvos, então Deus é insincero; e não há maneira possível de defender o seu caráter.
-  _Motivo:_ o autor argumenta contra a eleição restrita
-- **Albert Barnes · 2 Coríntios 5:14** · tema: obra do Espírito Santo
-  > Nenhum homem jamais foi convertido sem a ação divina direta, assim como Lázaro não foi ressuscitado sem a ação divina.
-  _Motivo:_ o autor trata da necessidade da ação divina na conversão
-- **Albert Barnes · 2 Coríntios 5:15** · tema: predestinação
-  > demonstrando assim que pode haver muitos por quem ele morreu que não vivem para Deus, ou que não são beneficiados salvadoramente pela sua morte.
-  _Motivo:_ o autor afirma que Cristo morreu por todos, não só pelos eleitos
-- **Albert Barnes · 2 Coríntios 5:17** · tema: obra do Espírito Santo
-  > Que há um exercício do poder divino na conversão do pecador tão real quanto no ato de criar o mundo do nada, e que isso é tão indispensável num caso quanto no outro.
-  _Motivo:_ o autor trata do poder divino na conversão; conferir se implica graça irresistível
-- **Albert Barnes · 2 Coríntios 5:18** · tema: predestinação
-  > E, da parte do homem, ele, pela ação do seu Espírito, vence a relutância do pecador em ser reconciliado, humilha o seu orgulho, mostra-lhe o seu pecado, muda o seu coração, subjuga a sua inimizade contra Deus
-  _Motivo:_ a ação do Espírito vencendo a relutância do pecador pode sugerir graça irresistível
-- **Albert Barnes · 2 Coríntios 5:19** · tema: expiação
-  > lançará sobre eles, com severidade implacável — ou de algum modo —, o pecado de Adão?
-  _Motivo:_ o autor põe em dúvida a imputação do pecado de Adão
-- **Albert Barnes · 2 Coríntios 5:21** · tema: expiação
-  > Isto, suponho, é o que geralmente se quer dizer quando se diz que “os nossos pecados lhe foram imputados”; e, embora essa linguagem não seja usada na Bíblia, e embora esteja sujeita a grande má compreensão e deturpação, se este é o seu sentido, não pode haver objeção a ela.
-  _Motivo:_ o autor reinterpreta a imputação dos pecados a Cristo como “tratamento como se”
-- **Albert Barnes · 2 Coríntios 5:21** · tema: expiação
-  > A ideia é que, por causa do que o Senhor Jesus suportou em nosso favor, somos tratados como se nós mesmos tivéssemos cumprido inteiramente a lei de Deus e nunca nos tivéssemos exposto à sua penalidade.
-  _Motivo:_ o autor descreve a justificação como “tratamento como justos”; conferir quanto à atribuição da justiça de Cristo ao crente
-- **Albert Barnes · 2 Coríntios 5:21** · tema: perda da salvação
-  > E, se um homem é cristão, não deve dar-se descanso até obter certeza neste assunto
-  _Motivo:_ certeza de entrar no céu; conferir com o ensino sobre o perigo de se desviar
-- **Albert Barnes · 2 Coríntios 5:21** · tema: escatologia
-  > O cristão, quando deixa o corpo, está imediatamente com o Senhor Jesus
-  _Motivo:_ o autor afirma o estado intermediário com Cristo
-- **Albert Barnes · 2 Coríntios 6:1** · tema: predestinação
-  > Pode ser recebida por todos, e todos podem ser salvos. Mas também pode ser desprezada, e então todos os seus benefícios serão perdidos.
-  _Motivo:_ graça oferecida a todos e que pode ser rejeitada (posição contrária à graça irresistível)
-- **Albert Barnes · 2 Coríntios 6:2** · tema: obra do Espírito Santo
-  > (c.) quando o Espírito de Deus luta conosco e nos leva a uma profunda reflexão, ou à convicção do pecado;
-  _Motivo:_ o Espírito convence do pecado e o tempo aceito é limitado
-- **Albert Barnes · 2 Coríntios 6:2** · tema: obra do Espírito Santo
-  > Se os homens afastarem de si o Espírito Santo, entristecendo-o; se continuarem a rejeitar o evangelho; se forem despreparados para a eternidade, nenhuma misericórdia poderá ser encontrada.
-  _Motivo:_ o homem pode resistir ao Espírito e perder a oportunidade de perdão
-- **Albert Barnes · 2 Coríntios 6:6** · tema: dons
-  > Paulo evidentemente não se refere aqui à ação miraculosa do Espírito Santo, mas ao espírito que ele e os seus companheiros de ministério manifestavam;
-  _Motivo:_ distingue a ação miraculosa do Espírito das graças santificadoras
-- **Albert Barnes · 2 Coríntios 6:7** · tema: dons
-  > os dons miraculosos concedidos aos apóstolos, o poder de falar línguas estrangeiras etc., parecem ter-lhes sido concedidos para serem empregados da mesma maneira que as suas faculdades naturais.
-  _Motivo:_ entende o dom de línguas como idiomas estrangeiros e o restringe aos apóstolos
-- **Albert Barnes · 2 Coríntios 6:14** · tema: sábado
-  > se leva à violação necessária do sábado cristão, então o caso é claro.
-  _Motivo:_ trata o “sábado cristão” (domingo) como lei obrigatória
-- **Albert Barnes · 2 Coríntios 6:14** · tema: sábado
-  > Mas, se envolverem a necessidade de violar o sábado, ou qualquer das leis de Deus, certamente ele não pode, coerentemente, participar deles.
-  _Motivo:_ guarda do sábado como obrigação dos cristãos
-- **Albert Barnes · 2 Coríntios 6:18** · tema: escatologia
-  > ele os lança em masmorras, e eles fazem livros que chegam até o milênio, fazendo guerra vitoriosa contra o império das trevas.
-  _Motivo:_ pressupõe um milênio futuro na história (pós-milenismo)
-- **Albert Barnes · 2 Coríntios 7:1** · tema: obra do Espírito Santo
-  > Embora seja verdade que toda influência purificadora e toda santidade procedem de Deus, também é verdade que o efeito de todas as influências do Espírito Santo é despertar-nos à diligência, a purificar o nosso próprio coração, e impelir-nos a fazer esforços vigorosos para vencer os nossos próprios pecados.
-  _Motivo:_ o autor descreve a obra santificadora do Espírito Santo como estímulo ao esforço humano
-- **Albert Barnes · 2 Coríntios 7:16** · tema: escatologia
-  > O fato parece claro: na morte o cristão será feito imediatamente tão santo como Deus é santo, e assim continuará para sempre no mundo futuro.
-  _Motivo:_ o autor afirma a santificação perfeita e imediata do cristão na morte, especulando se por influência extraordinária do Espírito ou pela simples saída do corpo
-- **Albert Barnes · 2 Coríntios 7:16** · tema: escatologia
-  > Só a morte assegurará a nossa perfeição; e a morte, portanto, é um acontecimento desejável.
-  _Motivo:_ o autor afirma que a perfeição só se alcança pela morte e que todo cristão deve alegrar-se por ter de morrer
-- **Albert Barnes · 2 Coríntios 8:7** · tema: dons
-  > Na capacidade de instruir outros; talvez referindo-se ao poder que tinham de falar línguas estrangeiras ({{1Co.14}}).
-  _Motivo:_ o autor entende o dom de línguas de Corinto como falar línguas estrangeiras
-- **Albert Barnes · 2 Coríntios 8:9** · tema: cristologia
-  > Isto, então, deve referir-se a um estado de riqueza anterior à sua assunção da natureza humana;
-  _Motivo:_ o autor defende a preexistência de Cristo contra a interpretação sociniana
-- **Albert Barnes · 2 Coríntios 8:9** · tema: tipologia
-  > No Antigo Testamento ele é belamente representado como um rebento ou renovo que brota da raiz de uma árvore decaída ({{Isa.11.1}}).
-  _Motivo:_ figura de Cristo no Antigo Testamento
-- **Albert Barnes · 2 Coríntios 8:9** · tema: expiação
-  > Pois não foram apenas os sofrimentos do jardim, ou as dores da cruz, que constituíram a expiação; foi a série de tristezas e de dolorosos atos de humilhação que tão densamente encheram a sua vida.
-  _Motivo:_ o autor estende a expiação a toda a vida de humilhação de Cristo
-- **Albert Barnes · 2 Coríntios 8:12** · tema: predestinação
-  > As nossas obrigações, em todos os casos, são limitadas pela nossa capacidade.
-  _Motivo:_ o autor afirma que Deus nunca exige mais do que o homem tem capacidade de prestar (responsabilidade e capacidade humana)
-- **Albert Barnes · 2 Coríntios 8:24** · tema: predestinação
-  > Deus nunca exigiu dele mais do que ele tinha poder de prestar; e, se ele morrer, será culpa sua, e o trono de Deus continuará imaculado e puro.
-  _Motivo:_ o autor afirma que a perdição é culpa do próprio pecador, que tinha poder de obedecer
-- **Albert Barnes · 2 Coríntios 9:15** · tema: ofensivo
-  > de fazer qualquer coisa para enviar às nações mergulhadas nas trevas aquele evangelho que é o único que pode salvar a alma da morte eterna!
-  _Motivo:_ o autor qualifica genericamente outros povos como nações em trevas (linguagem missionária do séc. XIX)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -757,9 +583,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · 2 Coríntios 1:8** · tema: dons
-  > Como Listra ficava propriamente na Ásia, a menos que ele queira dizer a Ásia Menor, e o seu apedrejamento em Listra evidentemente lhe tirou a vida, de modo que o seu levantamento foi efeito do poder milagroso de Deus, poder-se-ia supor que ele se refere a isso.
-  _Motivo:_ o autor afirma que Paulo de fato morreu em Listra e foi ressuscitado milagrosamente
 - **Adam Clarke · 2 Coríntios 1:21** · tema: obra do Espírito Santo
   > e ele nos ungiu, dando-nos as influências extraordinárias do Espírito Santo, para que pudéssemos ministrar eficazmente este evangelho para a vossa salvação.
   _Motivo:_ o autor entende a unção como dom extraordinário do Espírito dado aos apóstolos
@@ -772,10 +595,241 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 2 Coríntios 1:24** · tema: inspiração
   > Mas haverão quaisquer outros, pessoas que não são apóstolos, que não estão sob a influência inerrante e infalível do Espírito Santo, de arrogar a si mesmos este domínio sobre a fé da humanidade
   _Motivo:_ o autor restringe a autoridade doutrinária infalível aos apóstolos e polemiza contra a autoridade eclesiástica (Roma)
+- **Adam Clarke · 2 Coríntios 10:5** · tema: ofensivo
+  > A luz de Deus penetrou as suas obras ocultas das trevas e arrastou o seu Cérbero de três cabeças para a luz do dia; o monstro adoeceu, vomitou o seu meimendro e fugiu em busca de refúgio para as suas sombras nativas.
+  _Motivo:_ linguagem polêmica e depreciativa contra o catolicismo (“papismo”), tratado como monstro
+- **Adam Clarke · 2 Coríntios 10:18** · tema: dons
+  > mas aquele a quem o Senhor louva, dando-lhe os dons extraordinários do Espírito Santo e convertendo os pagãos pelo seu ministério.
+  _Motivo:_ o autor apresenta os dons extraordinários do Espírito como selo da aprovação de Deus sobre o ministério apostólico
+- **Adam Clarke · 2 Coríntios 11:6** · tema: inspiração
+  > mas, em geral, o Espírito Santo parece tê-los deixado com a sua própria linguagem, impedindo-os de usar qualquer expressão que pudesse ser equívoca ou transmitir sentido contrário ao que Deus pretendia.
+  _Motivo:_ posição do autor sobre o modo da inspiração (doutrina recebida de Deus, palavras deixadas em geral à linguagem do escritor)
+- **Adam Clarke · 2 Coríntios 11:14** · tema: ofensivo
+  > Daí todas as perseguições, os feixes de lenha e as fogueiras de certa Igreja, sob pretexto de manter a heresia fora da Igreja; e daí todos os horrores e infernalidades da inquisição.
+  _Motivo:_ polêmica contra a Igreja Católica, atribuindo suas perseguições a Satanás
+- **Adam Clarke · 2 Coríntios 11:24** · tema: ofensivo
+  > pois com aqueles assassinos nenhuma clemência se daria aos discípulos, como nenhuma se deu ao Mestre.
+  _Motivo:_ chama os judeus de “assassinos”
+- **Adam Clarke · 2 Coríntios 11:30** · tema: obra do Espírito Santo
+  > Em destruir o pecado, raiz e ramo, e encher a alma da sua própria santidade, do amor a Deus e ao homem, com a mente, isto é, todas as disposições santas e celestiais que havia nele mesmo, do que em deixar essas disposições impuras e ímpias viverem para sempre, e muitas vezes reinarem, no coração?
+  _Motivo:_ o autor defende a destruição total do pecado interior no crente (santificação inteira, doutrina wesleyana) e chama de anticristã a doutrina contrária
+- **Adam Clarke · 2 Coríntios 11:33** · tema: ciencia
+  > e que muito provavelmente uma criatura do gênero simia, ou macaco, foi empregada pelo diabo nesta ocasião.
+  _Motivo:_ especulação do autor de que a “serpente” de Gênesis 3 seria um macaco, não uma serpente
+- **Adam Clarke · 2 Coríntios 12:4** · tema: religioes
+  > Os maometanos o chamam jennet alferdoos, o jardim do paraíso, e dizem que Deus o criou da luz e que é a habitação dos profetas e dos sábios.
+  _Motivo:_ usa a crença muçulmana como ilustração do termo “paraíso”
+- **Adam Clarke · 2 Coríntios 12:4** · tema: religioes
+  > E Hermes o chama ανεκλαλητος, αρῥητος, σιωπῃ φωνουμενος· O inefável, o indizível, e aquele que deve ser pronunciado em silêncio.
+  _Motivo:_ cita Cícero e os escritos herméticos como ilustração da inefabilidade de Deus
+- **Adam Clarke · 2 Coríntios 12:8** · tema: cristologia
+  > E, se Cristo é objeto de oração num caso como este, ou de fato em qualquer caso, é prova segura da sua divindade; pois só um Ser onisciente pode ser objeto de oração.
+  _Motivo:_ argumenta a divindade de Cristo a partir da oração dirigida a ele
+- **Adam Clarke · 2 Coríntios 12:21** · tema: predestinação/eleição
+  > Que ninguém diga que é vencido pelo pecado por falta de graça; a graça de Deus lhe bastava, mas ele não a pediu como fez São Paulo, e por isso não a recebeu.
+  _Motivo:_ o autor atribui a derrota pelo pecado à recusa do homem, não à falta de graça (graça suficiente e resistível)
+- **Adam Clarke · 2 Coríntios 13:2** · tema: dons
+  > Parece, por todas as ameaças do apóstolo, que ele possuía um poder miraculoso pelo qual podia infligir castigo aos ofensores; que podia entregar o corpo a Satanás para destruição da carne, para que o espírito fosse salvo no dia do Senhor Jesus, {{1Co.4.21}}; {{1Co.5.5}}.
+  _Motivo:_ o autor atribui ao apóstolo um poder miraculoso de castigar ofensores
+- **Adam Clarke · 2 Coríntios 13:5** · tema: predestinação/eleição
+  > Não se menciona aqui nenhuma outra espécie de reprovação senão a que se refere à prova e à rejeição da moeda adulterada; e, por via de metáfora, à detecção do falso cristianismo. Essa reprovação veio do próprio povo: foram eles, e não Deus, que adulteraram o metal puro. O homem polui-se a si mesmo; então Deus reprova o poluído.
+  _Motivo:_ o autor nega que “reprovados” se refira a reprovação por decreto; a reprovação vem do próprio homem
+- **Adam Clarke · 2 Coríntios 13:5** · tema: obra do Espírito Santo
+  > Tendes o seu Espírito, o seu poder, a sua mente, se sois cristãos; e o Espírito de Cristo dá testemunho com o vosso espírito de que sois filhos de Deus.
+  _Motivo:_ testemunho do Espírito como sinal de estar na fé
+- **Adam Clarke · 2 Coríntios 13:9** · tema: obra do Espírito Santo
+  > A perfeição ou reajuste da alma implica a sua purificação e a colocação de cada faculdade, paixão e apetite no seu devido lugar, de modo que a ordem, a harmonia, a unidade e a pureza originais da alma sejam restauradas, e o todo seja edificado para habitação de Deus no Espírito, {{Eph.2.22}}.
+  _Motivo:_ doutrina wesleyana da perfeição/purificação da alma
+- **Adam Clarke · 2 Coríntios 13:14** · tema: obra do Espírito Santo
+  > Todo cristão genuíno que mantém um andar íntimo com Deus pode ter tão plena evidência da sua aceitação diante de Deus quanto tem da sua própria existência.
+  _Motivo:_ doutrina da plena certeza da salvação pelo testemunho do Espírito, condenando como “evangelho espúrio” a posição contrária
+- **Adam Clarke · 2 Coríntios 13:14** · tema: cristologia
+  > Que aquele Espírito Santo, aquela energia divina e eterna que procede do Pai e do Filho;
+  _Motivo:_ afirma a procedência do Espírito do Pai e do Filho (Filioque) e, adiante, a doutrina da Trindade
+- **Adam Clarke · 2 Coríntios 2:15** · tema: predestinação/eleição
+  > E, como ele determinou que os que creem serão salvos e os que não creem perecerão, somos igualmente aceitáveis a ele quando pregamos sem êxito o evangelho a alguns que obstinadamente o rejeitam, e assim perecem, como quando pregamos a outros que creem e são salvos.
+  _Motivo:_ o autor entende o decreto de Deus como condicional à fé do homem
+- **Adam Clarke · 2 Coríntios 2:16** · tema: predestinação/eleição
+  > Nenhuma outra espécie de réprobos e eleitos, com referência ao mundo eterno, é conhecida no Livro de Deus, embora abundem nos livros dos homens.
+  _Motivo:_ o autor nega a eleição e a reprovação incondicionais
+- **Adam Clarke · 2 Coríntios 2:16** · tema: predestinação/eleição
+  > É o judaísmo na sua pior forma: o judaísmo com inumeráveis deteriorações. Os propagadores de tais sistemas terão de responder por eles diante de Deus.
+  _Motivo:_ o autor ataca a doutrina da reprovação por decreto eterno (calvinismo)
+- **Adam Clarke · 2 Coríntios 2:16** · tema: ofensivo
+  > Tais sentimentos podem ficar bem a judeus; mas, quando encontramos alguns gentios arrogando a si mesmos toda a salvação de Deus
+  _Motivo:_ generalização depreciativa sobre os judeus
+- **Adam Clarke · 2 Coríntios 2:16** · tema: dons
+  > Ou são os homens a quem Deus deu uma comissão extraordinária e a selou com os dons miraculosos do Espírito Santo?
+  _Motivo:_ o autor liga os dons miraculosos à comissão extraordinária dos apóstolos
+- **Adam Clarke · 2 Coríntios 3:1** · tema: dons
+  > Mas, quando os apóstolos chegavam, traziam as suas próprias credenciais: os dons miraculosos do Espírito Santo.
+  _Motivo:_ o autor associa os dons miraculosos especialmente aos apóstolos, distinguindo-os dos seus sucessores
+- **Adam Clarke · 2 Coríntios 3:6** · tema: batismo
+  > A água, no batismo, é a letra que aponta para a purificação da alma; os que descansam nesta letra ficam sem esta purificação; e, morrendo nesse estado, morrem eternamente.
+  _Motivo:_ o autor trata a água do batismo como sinal da purificação interior
+- **Adam Clarke · 2 Coríntios 3:6** · tema: ceia/sacramentos
+  > O pão e o vinho no sacramento da Ceia do Senhor são a letra; a eficácia expiatória da morte de Jesus e a graça por ela comunicada à alma do crente são o espírito.
+  _Motivo:_ o autor expõe a sua compreensão da Ceia como sacramento e símbolo
+- **Adam Clarke · 2 Coríntios 3:16** · tema: escatologia
+  > 2. Que esta conversão será em massa; que virá um tempo em que toda a nação dos judeus, em todo lugar, se converterá a Cristo; e então gentios e judeus formarão um só rebanho, sob um só Pastor e Bispo de todas as almas.
+  _Motivo:_ o autor afirma uma futura conversão nacional de Israel
+- **Adam Clarke · 2 Coríntios 3:18** · tema: ceia/sacramentos
+  > mas o evangelho quase não tem cerimônias, sendo o batismo e a Ceia do Senhor tudo o que se pode propriamente chamar assim
+  _Motivo:_ posição sobre as ordenanças do evangelho (citação de Whitby)
+- **Adam Clarke · 2 Coríntios 3:13** · tema: tipologia
+  > isso, ao que parece, ele fez tipicamente, para representar os tipos e sombras com que estava coberta toda a dispensação da qual ele era ministro.
+  _Motivo:_ o véu de Moisés como figura da dispensação de tipos e sombras
 - **Adam Clarke · 2 Coríntios 4:4** · tema: predestinação
   > o grande Deus do céu e da terra é quem judicialmente cega os seus olhos, engorda o seu coração, isto é, torna-o estúpido, dá-lhes o espírito de sono e encurva-lhes as costas etc.
   _Motivo:_ o autor sustenta que o “deus deste século” é o Deus verdadeiro, que cega judicialmente os incrédulos (contra a leitura comum que o identifica com Satanás)
 - **Adam Clarke · 2 Coríntios 4:4** · tema: religioes
   > e por isso, na primeiríssima surata do Alcorão, ele é chamado Rubbi Alalameen, “o Senhor de ambos os mundos”, expressão perfeitamente semelhante à de cima.
   _Motivo:_ usa o Alcorão como ilustração do sentido de “século/mundo”
+- **Adam Clarke · 2 Coríntios 5:6** · tema: escatologia
+  > Vemos claramente que o apóstolo não dá nenhum indício de um estado intermediário entre estar no corpo e estar presente com o Senhor.
+  _Motivo:_ posição sobre o estado dos mortos (nega estado intermediário e sono da alma)
+- **Adam Clarke · 2 Coríntios 5:14** · tema: predestinação
+  > A primeira proposição o apóstolo dá por certa, a saber, que Jesus Cristo morreu por toda a humanidade.
+  _Motivo:_ expiação universal, contra a expiação limitada
+- **Adam Clarke · 2 Coríntios 5:19** · tema: tipologia
+  > 2. Ora, todos os outros foram designados por Deus em relação a este Cristo, e como seus tipos ou representantes, até que viesse a plenitude dos tempos.
+  _Motivo:_ profetas, sacerdotes e reis do AT como tipos de Cristo
+- **Adam Clarke · 2 Coríntios 5:19** · tema: perda da salvação
+  > 10. E, se permanecerem nele, terão uma herança eterna entre os que são santificados.
+  _Motivo:_ a herança eterna condicionada a permanecer em Cristo
+- **Adam Clarke · 2 Coríntios 5:21** · tema: expiação
+  > não teriam dado esta falsa visão de uma passagem que foi feita fundamento de uma doutrina sumamente blasfema, a saber, que os nossos pecados foram imputados a Cristo e que ele foi objeto próprio da indignação da justiça divina, porque estava enegrecido pelo pecado imputado;
+  _Motivo:_ o autor chama de blasfema a doutrina da imputação dos nossos pecados a Cristo (embora afirme que Cristo sofreu o castigo em nosso lugar)
+- **Adam Clarke · 2 Coríntios 5:21** · tema: expiação
+  > A justiça de Deus significa aqui a salvação de Deus, compreendendo a justificação pelo sangue de Cristo e a santificação pelo seu Espírito;
+  _Motivo:_ interpreta a “justiça de Deus” como salvação/santificação, não como justiça de Cristo atribuída ao crente
+- **Adam Clarke · 2 Coríntios 6:1** · tema: perda da salvação
+  > Aprendemos, portanto, que era possível receber a graça de Deus e, no fim, não se beneficiar dela; ou, em outras palavras, começar no Espírito e acabar na carne.
+  _Motivo:_ o autor afirma que é possível receber a graça e se perder no fim
+- **Adam Clarke · 2 Coríntios 6:6** · tema: dons
+  > São Paulo, neste lugar, pode ter em vista a mesma coisa e, com ela, os vários dons do Espírito Santo pelos quais ele era capacitado a operar milagres.
+  _Motivo:_ habitação do Espírito Santo e dons de milagres no ministério apostólico
+- **Adam Clarke · 2 Coríntios 6:14** · tema: perda da salvação
+  > se não fosse prontamente contida, levaria infalivelmente à apostasia final.
+  _Motivo:_ o autor admite apostasia final de cristãos
+- **Adam Clarke · 2 Coríntios 6:17** · tema: perda da salvação
+  > se não se separarem, se tocarem no que é imundo, Deus não os receberá; e, portanto, não será o Deus deles, nem eles serão o seu povo.
+  _Motivo:_ promessas condicionadas à separação do pecado
+- **Adam Clarke · 2 Coríntios 6:18** · tema: escatologia
+  > Os judeus foram, portanto, rejeitados, e os gentios recebidos em seu lugar;
+  _Motivo:_ posição sobre a rejeição de Israel
+- **Adam Clarke · 2 Coríntios 7:1** · tema: obra do Espírito Santo
+  > é somente a graça e o Espírito de Cristo, poderosamente aplicados para esse mesmo fim, que podem purificar a consciência e o coração de todas as obras mortas.
+  _Motivo:_ o autor descreve a purificação do coração pelo Espírito, condicionada ao esforço humano
+- **Adam Clarke · 2 Coríntios 7:1** · tema: obra do Espírito Santo
+  > Vemos, portanto, que há um sentido forte e ortodoxo em que podemos purificar-nos de toda imundícia da carne e do espírito e assim aperfeiçoar a santidade no temor de Deus.
+  _Motivo:_ doutrina wesleyana de aperfeiçoamento da santidade
+- **Adam Clarke · 2 Coríntios 7:16** · tema: perda da salvação
+  > não só não permitindo que os profanos entrem, mas expulsando os que apostatam ou praticam a iniquidade.
+  _Motivo:_ o autor admite apostasia de membros da igreja
+- **Adam Clarke · 2 Coríntios 8:9** · tema: cristologia
+  > Se Jesus Cristo, como alguns sustentam, fosse apenas um mero homem, em que sentido se poderia dizer que ele era rico?
+  _Motivo:_ o autor defende a divindade e preexistência de Cristo contra o socinianismo
+- **Adam Clarke · 2 Coríntios 9:15** · tema: obra do Espírito Santo
+  > A própria passagem é uma grande prova de que toda boa disposição na alma do homem vem de Deus; e destrói a noção de um bem natural, isto é, de um bem que Deus não opera, o que é absurdo;
+  _Motivo:_ posição sobre a graça como fonte de toda boa disposição na conversão
+- **Jamieson, Fausset e Brown · 2 Coríntios 1:19** · tema: dons
+  > ou, antes, pelo testemunho do Espírito que ele deu ({{2Co.1.21-22}}), do qual os milagres eram apenas uma manifestação, e subordinada.
+  _Motivo:_ o autor trata os milagres como manifestação subordinada do testemunho do Espírito
+- **Jamieson, Fausset e Brown · 2 Coríntios 1:21** · tema: obra do Espírito Santo
+  > tanto ministros como povo crente, com o Espírito ({{2Co.1.22}}; {{1Jn.2.20}}, {{1Jn.2.27}}).
+  _Motivo:_ a unção com o Espírito aplicada a todos os crentes
+- **Jamieson, Fausset e Brown · 2 Coríntios 1:22** · tema: obra do Espírito Santo
+  > O Espírito Santo é dado agora ao crente como primeira parcela, para lhe assegurar que a sua plena herança como filho de Deus será dele no futuro ({{Eph.1.13-14}}).
+  _Motivo:_ o selo e o penhor do Espírito como garantia da herança (possível leitura de segurança da salvação)
+- **Jamieson, Fausset e Brown · 2 Coríntios 11:2** · tema: escatologia
+  > Por ocasião da sua vinda, quando se realizarão as bodas celestiais ({{Mat.25.6}}; {{Rev.19.7}}, {{Rev.19.9}}).
+  _Motivo:_ o autor situa as bodas do Cordeiro na vinda de Cristo
+- **Jamieson, Fausset e Brown · 2 Coríntios 11:2** · tema: escatologia
+  > Ele não diz “virgens puras”; pois não os membros individuais, mas o corpo inteiro dos crentes em conjunto constitui a Noiva.
+  _Motivo:_ definição da Noiva de Cristo como o corpo inteiro dos crentes
+- **Jamieson, Fausset e Brown · 2 Coríntios 11:4** · tema: obra do Espírito Santo
+  > A vontade do homem é passiva ao RECEBER o “Espírito”; mas concorre ativamente com a vontade de Deus (que vai adiante para dar a boa vontade) ao ACEITAR o “Evangelho”.
+  _Motivo:_ posição sobre graça preveniente, vontade humana e recebimento do Espírito
+- **Jamieson, Fausset e Brown · 2 Coríntios 11:17** · tema: inspiração
+  > Por direção inspirada, ele excetua esta “glória” ou “jactância” da autoridade inspirada que pertence a tudo o mais que escreveu;
+  _Motivo:_ o autor afirma que Paulo excetua um trecho da autoridade inspirada (embora negue que haja porção não inspirada)
+- **Jamieson, Fausset e Brown · 2 Coríntios 12:1** · tema: inspiração
+  > Todas as partes da Escritura são igualmente matéria de inspiração; mas não todas de revelação. Há graus de revelação; mas não de inspiração.
+  _Motivo:_ posição sobre inspiração e graus de revelação
+- **Jamieson, Fausset e Brown · 2 Coríntios 12:2** · tema: escatologia
+  > Em todo caso, ele reconhece a possibilidade de receptividade consciente em espíritos desencarnados.
+  _Motivo:_ afirmação sobre o estado consciente dos espíritos fora do corpo (estado intermediário)
+- **Jamieson, Fausset e Brown · 2 Coríntios 12:12** · tema: dons
+  > Assim como os sinais não nos foram transmitidos, também não o foi o apostolado. Os apóstolos não têm sucessores literais (compare {{Act.1.21-22}}).
+  _Motivo:_ o autor afirma que os sinais apostólicos não foram transmitidos à Igreja (cessacionismo)
+- **Jamieson, Fausset e Brown · 2 Coríntios 2:6** · tema: dons
+  > O ter sido “entregue a Satanás para destruição da carne”; não só a excomunhão, mas uma doença corporal (ver. a nota em {{1Co.5.4-5}}).
+  _Motivo:_ o autor interpreta a entrega a Satanás como doença corporal infligida por poder apostólico
+- **Jamieson, Fausset e Brown · 2 Coríntios 2:13** · tema: obra do Espírito Santo
+  > O seu “espírito”, sob a direção do Espírito Santo, concluiu por isso que não era necessário aproveitar por mais tempo a “porta” de utilidade em Trôade.
+  _Motivo:_ a direção do Espírito Santo nas decisões do apóstolo
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:6** · tema: sábado
+  > Ainda assim, a lei moral dos dez mandamentos, tendo sido escrita pelo dedo de Deus, é tão obrigatória agora como sempre
+  _Motivo:_ o autor afirma a obrigatoriedade do Decálogo inteiro para os cristãos (pode implicar o sábado)
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:6** · tema: obra do Espírito Santo
+  > A verdadeira espiritualidade repousa sobre toda a palavra escrita, aplicada à alma pelo Espírito Santo como o único intérprete infalível da sua vasta espiritualidade.
+  _Motivo:_ o Espírito Santo como intérprete da Palavra e doador da vida espiritual
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:7** · tema: tipologia
+  > A “glória do rosto de Moisés” no Sinai passou quando a ocasião terminou: tipo do caráter transitório da dispensação que ele representava
+  _Motivo:_ a glória passageira de Moisés como tipo da antiga dispensação
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:13** · tema: tipologia
+  > A glória do rosto de Moisés é, como antítipo, a glória de Cristo que brilha por trás do véu das ordenanças legais.
+  _Motivo:_ o rosto resplandecente de Moisés como figura da glória de Cristo
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:13** · tema: predestinação/eleição
+  > Porque os judeus não queriam ver, Deus os entregou judicialmente a não ver.
+  _Motivo:_ endurecimento judicial dos judeus, apresentado como consequência da recusa deles
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:16** · tema: profecia e escatologia
+  > Sempre que os israelitas se convertem ao Senhor, que é o Espírito da lei
+  _Motivo:_ a conversão de Israel e a remoção do véu
+- **Jamieson, Fausset e Brown · 2 Coríntios 3:17** · tema: cristologia
+  > Cristo é o Espírito e o “fim” do Antigo Testamento, aquele que lhe dá vida
+  _Motivo:_ identificação de “o Senhor é o Espírito” com Cristo
+- **Jamieson, Fausset e Brown · 2 Coríntios 4:4** · tema: cristologia
+  > Implicando identidade de natureza e de essência ({{Jhn.1.18}}; {{Col.1.15}}; {{Heb.1.3}}).
+  _Motivo:_ Cristo como imagem de Deus, da mesma natureza e essência
+- **Jamieson, Fausset e Brown · 2 Coríntios 4:7** · tema: tipologia
+  > Assim a luz nos cântaros de Gideão, o tipo ({{Jdg.7.16-20}}, {{Jdg.7.22}}).
+  _Motivo:_ a luz nos cântaros de Gideão como tipo do tesouro em vasos de barro
+- **Jamieson, Fausset e Brown · 2 Coríntios 4:13** · tema: obra do Espírito Santo
+  > o Espírito Santo agindo sobre o nosso espírito.
+  _Motivo:_ o “espírito de fé” como ação do Espírito Santo
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:1** · tema: obra do Espírito Santo
+  > O Espírito Santo está entronizado no corpo do crente como num santuário ({{1Co.3.16}}).
+  _Motivo:_ o autor descreve a habitação do Espírito no corpo do crente, comparando-o ao tabernáculo
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:2** · tema: escatologia
+  > a saber, sendo achados vivos na vinda de Cristo, e assim escapando da dissolução pela morte
+  _Motivo:_ interpretação do “revestir-se” como transformação dos vivos na vinda de Cristo
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:5** · tema: obra do Espírito Santo
+  > É o Espírito (como “as primícias”) quem cria em nós o desejo gemente pela nossa libertação e glória vindouras ({{Rom.8.23}}).
+  _Motivo:_ o Espírito como penhor e autor do desejo da glória
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:8** · tema: escatologia
+  > Talvez os espíritos desencarnados dos crentes tenham plenitude de comunhão com Cristo, sem o ver; mas não o reconhecimento mútuo uns dos outros, até serem revestidos dos seus corpos visíveis na ressurreição
+  _Motivo:_ especulação sobre o estado intermediário e o reconhecimento mútuo após a morte
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:10** · tema: escatologia
+  > Embora a salvação seja puramente pela graça, independentemente das obras, o salvo pode ter recompensa maior ou menor, conforme viva e trabalhe mais ou menos para Cristo.
+  _Motivo:_ graus de recompensa no juízo
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:16** · tema: ceia/sacramentos
+  > Isto está em desacordo tanto com a mariolatria romana como com a transubstanciação.
+  _Motivo:_ o autor usa o texto contra a transubstanciação e o culto a Maria
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:19** · tema: predestinação/eleição
+  > pode também indicar o propósito contínuo de Deus, desde antes da fundação do mundo, de reconciliar consigo o homem, cuja queda foi prevista.
+  _Motivo:_ propósito eterno de Deus e presciência da queda
+- **Jamieson, Fausset e Brown · 2 Coríntios 5:21** · tema: tipologia
+  > Compare {{Jhn.3.14}}: Cristo representado pela serpente de bronze, a forma, mas não a substância, da antiga serpente.
+  _Motivo:_ a serpente de bronze como figura de Cristo
+- **Jamieson, Fausset e Brown · 2 Coríntios 6:2** · tema: predestinação/eleição
+  > Nos propósitos eternos do meu amor, atendi à tua oração pela salvação do teu povo
+  _Motivo:_ o autor lê a promessa como propósito eterno de Deus para a salvação do povo de Cristo
+- **Jamieson, Fausset e Brown · 2 Coríntios 6:6** · tema: obra do Espírito Santo
+  > Em virtude das suas influências, que produzem estas graças e outros dons, sendo o “amor não fingido” o primeiro deles.
+  _Motivo:_ o Espírito Santo como produtor das graças e dons do ministério
+- **Jamieson, Fausset e Brown · 2 Coríntios 6:16** · tema: obra do Espírito Santo
+  > A habitação de Deus no corpo e na alma dos santos pode ser ilustrada pelo seu oposto, a possessão demoníaca do corpo e da alma.
+  _Motivo:_ comparação entre a habitação divina nos santos e a possessão demoníaca
 
