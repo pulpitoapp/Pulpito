@@ -139,237 +139,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Efésios 1:0** · tema: predestinação
-  > Da grande doutrina da predestinação ele se aproxima como de uma doutrina importantíssima e vital; expõe-na livre e plenamente e insiste nela como a base da esperança do cristão e o fundamento da gratidão e do louvor eternos.
-  _Motivo:_ o autor apresenta a predestinação (no sentido calvinista) como tema central da epístola
-- **Albert Barnes · Efésios 1:3** · tema: predestinação
-  > é possível aos cristãos ter tais ideias da doutrina da predestinação eterna que lhes deem as mais elevadas concepções da glória do caráter divino.
-  _Motivo:_ defesa da predestinação eterna
-- **Albert Barnes · Efésios 1:3** · tema: predestinação
-  > Esta observação é importante, porque mostra que o plano, ou decreto, de Deus se referia a indivíduos, e não apenas a nações.
-  _Motivo:_ eleição individual por decreto, contra a leitura de eleição de nações para privilégios
-- **Albert Barnes · Efésios 1:3** · tema: dons
-  > suponho antes que ele se refere ao que se chama de graças cristãs, e não aos dons extraordinários concedidos a poucos.
-  _Motivo:_ trata os dons extraordinários como concedidos só a poucos
-- **Albert Barnes · Efésios 1:4** · tema: predestinação
-  > A palavra “nos” aqui mostra que o apóstolo se referia a indivíduos, e não a comunidades.
-  _Motivo:_ eleição individual e incondicional
-- **Albert Barnes · Efésios 1:4** · tema: predestinação
-  > Se o plano foi formado antes do mundo, não importa se um momento, uma hora, um ano ou milhões de anos antes, o plano está igualmente fixado, e o acontecimento é igualmente necessário.
-  _Motivo:_ decreto eterno que torna os acontecimentos necessários
-- **Albert Barnes · Efésios 1:4** · tema: predestinação
-  > O QUE ELE DE FATO FAZ, ELE SEMPRE TEVE A INTENÇÃO DE FAZER — que é a doutrina dos decretos eternos, e toda ela.
-  _Motivo:_ doutrina dos decretos eternos
-- **Albert Barnes · Efésios 1:4** · tema: predestinação
-  > Ser ordenado para a vida eterna é a mais alta expressão de amor — pois que amor maior Deus poderia nos mostrar?
-  _Motivo:_ ordenação para a vida eterna por decreto
-- **Albert Barnes · Efésios 1:5** · tema: predestinação
-  > Se é justo condenar um pecador à desgraça, era justo ter a intenção de fazê-lo.
-  _Motivo:_ intenção eterna de condenar (reprovação)
-- **Albert Barnes · Efésios 1:5** · tema: predestinação
-  > Quando, portanto, ele converte e salva uma alma, é claro que sempre teve a intenção de fazê-lo.
-  _Motivo:_ conversão como execução de decreto eterno particular
-- **Albert Barnes · Efésios 1:5** · tema: predestinação
-  > Não foi porque o homem tivesse algum controle sobre ele, nem porque o homem tenha sido consultado na decisão, nem porque ela se baseasse nas boas obras do homem, reais ou previstas.
-  _Motivo:_ eleição incondicional, não baseada em previsão
-- **Albert Barnes · Efésios 1:5** · tema: predestinação
-  > Por razões sábias, que Deus não nos comunicou, ele resolveu levar à salvação pelo menos uma parte da raça humana.
-  _Motivo:_ eleição de apenas uma parte da humanidade
-- **Albert Barnes · Efésios 1:5** · tema: predestinação
-  > Viu que todos, por si mesmos, rejeitariam a oferta e que, a menos que se usassem alguns meios eficazes, o sangue da expiação seria derramado em vão.
-  _Motivo:_ graça eficaz aplicada só aos eleitos
-- **Albert Barnes · Efésios 1:6** · tema: predestinação
-  > E os que não são escolhidos não têm o direito de queixar-se, pois:
-  _Motivo:_ distinção entre escolhidos e não escolhidos por decreto
-- **Albert Barnes · Efésios 1:6** · tema: predestinação
-  > Se ele fosse deixado a si mesmo, toda a raça rejeitaria as ofertas de misericórdia e pereceria.
-  _Motivo:_ incapacidade total como base da eleição incondicional
-- **Albert Barnes · Efésios 1:9** · tema: predestinação
-  > Era um mistério até que foi dada a conhecer pela conversão efetiva daqueles que Deus escolhera.
-  _Motivo:_ eleição revelada pela conversão efetiva dos escolhidos
-- **Albert Barnes · Efésios 1:10** · tema: ciencia
-  > A interpretação mais simples e óbvia, porém, é sem dúvida a correta, e esta é supor que se refere aos santos habitantes de outros mundos.
-  _Motivo:_ especulação sobre habitantes de outros mundos apresentada como certa
-- **Albert Barnes · Efésios 1:11** · tema: predestinação
-  > Todo objeto e todo acontecimento está sob o seu domínio e está de acordo com o seu plano eterno.
-  _Motivo:_ determinação de todos os acontecimentos pelo plano eterno (embora o autor afirme a liberdade humana)
-- **Albert Barnes · Efésios 1:11** · tema: predestinação
-  > Deixa aqueles que nos parecem estar às portas do reino, e eles permanecem impassíveis e sem ser tocados.
-  _Motivo:_ Deus deixa de lado alguns segundo a sua vontade soberana
-- **Albert Barnes · Efésios 1:13** · tema: batismo
-  > tiveram a plena evidência do favor de Deus na descida do Espírito Santo prometido e nas suas influências miraculosas.
-  _Motivo:_ interpreta o selo do Espírito pela descida do Espírito com línguas e profecia em Atos 19
-- **Albert Barnes · Efésios 1:13** · tema: obra do Espírito Santo
-  > Ao mesmo tempo, há um selo do Espírito Santo que é comum a todos os cristãos.
-  _Motivo:_ distingue o selo miraculoso do selo comum a todos os cristãos
-- **Albert Barnes · Efésios 1:19** · tema: predestinação
-  > O mesmo poder que se requer para ressuscitar os mortos é necessário para converter um pecador.
-  _Motivo:_ conversão como ato de onipotência (pode sugerir graça irresistível)
-- **Albert Barnes · Efésios 1:23** · tema: cristologia
-  > “Esta”, diz Calvino (<i>in loc.</i>), “é a mais alta honra da igreja: que o Filho de Deus se considere, em certo sentido, imperfeito, a menos que esteja unido a nós.”
-  _Motivo:_ citação de Calvino sobre o Filho ser “imperfeito” sem a igreja
-- **Albert Barnes · Efésios 1:23** · tema: obra do Espírito Santo
-  > Que ideias justas da exaltação do Redentor só se obtêm pela influência do Espírito de Deus sobre o coração
-  _Motivo:_ afirma a necessidade da iluminação do Espírito para conhecer a Cristo
-- **Albert Barnes · Efésios 2:2** · tema: ciencia
-  > E quem pode dizer que controle pode ter sido dado a tais espíritos caídos sobre as regiões da atmosfera — sobre as nuvens, as tempestades e o ar pestilento?
-  _Motivo:_ o autor sustenta como verdadeira a opinião de que demônios habitam a atmosfera e especula que controlem nuvens, tempestades e ar pestilento
-- **Albert Barnes · Efésios 2:5** · tema: predestinação/eleição
-  > O sentido é que havia tal conexão entre Cristo e aqueles que o Pai lhe dera, que a sua ressurreição do sepulcro envolvia a ressurreição deles para a vida espiritual.
-  _Motivo:_ liga a vivificação aos “que o Pai lhe dera”; conferir se sugere eleição incondicional
-- **Albert Barnes · Efésios 2:6** · tema: predestinação/eleição
-  > Tão estreita é a conexão entre ele e o seu povo, que a ressurreição dele tornou certa a deles.
-  _Motivo:_ pode sugerir salvação garantida dos eleitos; conferir
-- **Albert Barnes · Efésios 2:8** · tema: obra do Espírito Santo
-  > Ela só existe na mente quando o Espírito Santo a produz ali e, como toda outra excelência cristã, deve ser atribuída à ação dele no coração.
-  _Motivo:_ o autor afirma que a fé é dom produzido pelo Espírito Santo, mantendo que é o homem quem crê; conferir se não sugere graça irresistível
-- **Albert Barnes · Efésios 2:10** · tema: predestinação/eleição
-  > O sentido próprio desta passagem é: “para as quais (οις) boas obras Deus nos predestinou, ou nos designou de antemão, para que andássemos nelas”.
-  _Motivo:_ fala de predestinação e de Deus ter escolhido o seu povo antes da fundação do mundo
-- **Albert Barnes · Efésios 2:20** · tema: ofensivo
-  > Paulo não diz que ela foi fundada sobre Pedro, como dizem os papistas, mas sobre os profetas e apóstolos em geral.
-  _Motivo:_ uso do termo depreciativo “papistas” para os católicos (repetido adiante: “Um papista o omitiria hoje?”)
-- **Albert Barnes · Efésios 2:22** · tema: predestinação/eleição
-  > Em nós é uma morte voluntária. É morte porque não escolhemos viver.
-  _Motivo:_ o autor afirma a responsabilidade e o poder do pecador de responder a Deus (posição sobre livre-arbítrio, em acordo com o critério)
-- **Albert Barnes · Efésios 3:1** · tema: escatologia
-  > que, quando os judeus o rejeitaram, Deus os rejeitou;
-  _Motivo:_ o autor afirma a rejeição de Israel por Deus (tema Israel)
-- **Albert Barnes · Efésios 3:5** · tema: dons
-  > Quando o volume da revelação ficou concluído e as doutrinas do evangelho foram plenamente compreendidas, as funções do ofício cessaram.
-  _Motivo:_ o autor afirma que o ofício/dom de profeta na igreja cessou com o término das Escrituras
-- **Albert Barnes · Efésios 3:5** · tema: dons
-  > Não há evidência de que isto se destinasse a ser uma ordem permanente de homens na igreja.
-  _Motivo:_ o autor nega a permanência da profecia na igreja
-- **Albert Barnes · Efésios 3:7** · tema: predestinacao
-  > O sentido é que a sua oposição natural ao evangelho era tal que nada senão a “energia de Deus” podia vencê-la, e que a sua conversão devia ser atribuída somente a isso.
-  _Motivo:_ o autor atribui a conversão exclusivamente ao poder de Deus que vence a oposição humana (pode sugerir chamado eficaz/irresistível)
-- **Albert Barnes · Efésios 3:11** · tema: predestinacao
-  > É impossível fugir da ideia de que Deus tem um plano.
-  _Motivo:_ o autor defende o propósito eterno de Deus na salvação contra intérpretes como Whitby, Locke e Clarke; conferir se não implica decreto incondicional
-- **Albert Barnes · Efésios 3:21** · tema: ciencia
-  > O sol nos céus tem brilhado por seis mil anos e tem derramado luz e conforto sobre incontáveis milhões;
-  _Motivo:_ cronologia de seis mil anos para a idade do sol/mundo apresentada como fato
-- **Albert Barnes · Efésios 3:21** · tema: ciencia
-  > e, embora outros mundos possam conter mais provas do seu poder e da sua grandeza, basta ao nosso que ele mostre a mundos distantes como Deus pode exercer compaixão.
-  _Motivo:_ especulação sobre outros mundos habitados que aprendem da igreja na terra
-- **Albert Barnes · Efésios 4:1** · tema: predestinação
-  > É o exercício de tanta influência sobre a mente quanto é necessária para assegurar que o pecador se volte para Deus.
-  _Motivo:_ o autor endossa a “vocação eficaz” do Catecismo de Westminster como influência que assegura a conversão; conferir se não sugere chamado irresistível
-- **Albert Barnes · Efésios 4:1** · tema: obra do Espírito Santo
-  > O Espírito age com poder soberano e por leis que ainda nunca foram descobertas.
-  _Motivo:_ posição sobre o modo de ação do Espírito Santo no chamado
-- **Albert Barnes · Efésios 4:4** · tema: obra do Espírito Santo
-  > O mesmo Espírito despertou a todos, iluminou a todos, convenceu a todos, converteu a todos.
-  _Motivo:_ posição sobre a obra do Espírito Santo na conversão
-- **Albert Barnes · Efésios 4:5** · tema: batismo
-  > Quer por imersão, quer por efusão, quer por aspersão, todos foram batizados com água; quer isso se faça na idade adulta, quer na infância, o mesmo ato solene foi realizado em todos — o ato de consagração ao Pai, ao Filho e ao Espírito Santo.
-  _Motivo:_ o autor aceita aspersão/efusão e batismo de crianças como igualmente válidos
-- **Albert Barnes · Efésios 4:5** · tema: batismo
-  > Esta passagem não pode ser aduzida para provar que só um modo de batismo é lícito,
-  _Motivo:_ o autor nega que haja um só modo lícito de batismo (contra a imersão como única forma)
-- **Albert Barnes · Efésios 4:5** · tema: batismo
-  > A água foi aplicada a cada um e a todos como emblema das influências purificadoras do Espírito Santo;
-  _Motivo:_ o autor entende o “um só batismo” como o batismo nas águas, emblema do Espírito
-- **Albert Barnes · Efésios 4:8** · tema: tipologia
-  > Parece não ter relação com o Messias; nem ocorreria provavelmente a alguém, ao lê-lo, que se referisse à sua ascensão, se não tivesse sido assim citado pelo apóstolo.
-  _Motivo:_ o autor nega referência messiânica original no Salmo 68
-- **Albert Barnes · Efésios 4:8** · tema: tipologia
-  > Mas isto é tanto conjectural quanto fantasioso.
-  _Motivo:_ o autor rejeita o tabernáculo como tipo de Cristo
-- **Albert Barnes · Efésios 4:8** · tema: inspiração
-  > Ela não se referia originalmente a isto;
-  _Motivo:_ o autor trata a citação de Paulo como linguagem emblemática/acomodação, não como sentido do Salmo
-- **Albert Barnes · Efésios 4:12** · tema: dons
-  > O ofício apostólico devia naturalmente cessar com a morte dos que foram testemunhas da vida e das doutrinas de Jesus, {{1Co.9.1}}; o ofício de profeta devia cessar com a cessação da inspiração;
-  _Motivo:_ o autor afirma que os ofícios de apóstolo e de profeta cessaram (cessacionismo)
-- **Albert Barnes · Efésios 4:16** · tema: ciencia
-  > e tão numerosos são os vasos absorventes que milhões deles são empregados em recolher o quimo dos alimentos e conduzi-lo às veias.
-  _Motivo:_ dados de anatomia do século XIX apresentados como fato
-- **Albert Barnes · Efésios 4:18** · tema: ofensivo
-  > Isto se vê hoje por todo o mundo pagão — na mente embotada e estúpida; no senso moral pervertido; na incapacidade para um esforço mental profundo ou prolongado —, tão realmente como se via entre os pagãos a quem Paulo pregou.
-  _Motivo:_ generalização depreciativa sobre a inteligência dos povos pagãos
-- **Albert Barnes · Efésios 4:18** · tema: ofensivo
-  > O missionário que vai para o meio dos pagãos tem quase de criar um intelecto, assim como uma consciência, antes que o evangelho cause impressão.
-  _Motivo:_ generalização depreciativa sobre os povos pagãos
-- **Albert Barnes · Efésios 4:18** · tema: predestinação
-  > Não é que Deus tenha enfraquecido o intelecto humano por uma sentença judicial por causa do pecado de Adão e o tenha tornado incapaz de perceber a verdade;
-  _Motivo:_ posição sobre a capacidade natural do homem após a queda e a responsabilidade humana
-- **Albert Barnes · Efésios 4:19** · tema: predestinação
-  > Qualquer que tenha sido a ação de Deus nisso, eles o preferiram.
-  _Motivo:_ relação entre a ação de Deus (“Deus os entregou”) e a escolha humana
-- **Albert Barnes · Efésios 4:23** · tema: predestinação
-  > que eles têm suficiente capacidade natural para mudar da condição do velho para a do novo homem, ou não poderiam ser exortados a isso.
-  _Motivo:_ o autor afirma a capacidade natural do homem para a conversão (livre-arbítrio)
-- **Albert Barnes · Efésios 4:24** · tema: batismo
-  > Não é meramente ser trazido do mundo para a igreja e ser batizado, ainda que pelas mãos mais santas; é muito mais.
-  _Motivo:_ distingue a regeneração do batismo nas águas
-- **Albert Barnes · Efésios 4:24** · tema: obra do Espírito Santo
-  > A regeneração pelo Espírito de Deus a torna.
-  _Motivo:_ posição sobre a regeneração como obra do Espírito Santo
-- **Albert Barnes · Efésios 4:25** · tema: ofensivo
-  > que a mentira é o vício universal do mundo pagão.
-  _Motivo:_ generalização depreciativa sobre os povos pagãos
-- **Albert Barnes · Efésios 4:25** · tema: ofensivo
-  > Foi observado por um distinto jurista que passara muito tempo na Índia que ele não acreditaria num hindu sob juramento.
-  _Motivo:_ expressão ofensiva a um povo (hindus)
-- **Albert Barnes · Efésios 4:25** · tema: ofensivo
-  > Nenhuma confiança se pode depositar nas suas declarações; e, onde há a menor tentação para a falsidade, eles a praticam sem remorso.
-  _Motivo:_ generalização depreciativa sobre os povos pagãos
-- **Albert Barnes · Efésios 4:26** · tema: religioes
-  > Tem-se observado que a orientação aqui está de acordo com o costume dos pitagóricos, que eram obrigados, quando havia alguma desavença entre eles, a dar algum sinal de reconciliação antes do pôr do sol.
-  _Motivo:_ uso de costume de seita filosófico-religiosa pagã como ilustração
-- **Albert Barnes · Efésios 4:28** · tema: ofensivo
-  > O furto, como a mentira, era, e é, um vício quase universal entre os pagãos.
-  _Motivo:_ generalização depreciativa sobre os povos pagãos
-- **Albert Barnes · Efésios 4:28** · tema: escatologia
-  > O mundo logo será convertido quando todos os cristãos fizerem disso o seu propósito.
-  _Motivo:_ expectativa de conversão do mundo (otimismo pós-milenista)
-- **Albert Barnes · Efésios 4:29** · tema: ofensivo
-  > Tão geral é isso que em quase todas as estações missionárias se tem verificado que a conversa comum é tão corrupta e contaminadora que os missionários têm julgado necessário mandar os filhos para a pátria para serem educados, a fim de protegê-los da influência contaminadora dos que os cercam.
-  _Motivo:_ generalização depreciativa sobre os povos entre os quais há missões
-- **Albert Barnes · Efésios 4:30** · tema: obra do Espírito Santo
-  > Não devemos supor que o Espírito Santo sofra literalmente tristeza ou dor pela conduta dos homens.
-  _Motivo:_ o autor nega que o Espírito Santo se entristeça literalmente
-- **Albert Barnes · Efésios 4:30** · tema: perda da salvação
-  > o sentido de Paulo é que o furto, a falsidade, a ira e os vícios semelhantes entristeceriam o Espírito Santo e o fariam afastar-se.
-  _Motivo:_ o autor afirma que o pecado do cristão faz o Espírito Santo se afastar
-- **Albert Barnes · Efésios 4:30** · tema: perda da salvação
-  > Há um modo de proceder que expulsará esse Espírito da mente como se ele estivesse entristecido e magoado
-  _Motivo:_ o crente pode, por sua conduta, afastar o Espírito Santo
-- **Albert Barnes · Efésios 5:14** · tema: obra do Espírito Santo
-  > Que eles devem empregar os seus esforços como se tivessem de começar a obra eles mesmos, sem esperar que Deus a faça por eles.
-  _Motivo:_ o autor atribui ao pecador o início da obra do despertamento, sem esperar a ação de Deus
-- **Albert Barnes · Efésios 5:14** · tema: obra do Espírito Santo
-  > “Deus ajuda os que se ajudam a si mesmos”; e os que não fizerem esforço algum pela sua salvação hão de perecer, assim como os que não fizerem esforço algum para prover alimento hão de morrer de fome.
-  _Motivo:_ ênfase no esforço humano como condição para o auxílio divino na salvação; conferir com o ensino sobre graça e chamado
-- **Albert Barnes · Efésios 5:22** · tema: ofensivo
-  > O homem, pelo fato de ter sido criado primeiro, de a mulher ter sido tirada dele, e de ele estar mais bem qualificado para governar do que ela,
-  _Motivo:_ afirmação de inferioridade da mulher para governar; conferir se convém ao app
-- **Albert Barnes · Efésios 5:26** · tema: batismo
-  > Exteriormente deve haver a aplicação da água — o símbolo da pureza; e interiormente deve haver a santidade do coração.
-  _Motivo:_ o autor entende a “lavagem da água” como aplicação exterior de água (batismo) simbólica
-- **Albert Barnes · Efésios 5:26** · tema: obra do Espírito Santo
-  > Não era por cerimônias exteriores, nem por algum poder milagroso sobre o coração, mas pela aplicação fiel da verdade ao coração.
-  _Motivo:_ o autor nega um poder milagroso sobre o coração na santificação, atribuindo-a à aplicação da verdade
-- **Albert Barnes · Efésios 5:31** · tema: tipologia
-  > Não há evidência de que a união matrimonial tenha sido originalmente destinada a simbolizar ou tipificar esta união,
-  _Motivo:_ o autor nega que o casamento seja figura da união de Cristo com a igreja
-- **Albert Barnes · Efésios 5:32** · tema: ceia/sacramentos
-  > e esta é, suponho, a prova, e a única prova apresentada pelos papistas, de que o casamento é um sacramento.
-  _Motivo:_ o autor nega que o casamento seja sacramento e usa o termo pejorativo “papistas”
-- **Albert Barnes · Efésios 5:32** · tema: tipologia
-  > mas daí não se segue que o casamento tenha sido destinado a ser um tipo da união entre Cristo e a igreja, e é certo que o apóstolo Paulo não pretendeu ensinar tal coisa.
-  _Motivo:_ o autor nega expressamente que o casamento seja tipo de Cristo e da igreja e chama de alegorias insípidas essa interpretação
-- **Albert Barnes · Efésios 5:33** · tema: ofensivo
-  > Não lhe compete travar batalhas, nem comandar exércitos e esquadras, nem governar reinos, nem fazer leis.
-  _Motivo:_ restrições ao papel público da mulher; conferir se convém ao app
-- **Albert Barnes · Efésios 6:12** · tema: ofensivo
-  > e a degradação e a miséria do mundo pagão são exatamente aquilo em que espíritos imundos e malignos se deleitariam.
-  _Motivo:_ descrição depreciativa dos povos pagãos como mundo degradado
-- **Albert Barnes · Efésios 6:18** · tema: obra do Espírito Santo
-  > Com o auxílio do Espírito Santo; ou talvez possa significar que não deve ser uma oração de mera forma, mas acompanhada do espírito e do coração. A primeira ideia, porém, parece ser a correta.
-  _Motivo:_ o autor interpreta “orar no Espírito” como oração com o auxílio do Espírito Santo
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -838,6 +607,21 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
+- **Adam Clarke · Filipenses 1:9** · tema: obra do Espírito Santo
+  > para que não somente saibais, mas sintais que sois de Deus, pelo Espírito que ele vos deu
+  _Motivo:_ o autor ensina a certeza sentida da salvação pelo testemunho do Espírito
+- **Adam Clarke · Filipenses 1:10** · tema: obra do Espírito Santo
+  > A alma que é sincera é a alma que está sem pecado.
+  _Motivo:_ o autor equipara sinceridade a perfeição sem pecado (doutrina da perfeição cristã)
+- **Adam Clarke · Filipenses 1:10** · tema: obra do Espírito Santo
+  > Segundo esta oração, um homem, sob o poder e a influência da graça de Deus, pode amar de tal modo que nunca ofenda o seu Criador, até o último período da sua vida.
+  _Motivo:_ o autor afirma a possibilidade de viver sem jamais ofender a Deus pela graça e pelo Espírito
+- **Adam Clarke · Filipenses 1:27** · tema: perda da salvação
+  > pois quem não é membro da igreja de Cristo na terra não pode ter direito ao reino dos céus, e quem não anda de modo digno do Evangelho de Cristo não pode ser considerado digno de entrar pelas portas na cidade do Rei eterno.
+  _Motivo:_ o autor condiciona o direito ao reino à pertença à igreja e ao andar digno
+- **Adam Clarke · Filipenses 1:29** · tema: perda da salvação
+  > e o primeiro, em certos casos (assim como o segundo em todos os casos), torna-se meio de salvação para os que são assim exercitados.
+  _Motivo:_ o autor apresenta o sofrimento por Cristo como meio de salvação
 - **Jamieson, Fausset e Brown · Efésios 1:1** · tema: predestinação
   > A santificação por Deus é aqui posta antes da fé do homem.
   _Motivo:_ o autor coloca a separação nos propósitos eternos de Deus antes da fé
@@ -970,4 +754,10 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Efésios 6:18** · tema: obra do Espírito Santo
   > É ele em nós, como Espírito de adoção, quem ora e nos capacita a orar ({{Rom.8.15}}; {{Rom.8.26}}; {{Gal.4.6}}; {{Jud.1.20}}).
   _Motivo:_ posição sobre a oração no Espírito
+- **Jamieson, Fausset e Brown · Filipenses 4:5** · tema: escatologia
+  > A breve volta do Senhor é o grande motivo de toda graça cristã
+  _Motivo:_ o autor interpreta “Perto está o Senhor” como a iminente segunda vinda de Cristo
+- **Jamieson, Fausset e Brown · Filipenses 4:11** · tema: obra do Espírito Santo
+  > Eu, de minha parte, aprendi, pelo ensino do Espírito Santo e pelos tratos da Providência
+  _Motivo:_ o autor atribui ao ensino do Espírito Santo o contentamento de Paulo
 
