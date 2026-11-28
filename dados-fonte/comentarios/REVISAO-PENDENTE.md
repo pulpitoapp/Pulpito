@@ -73,6 +73,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 1 Timóteo 5:21** · tema: escatologia
   > Ninguém pode provar que os anjos, e os espíritos dos santos que partiram, não são testemunhas do que fazemos.
   _Motivo:_ o autor admite que os espíritos dos mortos observam os vivos
+- **Albert Barnes · Filemom 1:18** · tema: expiação
+  > O Salvador assumiu voluntariamente o lugar do homem, e Deus assim o considerou ou reputou. Ele não o teve por culpado ou repreensível no caso; mas, como ele tomara voluntariamente o lugar do pecador, foi tratado como se tivesse sido pecador.
+  _Motivo:_ o autor descreve a obra substitutiva de Cristo como ser “tratado como se fosse pecador”, dentro da sua doutrina da imputação (linha da “Nova Escola”)
+- **Albert Barnes · Filemom 1:18** · tema: expiação
+  > Ele nunca considera culpados os que não são culpados, nem merecedores de castigo os que não o merecem; nem pune a um pelo que outro fez.
+  _Motivo:_ o autor nega a imputação do pecado de Adão à posteridade e afirma que Deus nunca pune um pelo que outro fez; a frase pode ser lida como contrária à substituição penal
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
   _Motivo:_ especulação sobre a salvação final de Esaú
@@ -163,12 +169,21 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Filemom 1:18** · tema: expiação
-  > O Salvador assumiu voluntariamente o lugar do homem, e Deus assim o considerou ou reputou. Ele não o teve por culpado ou repreensível no caso; mas, como ele tomara voluntariamente o lugar do pecador, foi tratado como se tivesse sido pecador.
-  _Motivo:_ o autor descreve a obra substitutiva de Cristo como ser “tratado como se fosse pecador”, dentro da sua doutrina da imputação (linha da “Nova Escola”)
-- **Albert Barnes · Filemom 1:18** · tema: expiação
-  > Ele nunca considera culpados os que não são culpados, nem merecedores de castigo os que não o merecem; nem pune a um pelo que outro fez.
-  _Motivo:_ o autor nega a imputação do pecado de Adão à posteridade e afirma que Deus nunca pune um pelo que outro fez; a frase pode ser lida como contrária à substituição penal
+- **Albert Barnes · Hebreus 3:6** · tema: perda da salvação
+  > Se não o fizessem, isso demonstraria que nunca haviam pertencido à sua família, pois a prova de terem pertencido à sua casa só seria dada pela perseverança até o fim.
+  _Motivo:_ o autor afirma que quem não persevera nunca pertenceu a Cristo (perseverança dos santos), em vez de admitir que um servo verdadeiro pode se desviar
+- **Albert Barnes · Hebreus 3:6** · tema: perda da salvação
+  > se os homens professam a religião e depois caem — não importa quais tenham sido os seus arrebatamentos e triunfos —, isso prova que nunca tiveram piedade verdadeira.
+  _Motivo:_ o autor afirma que quem cai nunca foi verdadeiramente convertido
+- **Albert Barnes · Hebreus 3:11** · tema: tipologia
+  > O descanso particular aqui referido era o da terra de Canaã, que, porém, era sem dúvida considerado como emblema do “descanso” no céu.
+  _Motivo:_ Canaã como figura do descanso celestial
+- **Albert Barnes · Hebreus 3:14** · tema: perda da salvação
+  > Mas, onde há a princípio grande ardor, zelo e confiança, que logo se extinguem, então é claro que nunca tiveram apego verdadeiro a ele e à sua causa.
+  _Motivo:_ o autor afirma que quem se afasta nunca foi crente verdadeiro
+- **Albert Barnes · Hebreus 3:19** · tema: perda da salvação
+  > Aquele que não persevera até o fim da vida nos caminhos da religião nunca pode ter sido cristão.
+  _Motivo:_ o autor afirma que quem não persevera nunca foi cristão (perseverança dos santos)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
