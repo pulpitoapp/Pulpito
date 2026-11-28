@@ -160,6 +160,21 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
+- **Albert Barnes · Tito 1:0** · tema: eleição
+  > agindo segundo o plano eterno de Deus para a salvação dos eleitos
+  _Motivo:_ o autor descreve o apostolado como execução do plano eterno de Deus para salvar os eleitos
+- **Albert Barnes · Tito 1:1** · tema: eleição
+  > Deus os escolhera para a salvação, mas tencionava que isso se desse em ligação com o seu crer;
+  _Motivo:_ o autor afirma uma eleição para a salvação anterior à fé (cumprida pela pregação e pelo crer)
+- **Albert Barnes · Tito 1:1** · tema: eleição
+  > É propósito de Deus salvar o seu povo, mas ele não pretende salvá-lo como infiéis ou incrédulos.
+  _Motivo:_ propósito de Deus de salvar um povo escolhido; confirmar se o sentido é compatível com o ensino da Igreja
+- **Albert Barnes · Tito 1:0** · tema: ofensivo
+  > pela indolência dos turcos e pelo estado degradado dos gregos
+  _Motivo:_ generalização depreciativa sobre turcos e gregos
+- **Albert Barnes · Tito 1:12** · tema: ofensivo
+  > Eles eram apenas mais destacados naquilo que era comum entre os antigos pagãos, e no que é quase universal entre os pagãos de hoje.
+  _Motivo:_ generalização de que a mentira é quase universal entre os povos pagãos atuais
 - **Albert Barnes · Tito 2:10** · tema: ofensivo
   > isto é, não devia furtar — vício a que, como todos sabem, os servos, e especialmente os escravos, estão particularmente expostos.
   _Motivo:_ generalização depreciativa sobre servos e escravos
@@ -172,6 +187,27 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Tito 2:13** · tema: cristologia
   > Se assim é, então isto fornece uma prova importante da divindade de Cristo.
   _Motivo:_ o autor usa a passagem como prova da divindade de Cristo
+- **Albert Barnes · Tito 3:5** · tema: predestinação
+  > Mesmo então Deus poderia justamente negá-la, se quisesse, e nenhuma culpa lhe seria imputada se nos deixasse afundar na ruína.
+  _Motivo:_ a salvação concedida ou negada pela vontade soberana de Deus, mesmo após arrependimento e fé
+- **Albert Barnes · Tito 3:5** · tema: perda da salvação
+  > (2.) uma vez começada, certamente será completada.
+  _Motivo:_ o autor afirma que a obra da salvação, uma vez começada, certamente será completada (perseverança garantida)
+- **Albert Barnes · Tito 3:5** · tema: batismo
+  > Digo que era o emblema, não o meio de purificar a alma do pecado.
+  _Motivo:_ posição sobre o batismo como emblema da regeneração, não seu meio
+- **Albert Barnes · Tito 3:5** · tema: batismo
+  > Em quase nenhum outro ponto se fez tanto dano na igreja como pela aplicação da palavra regeneração ao batismo.
+  _Motivo:_ o autor rejeita a regeneração batismal
+- **Albert Barnes · Tito 3:5** · tema: obra do Espírito Santo
+  > A “renovação do Espírito Santo” significa, naturalmente, aquela que o Espírito Santo produz, reconhecendo o fato, ensinado em toda parte nas Escrituras, de que o Espírito Santo é o Autor da nova criação.
+  _Motivo:_ posição sobre a obra do Espírito Santo na regeneração
+- **Albert Barnes · Tito 3:6** · tema: obra do Espírito Santo
+  > Não há aqui nenhuma alusão particular ao dia de Pentecostes; mas o sentido é que o Espírito Santo tinha sido concedido ricamente a todos os que se tinham convertido do erro dos seus caminhos, em qualquer tempo ou lugar.
+  _Motivo:_ o autor identifica o derramamento do Espírito com a conversão de todo crente, não com o Pentecostes (batismo com o Espírito Santo)
+- **Albert Barnes · Tito 3:15** · tema: inspiração
+  > Elas não fazem parte dos escritos inspirados, mas são da natureza de “notas e comentários”, e estão constantemente fazendo algo, talvez muito, para perpetuar o erro.
+  _Motivo:_ o autor afirma que as subscrições impressas nas Bíblias contêm erros (não são texto bíblico)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -670,6 +706,30 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Tito 1:16** · tema: obra do Espírito Santo
   > mas nenhuma erudição humana, nenhuma nomeação eclesiástica, nenhum modo de ordenação, seja papista, episcopal, protestante ou presbiteriano, jamais pode suprir a unção divina, sem a qual ele nunca poderá converter e edificar as almas dos homens.
   _Motivo:_ o autor afirma que só a unção divina, e não a ordenação, habilita o ministro
+- **Adam Clarke · Tito 2:10** · tema: ofensivo
+  > Era necessário, portanto, que o apóstolo fosse tão minucioso nas suas instruções aos servos, pois eles eram em geral ladrões quase por profissão.
+  _Motivo:_ generalização depreciativa sobre os servos/escravos
+- **Adam Clarke · Tito 2:11** · tema: predestinação
+  > Das influências deste Sol espiritual nenhuma alma é reprovada, assim como não o é das influências do sol natural.
+  _Motivo:_ o autor nega a reprovação e afirma a graça oferecida a todos; só se privam os que fecham os olhos voluntariamente
+- **Adam Clarke · Tito 2:11** · tema: escatologia
+  > e, quando os judeus forem trazidos com a plenitude dos gentios, então, e só então, poderemos dizer que a grande revolução do importante Ano do Sol da justiça está completa.
+  _Motivo:_ o autor afirma a futura conversão dos judeus com a plenitude dos gentios
+- **Adam Clarke · Tito 2:11** · tema: escatologia
+  > A vasta revolução parece estar quase completa, e o mundo inteiro está prestes a ser cheio da luz e da glória de Deus.
+  _Motivo:_ expectativa otimista de evangelização mundial iminente
+- **Adam Clarke · Tito 2:11** · tema: religioes
+  > Um poeta pagão, aparentemente sob a inspiração de Deus (pois Deus tem as suas testemunhas em toda parte), fala desses tempos gloriosos em palavras e versos que nada senão o Espírito de Deus pode igualar.
+  _Motivo:_ o autor atribui inspiração divina a Virgílio e usa sua égloga como ilustração profética
+- **Adam Clarke · Tito 2:13** · tema: escatologia
+  > A bem-aventurada esperança refere-se simplesmente à glorificação eterna em geral; o aparecimento glorioso, à ressurreição do corpo;
+  _Motivo:_ o autor distingue a esperança e o aparecimento, ligando este à ressurreição do corpo
+- **Adam Clarke · Tito 2:15** · tema: cristologia
+  > Aquele que é o grande Deus, mais alto do que o altíssimo, é o nosso Salvador; aquele que é o nosso Salvador é o grande Deus; ora, Jesus Cristo é o nosso Salvador, e aqui se declara que Jesus Cristo é o grande Deus.
+  _Motivo:_ o autor afirma a divindade de Cristo a partir de Tito 2:13
+- **Adam Clarke · Tito 2:15** · tema: predestinação
+  > A graça salvadora deste grande Deus resplandeceu sobre todo homem; ninguém foi preterido, ninguém foi deixado sem a sua influência, ninguém está sem a primeira oferta da vida eterna e uma suficiência de graça para habilitá-lo para esse estado.
+  _Motivo:_ o autor afirma a graça suficiente oferecida a todos, contra a preterição
 - **Adam Clarke · Tito 3:1** · tema: ofensivo
   > Para um conselho como o que aqui se dá, o conhecido caráter dos cretenses é razão suficiente: “Eram sempre mentirosos, feras ferozes e glutões preguiçosos.”
   _Motivo:_ o autor aplica aos cretenses como povo o caráter de mentirosos, feras e glutões
@@ -760,6 +820,45 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · 2 Timóteo 2:26** · tema: predestinação
   > É Deus quem vai adiante, dando o arrependimento ({{2Ti.2.25}}); então a obra do seu servo, que vem em seguida, é certamente coroada de êxito
   _Motivo:_ a obra de Deus que vai adiante tornaria certo o êxito da conversão
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:1** · tema: escatologia
+  > “Os últimos tempos”, {{1Ti.4.1}}, referem-se a um período não tão remoto como “os últimos dias”, a saber, os longos dias do anticristianismo papal e grego.
+  _Motivo:_ interpretação historicista que identifica o anticristianismo com o papado e a Igreja grega
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:2** · tema: escatologia
+  > será uma recaída num paganismo virtual, com todas as suas inclinações bestiais, razão pela qual o seu símbolo é “uma besta”
+  _Motivo:_ interpretação das bestas do Apocalipse como a Igreja professante apóstata
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:7** · tema: ofensivo
+  > O gnosticismo apoderou-se especialmente do sexo feminino [IRENEU, 1.13.3]; assim também o jesuitismo romano.
+  _Motivo:_ generalização sobre as mulheres e ataque aos jesuítas
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:8** · tema: escatologia
+  > Assim os falsos mestres exibirão prodígios de mentira nos últimos dias
+  _Motivo:_ prodígios enganosos no fim dos tempos, citando {{Rev.13.14-15}}
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:13** · tema: escatologia
+  > Provavelmente a feitiçaria caracterizará a apostasia final
+  _Motivo:_ previsão sobre a apostasia final, com textos do Apocalipse
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:16** · tema: dons
+  > nas igrejas que tinham homens dotados do “discernimento de espíritos”, e por isso capazes de distinguir das espúrias as declarações, as pessoas e, portanto, os escritos realmente inspirados
+  _Motivo:_ o dom de discernimento de espíritos ligado ao reconhecimento do cânon
+- **Jamieson, Fausset e Brown · 2 Timóteo 3:16** · tema: inspiração
+  > Há graus de revelação na Escritura, mas não de inspiração.
+  _Motivo:_ o autor expõe a sua doutrina da inspiração verbal (afirma a inspiração plena)
+- **Jamieson, Fausset e Brown · 2 Timóteo 4:1** · tema: escatologia
+  > Que há de ser estabelecido na sua vinda, quando esperamos reinar com ele. O seu reino é real agora, mas não visível. Então será ao mesmo tempo real e visível
+  _Motivo:_ o reino visível de Cristo estabelecido na sua vinda
+- **Jamieson, Fausset e Brown · 2 Timóteo 4:2** · tema: ceia
+  > então se oferecem pão, vinho e água; o presidente igualmente ora e dá graças, e o povo assente solenemente, dizendo: Amém”.
+  _Motivo:_ descrição da celebração da ceia no culto primitivo (Justino), com pão, vinho e água
+- **Jamieson, Fausset e Brown · 2 Timóteo 4:8** · tema: expiação
+  > “Tão grande é a bondade de Deus para com os homens, que ele quer que as obras deles sejam méritos, embora sejam meramente dons seus” [PAPA CELESTINO I, <i>Epistles</i> (Cartas), 12].
+  _Motivo:_ citação de um papa sobre as obras como “méritos”, junto à justificação pelos méritos de Cristo
+- **Jamieson, Fausset e Brown · 2 Timóteo 4:8** · tema: escatologia
+  > Os participantes da primeira ressurreição podem receber uma coroa também no último dia
+  _Motivo:_ distinção entre a primeira ressurreição e o último dia
+- **Jamieson, Fausset e Brown · 2 Timóteo 4:8** · tema: escatologia
+  > Os primeiros, a Igreja eleita que reina com Cristo no milênio, são menos numerosos do que os últimos.
+  _Motivo:_ posição pré-milenista: a Igreja eleita reina com Cristo no milênio
+- **Jamieson, Fausset e Brown · 2 Timóteo 4:20** · tema: dons
+  > Paulo não tinha o poder de curar à sua vontade ({{Act.19.12}}), mas conforme o Senhor lho permitia.
+  _Motivo:_ afirmação sobre o exercício do dom de cura
 - **Jamieson, Fausset e Brown · Tito 1:1** · tema: predestinação/eleição
   > eles não se tornam eleitos pela sua fé, mas recebem a fé, e assim se tornam crentes, porque são eleitos.
   _Motivo:_ o autor afirma eleição incondicional desde a eternidade, com a fé decorrente da preordenação divina
@@ -772,4 +871,31 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Tito 2:13** · tema: cristologia
   > predicada de Jeová, que, como seu Senhor manifestado, conduziu os israelitas pelo deserto, sem dúvida a Segunda Pessoa da Trindade.
   _Motivo:_ o autor identifica Cristo com o “grande Deus” e com o Jeová que guiou Israel no deserto
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: batismo
+  > Destinado a ser o instrumento visível da regeneração.
+  _Motivo:_ o autor interpreta o “lavatório da regeneração” como a pia batismal, instrumento da regeneração
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: batismo
+  > Presume-se que estejam então regeneradas, até que os anos de consciência desenvolvida provem se o foram de fato ou não.
+  _Motivo:_ o autor defende o batismo de crianças e a regeneração presumida delas no batismo
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: batismo
+  > A Palavra é o instrumento remoto e anterior do novo nascimento; o batismo, o instrumento próximo.
+  _Motivo:_ o batismo apresentado como instrumento do novo nascimento
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: batismo
+  > O “batismo pelo Espírito” (do qual o batismo com água é o selo destinado a acompanhá-lo) faz a diferença entre o batismo cristão e o de João.
+  _Motivo:_ posição sobre a relação entre batismo com água e batismo com o Espírito Santo
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: tipologia
+  > A pia da purificação ficava do lado de fora da porta do tabernáculo, e nela o sacerdote tinha de se lavar antes de entrar no Lugar Santo; assim devemos lavar-nos no lavatório da regeneração antes de podermos entrar na Igreja, cujos membros são “sacerdócio real”.
+  _Motivo:_ a pia do tabernáculo como figura do batismo
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: predestinação/eleição
+  > “Nos salvou” aplica-se plenamente só aos verdadeiramente regenerados; em sentido geral, pode incluir muitos que, embora postos ao alcance da salvação, não serão finalmente salvos.
+  _Motivo:_ distinção entre os verdadeiramente regenerados e os que não serão finalmente salvos
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: escatologia
+  > A regeneração, que agora começa na alma do crente, estender-se-á então ao seu corpo, e daí a toda a criação.
+  _Motivo:_ renovação de todas as coisas materiais na segunda vinda de Cristo
+- **Jamieson, Fausset e Brown · Tito 3:5** · tema: obra do Espírito Santo
+  > A regeneração é coisa feita de uma vez por todas; a renovação é um processo que avança diariamente.
+  _Motivo:_ distinção entre regeneração (no batismo) e renovação progressiva pelo Espírito Santo
+- **Jamieson, Fausset e Brown · Tito 3:6** · tema: obra do Espírito Santo
+  > Este derramamento do Espírito compreende a graça recebida antes do batismo, no batismo e depois dele.
+  _Motivo:_ o derramamento do Espírito sobre cada crente ligado ao batismo
 
