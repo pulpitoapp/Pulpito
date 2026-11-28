@@ -253,6 +253,21 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 1 Timóteo 2:15** · tema: perda da salvação
   > O objetivo do apóstolo é evidentemente mostrar que a mulher tem de permanecer no fiel serviço de Deus se quiser ser salva — doutrina sobre a qual se insiste em toda parte no Novo Testamento com referência a todas as pessoas.
   _Motivo:_ afirma a necessidade de perseverar para ser salvo
+- **Albert Barnes · 1 Timóteo 5:10** · tema: sacramentos
+  > Não há a mínima prova de que ele se refira a isto como um rito religioso, ou ordenança, mais do que se refere ao ato de criar filhos como rito religioso.
+  _Motivo:_ o autor nega que o lava-pés seja ordenança religiosa
+- **Albert Barnes · 1 Timóteo 5:14** · tema: ofensivo
+  > Quão diferentes são as opiniões do inspirado apóstolo Paulo sobre o casamento das dos papistas!
+  _Motivo:_ termo depreciativo para católicos
+- **Albert Barnes · 1 Timóteo 5:21** · tema: escatologia
+  > Ninguém pode provar que os anjos, e os espíritos dos santos que partiram, não são testemunhas do que fazemos.
+  _Motivo:_ o autor admite que os espíritos dos mortos observam os vivos
+- **Albert Barnes · 1 Timóteo 5:21** · tema: predestinação
+  > Os santos são chamados eleitos porque são escolhidos por Deus para a salvação ({{Eph.1.4-5}}); e pareceria que é uma grande lei que se estende por todo o universo que tanto os que permanecem num estado de santidade quanto os que são feitos santos são objeto de propósito e escolha da parte de Deus.
+  _Motivo:_ eleição de anjos e homens como propósito e escolha de Deus; verificar se implica predestinação incondicional
+- **Albert Barnes · 1 Timóteo 5:22** · tema: sábado
+  > não devemos fornecer capital para o tráfico de escravos, ou para a fabricação de bebidas embriagantes, ou para um empreendimento que tenha em vista a violação do dia de descanso.
+  _Motivo:_ trata a violação do “Sabbath” (dia de descanso) como pecado para cristãos
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -721,84 +736,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · 2 Tessalonicenses 1:0** · tema: escatologia
-  > que, uma vez revelado, ele se assentará, isto é, permanecerá por muito tempo na Igreja de Deus, como Deus, mostrando-se como se fosse Deus; e que, depois, há de ser destruído.
-  _Motivo:_ Macknight (citado com aprovação) situa o homem do pecado como poder que permanece longamente dentro da Igreja
-- **Adam Clarke · 2 Tessalonicenses 1:0** · tema: escatologia
-  > depois da conversão geral dos gentios, os judeus, em conjunto, hão de ser trazidos à Igreja cristã
-  _Motivo:_ posição sobre a conversão futura de Israel em massa
-- **Adam Clarke · 2 Tessalonicenses 1:0** · tema: escatologia
-  > pode haver alguma dúvida de que os apóstolos (os quais, quando escreveram as suas epístolas, certamente entendiam o verdadeiro alcance dessa profecia), pela vinda do seu Mestre e pelo fim de todas as coisas, que apresentam como próximos, querem dizer a sua vinda para destruir Jerusalém e pôr fim às instituições de Moisés?
-  _Motivo:_ interpretação preterista: a vinda do Filho do homem de Mt 24 seria a destruição de Jerusalém
-- **Adam Clarke · 2 Tessalonicenses 1:0** · tema: escatologia
-  > Assim se vê que, quando os apóstolos escreveram, havia quatro vindas de Cristo por acontecer, três delas figuradas, mas a quarta um aparecimento real
-  _Motivo:_ teoria de quatro vindas de Cristo, três figuradas (Jerusalém, homem do pecado, morte do crente)
-- **Adam Clarke · 2 Tessalonicenses 1:0** · tema: escatologia
-  > {{1Jn.2.18}}: ‘Filhinhos, é a última hora do Estado judaico; e, como ouvistes (de Cristo, na sua profecia da destruição de Jerusalém) que vem o anticristo, também agora muitos anticristos têm surgido; por onde conhecemos que é a última hora do Estado judaico.’
-  _Motivo:_ aplica a “última hora” e o anticristo ao fim do Estado judaico
-- **Adam Clarke · 2 Tessalonicenses 1:9** · tema: escatologia
-  > Não é aniquilação, pois o ser deles continua; e, como a destruição é eterna, é uma continuação e presença eterna de mal real e ausência de todo bem
-  _Motivo:_ posição sobre a natureza do castigo eterno (nega o aniquilacionismo)
-- **Adam Clarke · 2 Tessalonicenses 1:11** · tema: predestinação/eleição
-  > E, se fordes fiéis à sua graça, ele cumprirá — realizará completamente — todo o beneplácito da sua bondade em vós; bondade essa que deve ser apreendida e deve operar pela fé, cujo poder tem de vir dele, embora o ato ou exercício desse poder tenha de ser vosso
-  _Motivo:_ salvação condicionada à fidelidade; o poder de crer vem de Deus, mas o ato de crer é do homem
-- **Adam Clarke · 2 Tessalonicenses 1:12** · tema: obra do Espírito Santo
-  > Outra prova da queda e da degeneração dos homens é a sua inimizade geral contra a doutrina da santidade; não suportam a ideia de serem santificados em corpo, alma e espírito, de modo a aperfeiçoar a santidade no temor de Deus.
-  _Motivo:_ o autor defende a doutrina wesleyana da santificação plena/perfeição cristã
-- **Adam Clarke · 2 Tessalonicenses 1:12** · tema: obra do Espírito Santo
-  > seria desonroso para Deus administrar a salvação mesquinha defendida e esperada pela generalidade dos cristãos.
-  _Motivo:_ o autor critica quem não espera a salvação plena de todo pecado nesta vida (perfeição cristã)
-- **Adam Clarke · 2 Tessalonicenses 2:2** · tema: escatologia
-  > Por isso sou levado a pensar que o apóstolo, nas palavras seguintes, reconhecidamente obscuras, tem ambos em vista, sem falar de nenhum deles exclusivamente;
-  _Motivo:_ o autor aplica a profecia tanto à destruição de Jerusalém quanto ao juízo final
-- **Adam Clarke · 2 Tessalonicenses 2:8** · tema: escatologia
-  > Portanto, é evidente que a sua morte não será súbita, mas gradual, porque é pela pregação da verdade que ele há de ser desmascarado, derrubado e finalmente destruído.
-  _Motivo:_ o autor interpreta a destruição do homem do pecado como gradual, pela pregação
-- **Adam Clarke · 2 Tessalonicenses 2:10** · tema: ofensivo
-  > Isto tem sido verdade a respeito de todos os judeus, desde os dias do apóstolo até agora.
-  _Motivo:_ generalização sobre todos os judeus como os que perecem
-- **Adam Clarke · 2 Tessalonicenses 2:13** · tema: predestinação
-  > No vosso chamado, Deus mostrou o propósito que havia formado desde o princípio de chamar os gentios aos mesmos privilégios que os judeus,
-  _Motivo:_ o autor interpreta a eleição do v. 13 como propósito de chamar os gentios
-- **Adam Clarke · 2 Tessalonicenses 2:13** · tema: obra do Espírito Santo
-  > 3. Deviam receber o Espírito de Deus ao crerem na verdade.
-  _Motivo:_ o autor descreve a recepção do Espírito e a santificação na ordem da salvação
-- **Adam Clarke · 2 Tessalonicenses 2:15** · tema: perda da salvação
-  > pois este chamado não levava necessária e irresistivelmente à fé;
-  _Motivo:_ o autor nega a graça irresistível
-- **Adam Clarke · 2 Tessalonicenses 2:15** · tema: perda da salvação
-  > e em qualquer dessas etapas eles poderiam ter parado e nunca ter terminado a sua carreira cristã.
-  _Motivo:_ o autor afirma que o crente pode parar e não completar a carreira cristã
-- **Adam Clarke · 2 Tessalonicenses 2:15** · tema: ofensivo
-  > esta passagem nunca pode, com alguma propriedade, ser trazida para apoiar as tradições não apostólicas e antiapostólicas da Igreja Romana,
-  _Motivo:_ polêmica contra a Igreja Romana
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
-  > 1. A maioria dos escritores protestantes entende o conjunto como referente aos papas e à Igreja de Roma, ou a todo o sistema do papado.
-  _Motivo:_ resenha das interpretações do homem do pecado e do Anticristo
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
-  > Se a apostasia é com razão imputada à Igreja de Roma, segue-se como consequência que o homem do pecado é o papa;
-  _Motivo:_ Newton identifica o homem do pecado com o papado
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: ofensivo
-  > O imperador pagão de Roma pode ter matado os seus milhares de cristãos inocentes; mas o bispo cristão de Roma matou os seus dez milhares.
-  _Motivo:_ ataque polêmico ao papado
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: ofensivo
-  > Uma profecia como esta é uma prova ilustre da revelação divina e um excelente antídoto contra o veneno do papado.
-  _Motivo:_ polêmica contra o catolicismo
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
-  > que esta profecia, que desde o princípio esteve registrada, tomada em conjunto com o seu cumprimento, verificado pelo testemunho concorde da história,
-  _Motivo:_ Macknight dá a profecia por cumprida nos bispos de Roma (interpretação historicista)
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
-  > Ora, assim como nas profecias de Daniel os impérios governados por uma sucessão de reis são indicados por um só emblema,
-  _Motivo:_ Macknight interpreta o homem do pecado como uma sucessão de pessoas, não um indivíduo
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: escatologia
-  > contudo, devo reconhecer que a parte mais incisiva das evidências aqui aduzidas tende a fixar o conjunto na Igreja Romana, e em nenhuma outra.
-  _Motivo:_ conclusão do autor: o homem do pecado aplica-se à Igreja Romana
-- **Adam Clarke · 2 Tessalonicenses 2:17** · tema: ofensivo
-  > Seja o que for que se tenha em vista aqui pelas palavras “mistério da iniquidade”, podemos afirmar com segurança que é um mistério da iniquidade negar ao povo comum o uso das Sagradas Escrituras;
-  _Motivo:_ polêmica contra a Igreja Romana
-- **Adam Clarke · 2 Tessalonicenses 3:12** · tema: ofensivo
-  > Testemunha disso é a grande massa do povo da Inglaterra, que, pela sua dependência da taxa dos pobres, de laboriosa, independente e respeitável que era, tornou-se ociosa, devassa e velhaca; propagadora e perpetradora de crimes; um descrédito para a nação e uma maldição para a sociedade.
-  _Motivo:_ generalização depreciativa sobre os pobres da Inglaterra assistidos pela taxa dos pobres
 - **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:5** · tema: profecia e escatologia
   > “Dignos” indica que, embora os homens sejam justificados pela fé, serão julgados “segundo as suas obras”
   _Motivo:_ juízo segundo as obras dos justificados
