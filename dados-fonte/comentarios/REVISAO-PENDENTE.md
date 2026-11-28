@@ -256,6 +256,57 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 1 Tessalonicenses 4:18** · tema: escatologia
   > prova conclusiva de que tudo isso é romance — esplêndido e magnífico, de fato, como um conto árabe, mas inteiramente desconhecido do apóstolo Paulo
   _Motivo:_ o autor chama de romance a doutrina do milênio
+- **Albert Barnes · 1 Tessalonicenses 5:2** · tema: escatologia
+  > isto prova que todas as tentativas de determinar o dia, o ano ou o século em que ele virá têm de ser enganosas.
+  _Motivo:_ o autor afirma que a vinda de Cristo será sem sinais de aviso que a tornem previsível
+- **Albert Barnes · 1 Tessalonicenses 5:3** · tema: escatologia
+  > Esta suposição, porém, não é incompatível com a crença de que haverá uma prevalência geral do evangelho antes desse tempo.
+  _Motivo:_ o autor admite uma prevalência geral do evangelho no mundo antes da volta de Cristo (tendência pós-milenista)
+- **Albert Barnes · 1 Tessalonicenses 5:9** · tema: predestinação
+  > Se ele nos tivesse destinado para a ira, o esforço teria sido em vão, pois não poderíamos fazer outra coisa senão ceder ao nosso destino inevitável.
+  _Motivo:_ o autor trata de destinação para a ira e do esforço humano na salvação
+- **Albert Barnes · 1 Tessalonicenses 5:19** · tema: obra do Espírito Santo
+  > Um homem não tem mais religião do que pretende ter; não tem graças do Espírito que não busque;
+  _Motivo:_ o autor descreve a ação do Espírito Santo como dependente do cultivo humano
+- **Albert Barnes · 1 Tessalonicenses 5:20** · tema: dons
+  > A referência aqui parece ser à pregação.
+  _Motivo:_ o autor interpreta “profecias” como pregação, e não como dom profético
+- **Albert Barnes · 1 Tessalonicenses 5:20** · tema: dons
+  > o de falar línguas estrangeiras por dom milagroso havia de ser temporário.
+  _Motivo:_ o autor afirma que o dom de línguas era temporário (cessou)
+- **Albert Barnes · 1 Tessalonicenses 5:23** · tema: obra do Espírito Santo
+  > Uma oração pela santificação perfeita, porém, não deve ser apresentada como prova de que ela de fato é alcançada na vida presente.
+  _Motivo:_ o autor nega que a santificação completa seja alcançada nesta vida
+- **Albert Barnes · 1 Tessalonicenses 5:24** · tema: perda da salvação
+  > como ele começou uma obra de graça nos vossos corações, podeis confiar na sua fidelidade para completá-la.
+  _Motivo:_ pode ser lido como perseverança garantida do crente
+- **Albert Barnes · 1 Tessalonicenses 5:28** · tema: escatologia
+  > o apóstolo Paulo, nas suas epístolas aos tessalonicenses, se demorou mais plenamente no fato de que a grande apostasia ocorreria sob o papado
+  _Motivo:_ o autor identifica a grande apostasia/homem do pecado com o papado
+- **Albert Barnes · 1 Tessalonicenses 5:28** · tema: ofensivo
+  > o monstruoso edifício do papado seria sustentado e perpetuado.
+  _Motivo:_ expressão ofensiva contra a Igreja Católica
+- **Albert Barnes · 2 Tessalonicenses 1:0** · tema: escatologia
+  > Que o apóstolo não cria, nem pretendia ensinar, que o fim do mundo estivesse próximo.
+  _Motivo:_ posição do autor sobre a proximidade da volta de Cristo e do fim do mundo
+- **Albert Barnes · 2 Tessalonicenses 1:0** · tema: escatologia
+  > Esta epístola é uma repreensão permanente ao tipo de interpretação que procura determinar o tempo em que o Salvador virá, e a todas as teorias que apresentam “o dia de Cristo como já perto”.
+  _Motivo:_ o autor rejeita as teorias que apresentam a vinda de Cristo como próxima; conferir com o ensino da Igreja sobre a iminência da volta do Senhor
+- **Albert Barnes · 2 Tessalonicenses 1:11** · tema: predestinação
+  > O apóstolo ora para que se exerça tanto poder quanto seja suficiente para assegurar o objetivo.
+  _Motivo:_ conferir se a ideia de um poder que “assegura” a obra na alma não sugere graça irresistível
+- **Albert Barnes · 2 Tessalonicenses 3:4** · tema: perda da salvação
+  > a sua confiança não está em coisa alguma neles mesmos, mas inteiramente na fidelidade de Deus.
+  _Motivo:_ a perseverança dos crentes é apoiada só na fidelidade de Deus, com {{Php.1.6}}; pode sugerir perseverança garantida — confirmar
+- **Albert Barnes · 2 Tessalonicenses 3:5** · tema: escatologia
+  > porque o apóstolo acabara de lhes mostrar que ele não apareceria senão depois de ocorrer uma longa série de acontecimentos.
+  _Motivo:_ o autor nega que o texto fale da espera da vinda de Cristo, por entender que ela só ocorreria após longa série de eventos
+- **Albert Barnes · 2 Tessalonicenses 3:6** · tema: escatologia
+  > O efeito da expectativa do aparecimento próximo do Senhor Jesus sempre foi levar os homens a negligenciar os seus negócios terrenos e a levar uma vida ociosa.
+  _Motivo:_ o autor associa a expectativa da volta iminente de Cristo à ociosidade
+- **Albert Barnes · 2 Tessalonicenses 3:6** · tema: ofensivo
+  > Quão diferente dos anátemas fulminados pelo papado, e da entrega do herege ao poder civil!
+  _Motivo:_ polêmica contra a Igreja Católica
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -769,6 +820,24 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 1 Tessalonicenses 3:13** · tema: escatologia
   > Quando a tua alma deixar o teu corpo, essa será a vinda do Senhor para ti.
   _Motivo:_ o autor aplica a vinda do Senhor à morte individual
+- **Adam Clarke · 1 Tessalonicenses 4:8** · tema: obra do Espírito Santo
+  > No primeiro sentido, só os apóstolos receberam este Espírito Santo; no segundo, todos os verdadeiros cristãos, assim como os tessalonicenses, o recebem.
+  _Motivo:_ o autor restringe aos apóstolos a recepção do Espírito como revelação
+- **Adam Clarke · 1 Tessalonicenses 4:15** · tema: escatologia
+  > ele fala dos cristãos genuínos que forem achados na terra quando Cristo vier para o juízo
+  _Motivo:_ o autor identifica a vinda de 1Ts 4 com a vinda para o juízo final
+- **Adam Clarke · 1 Tessalonicenses 4:15** · tema: escatologia
+  > serão ressuscitados, os seus corpos tornados gloriosos, e arrebatados para encontrar o Senhor antes que os outros sejam transformados
+  _Motivo:_ o autor descreve a ordem da ressurreição e do arrebatamento
+- **Adam Clarke · 1 Tessalonicenses 4:16** · tema: escatologia
+  > Podemos supor que então se estabelecerá o juízo, os livros serão abertos e os mortos serão julgados pelas coisas escritas nesses livros.
+  _Motivo:_ o autor junta o arrebatamento e o juízo final num só evento, sem milênio entre eles
+- **Adam Clarke · 1 Tessalonicenses 4:16** · tema: ciencia
+  > descerá do céu até a região intermediária, o que o apóstolo chama “ares”, em algum lugar dentro da atmosfera da terra
+  _Motivo:_ especulação do autor sobre o lugar físico do encontro
+- **Adam Clarke · 1 Tessalonicenses 4:18** · tema: obra do Espírito Santo
+  > de modo que possa amá-lo perfeitamente e engrandecer dignamente o seu nome
+  _Motivo:_ o autor alude à doutrina da perfeição cristã e ao testemunho do Espírito
 - **Adam Clarke · 1 Tessalonicenses 5:1** · tema: escatologia
   > É muito provável, portanto, que o apóstolo, como nosso Senhor, junte estes dois grandes acontecimentos: a destruição de Jerusalém e o juízo final. E parece mais provável que seja principalmente do primeiro acontecimento que ele fala aqui, assim como certamente foi do segundo que tratou no fim do capítulo anterior.
   _Motivo:_ o autor aplica “o dia do Senhor” de 1Ts 5 principalmente à destruição de Jerusalém (leitura preterista)
@@ -811,63 +880,9 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 1 Tessalonicenses 5:28** · tema: ofensivo
   > Não foi essa deplorável ignorância que levou reis e imperadores a pôr o pescoço, literalmente, debaixo dos pés desse poder usurpado e anticristão?
   _Motivo:_ ataque polêmico à Igreja Católica Romana, chamada “poder usurpado e anticristão”
-- **Jamieson, Fausset e Brown · Colossenses 1:12** · tema: obra do Espírito Santo
-  > Não é principalmente a obra do Espírito que aqui se tem em vista, como muitas vezes se usa o texto, mas a obra do Pai, ao nos pôr por adoção, uma vez por todas, numa nova posição, a saber, a de filhos.
-  _Motivo:_ distingue a idoneidade judicial (obra do Pai) da santificação progressiva pelo Espírito
-- **Jamieson, Fausset e Brown · Colossenses 1:12** · tema: perda da salvação
-  > Tem de haver, e haverá, uma idoneidade pessoal para o céu onde houver uma idoneidade judicial.
-  _Motivo:_ sugere que a santificação final é garantida a quem foi justificado
-- **Jamieson, Fausset e Brown · Colossenses 1:15** · tema: cristologia
-  > “o primogênito”: “gerado do seu Pai antes de todos os séculos” [Credo Niceno].
-  _Motivo:_ posição sobre a geração eterna do Filho e a interpretação de “primogênito”
-- **Jamieson, Fausset e Brown · Colossenses 1:18** · tema: tipologia
-  > A cabeça dos reis e dos sumos sacerdotes era ungida, como sede das faculdades, fonte da dignidade e origem de todos os membros (segundo a etimologia hebraica). Assim Jesus, pela sua unção, foi designado Cabeça do corpo, a Igreja.
-  _Motivo:_ unção de reis e sumos sacerdotes como figura de Cristo
-- **Jamieson, Fausset e Brown · Colossenses 1:18** · tema: cristologia
-  > A primogenitura de Cristo é tríplice: (1) desde a eternidade, o “primogênito” do Pai ({{Col.1.15}}); (2) como primogênito de sua mãe ({{Mat.1.25}}); (3) como Cabeça da Igreja, gerado misticamente pelo Pai, por assim dizer, para uma nova vida no dia da sua ressurreição, que é a sua “regeneração”
-  _Motivo:_ fala de uma “regeneração” de Cristo na ressurreição
-- **Jamieson, Fausset e Brown · Colossenses 1:20** · tema: ciencia
-  > Alguns conjecturam que Satanás, quando ainda não caído, governava esta terra e o reino animal pré-adâmico; daí a sua malícia contra o homem, que lhe sucedeu no senhorio desta terra e dos seus animais, e daí também ter ele assumido a forma de uma serpente, a mais astuta das espécies animais.
-  _Motivo:_ especulação sobre um mundo animal pré-adâmico governado por Satanás
-- **Jamieson, Fausset e Brown · Colossenses 1:20** · tema: escatologia
-  > por isso ele esteve no céu até que foi quebrada a interdição que pesava sobre o homem (cf. {{Luk.10.18}}).
-  _Motivo:_ interpreta {{Rev.12.7-10}} como a expulsão de Satanás do céu após a cruz
-- **Jamieson, Fausset e Brown · Colossenses 1:20** · tema: escatologia
-  > é somente depois de Cristo ter obtido a vitória plena e legalmente que Miguel ({{Rev.12.7-10}}) e os seus anjos podem expulsar do céu Satanás e os seus demônios (cf. {{Col.2.15}}).
-  _Motivo:_ interpretação de Apocalipse 12
-- **Jamieson, Fausset e Brown · Colossenses 1:23** · tema: perda da salvação
-  > “Supondo que” etc.: de outra forma não sereis assim apresentados na sua manifestação ({{Col.1.22}}).
-  _Motivo:_ condiciona a apresentação final à perseverança no evangelho
-- **Jamieson, Fausset e Brown · Colossenses 1:26** · tema: ciencia
-  > Os “séculos” são os vastos períodos sucessivos marcados por sucessivas ordens de seres e estágios da criação.
-  _Motivo:_ leitura de “séculos” à luz da geologia do séc. XIX (eras pré-adâmicas)
-- **Jamieson, Fausset e Brown · Colossenses 3:1** · tema: batismo
-  > (a saber, na vossa conversão e no vosso batismo, {{Rom.6.4}})
-  _Motivo:_ o autor liga a ressurreição com Cristo à conversão e ao batismo
-- **Jamieson, Fausset e Brown · Colossenses 3:3** · tema: predestinação
-  > A nossa “vida” está “reservada” para nós em Deus ({{Col.1.5}}) e está assegurada pelo decreto daquele que é invisível ao mundo ({{2Ti.4.8}}).
-  _Motivo:_ a vida do crente assegurada por decreto divino (pode sugerir perseverança garantida)
-- **Jamieson, Fausset e Brown · Colossenses 3:4** · tema: escatologia
-  > A Igreja verdadeira será visível como Igreja perfeita e reinante quando Cristo for visivelmente manifestado como a sua Cabeça reinante.
-  _Motivo:_ posição sobre a Igreja reinante e o reino milenar, com polêmica contra Roma e o papado
-- **Jamieson, Fausset e Brown · Colossenses 3:11** · tema: escatologia
-  > Na vinda de Cristo, quando Satanás já não dominar a carne e o mundo, as nações na carne e o mundo, em felicidade milenar, serão súditos voluntários de Cristo e dos seus santos glorificados
-  _Motivo:_ pré-milenarismo: primeira ressurreição e nações em felicidade milenar
-- **Jamieson, Fausset e Brown · Colossenses 3:11** · tema: Israel
-  > Tão expressamente quanto a Escritura abole agora a distinção entre judeu e grego quanto aos privilégios religiosos, assim também prediz expressamente que, na nova ordem de coisas que há de vir, Israel será a primeira das nações cristãs
-  _Motivo:_ Israel como Igreja central do mundo cristianizado no milênio
-- **Jamieson, Fausset e Brown · Colossenses 3:11** · tema: ofensivo
-  > O cristianismo comunica aos mais incivilizados a única fonte de cultura social e moral sadia.
-  _Motivo:_ expressões depreciativas sobre povos (“rude cita”, “incivilizados”)
-- **Jamieson, Fausset e Brown · Colossenses 3:12** · tema: predestinação
-  > A eleição desde a eternidade precede a santificação no tempo; os santificados, sentindo o amor de Deus, imitam-no [BENGEL].
-  _Motivo:_ eleição desde a eternidade
-- **Jamieson, Fausset e Brown · Colossenses 3:15** · tema: cristologia
-  > Portanto, Cristo é Deus.
-  _Motivo:_ afirmação da divindade de Cristo a partir da variante textual
-- **Jamieson, Fausset e Brown · Colossenses 4:16** · tema: inspiração
-  > O Espírito Santo inspirou Paulo a escrever, além das que existem, outras epístolas que ele viu serem necessárias para aquele tempo e para igrejas particulares, e que não o eram para a Igreja de todas as épocas e lugares.
-  _Motivo:_ o autor afirma que houve epístolas inspiradas de Paulo que se perderam
+- **Adam Clarke · 2 Tessalonicenses 3:12** · tema: ofensivo
+  > Testemunha disso é a grande massa do povo da Inglaterra, que, pela sua dependência da taxa dos pobres, de laboriosa, independente e respeitável que era, tornou-se ociosa, devassa e velhaca; propagadora e perpetradora de crimes; um descrédito para a nação e uma maldição para a sociedade.
+  _Motivo:_ generalização depreciativa sobre os pobres da Inglaterra assistidos pela taxa dos pobres
 - **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
   > “A vossa eleição” significa que Deus vos elegeu, como crentes individuais, para a vida eterna
   _Motivo:_ o autor afirma eleição individual para a vida eterna
@@ -886,4 +901,49 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:10** · tema: profecia e escatologia
   > porque os dois adventos são considerados fases diferentes da mesma vinda; e a segunda vinda terá, ligadas a ela, características inteiramente novas
   _Motivo:_ o autor interpreta os dois adventos como fases de uma só vinda
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:12** · tema: profecia e escatologia
+  > Que há de ser estabelecido na vinda do Senhor.
+  _Motivo:_ o reino de Deus estabelecido na vinda do Senhor
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:13** · tema: predestinação/eleição
+  > Também que a fé é obra da graça divina está implícito na ação de graças de Paulo.
+  _Motivo:_ a fé como obra da graça divina
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:15** · tema: ofensivo
+  > JOSEFO [<i>Contra Apião</i>, 2.14] apresenta alguém chamando-os de “ateus e misantropos, os mais estúpidos dos bárbaros”; e TÁCITO [<i>Histórias</i>, 5.5]: “Têm um ódio hostil a todos os outros homens”.
+  _Motivo:_ citações depreciativas sobre os judeus como povo
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:16** · tema: profecia e escatologia
+  > O impedirem a pregação do evangelho aos gentios foi a última medida acrescentada à sua iniquidade, continuamente acumulada, que os tornou plenamente maduros para a vingança.
+  _Motivo:_ juízo divino sobre Israel; ira sobre os judeus até o extremo
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 2:18** · tema: obra do Espírito Santo
+  > Em todo caso, o Espírito Santo e a providência de Deus dominaram a oposição de Satanás para promover o seu próprio propósito.
+  _Motivo:_ o Espírito Santo dirigindo e impedindo os planos missionários
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:3** · tema: predestinação/eleição
+  > Pelo conselho de Deus
+  _Motivo:_ os cristãos destinados à aflição pelo conselho de Deus
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:10** · tema: profecia e escatologia
+  > As suas opiniões doutrinárias quanto à proximidade da vinda de Cristo e quanto ao estado dos que haviam adormecido, e a sua prática em alguns pontos, precisavam de correção
+  _Motivo:_ o autor considera errada a expectativa dos tessalonicenses quanto à proximidade da vinda de Cristo
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:11** · tema: cristologia
+  > o que implica que o sujeito, o Pai e o Filho, são um só no Ser essencial, e não em mera unidade de vontade
+  _Motivo:_ unidade essencial do Pai e do Filho
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:12** · tema: obra do Espírito Santo
+  > “O Senhor” pode ser aqui o Espírito Santo; assim se apelará às Três Pessoas da Trindade
+  _Motivo:_ o Espírito Santo como “o Senhor” e o seu ofício de confirmar em santidade
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 3:13** · tema: profecia e escatologia
+  > Incluindo tanto os santos anjos como os santos eleitos dentre os homens
+  _Motivo:_ a vinda de Cristo com os seus santos
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:5** · tema: profecia e escatologia
+  > “Dignos” indica que, embora os homens sejam justificados pela fé, serão julgados “segundo as suas obras”
+  _Motivo:_ juízo segundo as obras dos justificados
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:7** · tema: sábado
+  > Também em {{Heb.4.9}}: “Uma guarda de sábado”.
+  _Motivo:_ menção ao descanso como guarda de sábado (sentido escatológico)
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:9** · tema: profecia e escatologia
+  > Ser lançado fora da presença do Senhor é a ideia que está na raiz da morte eterna
+  _Motivo:_ natureza da morte eterna
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:11** · tema: predestinação/eleição
+  > A vocação aqui não é meramente o primeiro chamado efetivo, mas todo o ato eletivo de Deus, que se origina no seu “propósito e graça que nos foi dada em Cristo Jesus antes dos tempos dos séculos” e tem a sua consumação na glória.
+  _Motivo:_ a vocação como todo o ato eletivo de Deus, da eternidade à glória
+- **Jamieson, Fausset e Brown · 2 Tessalonicenses 1:12** · tema: cristologia
+  > O nosso Senhor Jesus na sua personalidade manifestada como o Deus-homem.
+  _Motivo:_ posição sobre a pessoa de Cristo
 
