@@ -145,6 +145,54 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Gálatas 2:16** · tema: expiação
   > A razão disso é que o Senhor Jesus realizou pela sua morte, em relação à lei e ao governo de Deus, os mesmos efeitos felizes que seriam realizados pela morte do próprio pecador.
   _Motivo:_ o autor explica a expiação pela teoria governamental (efeitos sobre o governo moral de Deus), embora afirme que Cristo morreu em nosso lugar
+- **Albert Barnes · Gálatas 3:1** · tema: ceia
+  > Não vejo razão, porém, para duvidar de que Paulo pretende incluir também a celebração da Ceia do Senhor, na qual o Senhor Jesus é tão claramente exibido como Salvador crucificado.
+  _Motivo:_ o autor inclui a Ceia do Senhor na “apresentação” de Cristo crucificado
+- **Albert Barnes · Gálatas 3:2** · tema: obra do Espírito Santo
+  > O Espírito Santo lhes fora conferido na sua conversão, {{Act.10.44}}, {{Act.11.16}}; e isso era para eles prova do favor de Deus e de que eram aceitos por ele.
+  _Motivo:_ o autor afirma que o Espírito Santo é recebido na conversão
+- **Albert Barnes · Gálatas 3:2** · tema: dons
+  > Assim foi quanto aos dotes miraculosos comunicados pelo Espírito Santo nos primeiros tempos da igreja; pois os milagres que foram operados, o conhecimento de línguas concedido e a conversão de milhares do erro dos seus caminhos provavam que o sistema vinha do céu; e isso é verdade agora.
+  _Motivo:_ o autor situa os dons miraculosos e as línguas nos primeiros tempos da igreja, dando a entender que eram próprios daquela época
+- **Albert Barnes · Gálatas 3:13** · tema: expiação
+  > Não se pode querer dizer que o Senhor Jesus tenha suportado propriamente a pena da lei. Os seus sofrimentos foram em lugar da pena, e não a própria pena.
+  _Motivo:_ o autor nega que Cristo tenha levado o castigo propriamente dito em nosso lugar (teoria governamental da expiação)
+- **Albert Barnes · Gálatas 3:13** · tema: expiação
+  > pode-se encontrar nos escritos dos que sustentam a doutrina da imputação no sentido mais estrito uma linguagem que é pouco menos que blasfêmia.
+  _Motivo:_ o autor critica a doutrina da imputação do pecado a Cristo e reprova as expressões de Lutero
+- **Albert Barnes · Gálatas 3:13** · tema: expiação
+  > Se esta interpretação da passagem é correta, segue-se que ela nunca deve ser usada como se implicasse, em algum sentido, que Cristo era culpado, ou que merecia o mal, ou que era objeto do desagrado divino, ou que Deus derramou sobre ele toda a sua ira.
+  _Motivo:_ o autor nega que a ira de Deus tenha sido derramada sobre Cristo na cruz
+- **Albert Barnes · Gálatas 3:14** · tema: obra do Espírito Santo
+  > Inclui evidentemente a ação miraculosa do Espírito Santo; e todas as suas influências em renovar o coração, em santificar a alma e em consolar o povo de Deus.
+  _Motivo:_ o autor define a promessa do Espírito e a sua ação miraculosa
+- **Albert Barnes · Gálatas 3:16** · tema: inspiração
+  > A dificuldade, portanto, é que a observação de Paulo aqui parece um artifício de argumentação, ou uma sutileza mais digna de um rabino judeu frívolo do que de um raciocinador sério ou de um homem inspirado.
+  _Motivo:_ o autor discute se o argumento de Paulo é sólido e cita Jerônimo dizendo que o apóstolo usou um argumento falso (o autor defende Paulo no fim)
+- **Albert Barnes · Gálatas 3:16** · tema: ofensivo
+  > pois certamente o raciocínio muito pueril dos rabinos judeus não é boa autoridade para vindicar a autoridade de um apóstolo.
+  _Motivo:_ expressões depreciativas sobre os rabinos judeus e os “estúpidos gálatas”
+- **Albert Barnes · Gálatas 3:17** · tema: inspiração
+  > ele tomou a estimativa que estava em uso comum, sem se deter nem se embaraçar com a indagação de se ela era estritamente exata ou não.
+  _Motivo:_ o autor admite que Paulo pode ter usado uma cronologia não exata
+- **Albert Barnes · Gálatas 3:19** · tema: sábado
+  > Grande parte das leis de Moisés deixaria então, de fato, de ser obrigatória.
+  _Motivo:_ o autor distingue leis mosaicas que cessaram da lei moral que continua
+- **Albert Barnes · Gálatas 3:24** · tema: tipologia
+  > Os sacrifícios e as ofertas destinavam-se a prefigurar o Messias e a apresentá-lo ao mundo.
+  _Motivo:_ os sacrifícios do Antigo Testamento como figuras de Cristo
+- **Albert Barnes · Gálatas 3:27** · tema: batismo
+  > Isto é, foram batizados com referência a ele, ou recebendo-o como Salvador.
+  _Motivo:_ o autor explica o sentido do batismo “em Cristo”
+- **Albert Barnes · Gálatas 3:28** · tema: ofensivo
+  > Não vejo nesta passagem evidência alguma de que a religião cristã pretendesse abolir a escravidão
+  _Motivo:_ posição do autor sobre a escravidão (embora conclua que a doutrina levaria à emancipação)
+- **Albert Barnes · Gálatas 3:28** · tema: religioes
+  > Assim, na Índia, o brâmane é considerado, pelo seu nascimento, o favorito do céu, e supõe-se que todos os outros sejam de uma classe degradada.
+  _Motivo:_ comparação com o hinduísmo como ilustração
+- **Albert Barnes · Gálatas 3:28** · tema: ofensivo
+  > Assim era entre os antigos gregos e romanos; assim é entre os selvagens da América; assim é na China, na Índia e nas ilhas do mar; assim é considerada no Alcorão e em todos os países maometanos.
+  _Motivo:_ generalizações depreciativas sobre povos (“selvagens”) e referência ao Alcorão
 - **Albert Barnes · Gálatas 4:6** · tema: obra do Espírito Santo
   > O “espírito” aqui mencionado não significa, segundo suponho, o Espírito Santo como tal, nem os dons miraculosos do Espírito Santo, mas o espírito que os tornava semelhantes ao Senhor Jesus
   _Motivo:_ o autor nega que “o Espírito de seu Filho” em Gl 4:6 seja o Espírito Santo
@@ -670,99 +718,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Adam Clarke · Gálatas 1:6** · tema: perda da salvação
-  > Era motivo de admiração para o apóstolo que um povo tão solidamente convertido a Deus tivesse tão depressa naufragado na fé.
-  _Motivo:_ o autor afirma que convertidos verdadeiros naufragaram na fé (possibilidade de se desviar)
-- **Adam Clarke · Gálatas 1:8** · tema: dons
-  > Considerem as terríveis palavras do apóstolo todos aqueles que, pela inconstância de suas próprias mentes, estão prontos a favorecer os devaneios de todo pretenso profeta e profetisa que aparece.
-  _Motivo:_ o autor trata como devaneios e imposturas as pretensas revelações de profetas e profetisas
-- **Adam Clarke · Gálatas 1:24** · tema: sacramentos
-  > E não tem direito de pregar, nem de ministrar os sacramentos da Igreja de Cristo, o homem a quem Deus não enviou, ainda que toda a assembleia dos apóstolos lhe tivesse imposto as mãos.
-  _Motivo:_ posição sobre sacramentos, ordenação e sucessão apostólica
-- **Adam Clarke · Gálatas 2:21** · tema: perda da salvação
-  > Nenhuma pessoa em estado de provação é infalível; o homem pode cair em pecado a qualquer momento, e cairá, se não andar com Deus.
-  _Motivo:_ o autor afirma o estado de provação do crente e o perigo de cair
-- **Adam Clarke · Gálatas 3:2** · tema: dons
-  > Isto pode referir-se aos dons miraculosos do Espírito, que eram muito comuns na igreja apostólica.
-  _Motivo:_ o autor situa os dons miraculosos como característicos da igreja apostólica
-- **Adam Clarke · Gálatas 3:5** · tema: obra do Espírito Santo
-  > O apóstolo refere-se a si mesmo: ele fora o meio de transmitir-lhes o Espírito Santo, e por esse Espírito operara milagres entre eles;
-  _Motivo:_ o autor afirma que o apóstolo era o meio de transmitir o Espírito Santo
-- **Adam Clarke · Gálatas 3:24** · tema: tipologia
-  > Assim, a lei não nos ensinou o conhecimento vivo e salvador; mas, pelos seus ritos e cerimônias, e especialmente pelos seus sacrifícios, encaminhou-nos para Cristo, para que fôssemos justificados pela fé.
-  _Motivo:_ os sacrifícios da lei como figuras que apontam para Cristo
-- **Adam Clarke · Gálatas 3:27** · tema: batismo
-  > Todos vós que crestes em Cristo como o Messias prometido e recebestes o batismo como prova pública de que tínheis recebido Cristo como vosso Senhor e Salvador, vos revestistes de Cristo:
-  _Motivo:_ o autor entende o batismo como prova pública da fé já recebida
-- **Adam Clarke · Gálatas 3:29** · tema: tipologia
-  > aquela herança celestial que era tipificada pela Canaã terrena, até mesmo para os judeus.
-  _Motivo:_ a Canaã terrena como figura da herança celestial
-- **Adam Clarke · Gálatas 3:29** · tema: perda da salvação
-  > Por darem ouvidos a tais mestres, os gálatas perderam a sua religião.
-  _Motivo:_ o autor afirma que é possível perder a salvação/religião
-- **Adam Clarke · Gálatas 3:29** · tema: perda da salvação
-  > Mas é ainda mais estranho que alguém que o sentiu, e que deu na sua vida e no seu procedimento plena prova de que o sentiu, não só o deixe escapar, mas por fim negue que jamais o teve, e até ridicularize a obra da graça no coração!
-  _Motivo:_ o autor afirma que quem experimentou verdadeiramente a graça pode desviar-se
-- **Adam Clarke · Gálatas 3:29** · tema: Israel
-  > Devem eles, então, admirar-se de que Deus os tenha rejeitado? Só Jesus pode restaurá-los, e eles continuam a rejeitá-lo.
-  _Motivo:_ posição sobre a rejeição e a restauração de Israel
-- **Adam Clarke · Gálatas 4:0** · tema: Israel
-  > Mostra também que os gentios que creem são filhos da promessa, como Isaque o foi; e que foram eleitos no lugar dos judeus, que foram lançados fora segundo as Escrituras, {{Gal.4.28-31}}.
-  _Motivo:_ o autor afirma que os gentios foram eleitos no lugar dos judeus, lançados fora
-- **Adam Clarke · Gálatas 4:6** · tema: cristologia
-  > enviou o Espírito, o Espírito Santo, a terceira pessoa dessa Trindade, de seu Filho, Jesus Cristo, a segunda pessoa da Trindade,
-  _Motivo:_ a fonte inverte a ordem (Espírito “segunda pessoa”, Filho “terceira”); corrigido na tradução, conferir
-- **Adam Clarke · Gálatas 4:10** · tema: sábado
-  > Considerais supersticiosamente os sábados e dias particulares que vós mesmos determinastes;
-  _Motivo:_ o autor considera superstição a guarda dos sábados pelos cristãos gálatas
-- **Adam Clarke · Gálatas 4:19** · tema: perda da salvação
-  > Até que recebais uma vez mais nos vossos corações o Espírito e a unção de Cristo, dos quais caístes pela vossa rejeição do espírito do evangelho.
-  _Motivo:_ o autor afirma que os gálatas caíram do Espírito e da unção de Cristo
-- **Adam Clarke · Gálatas 4:24** · tema: tipologia
-  > nem ela dá licença alguma àqueles homens de mente vã e superficial que se esforçam por achar alegorias em cada porção dos escritos sagrados e, pelo que chamam de espiritualizar, que mais propriamente é carnalizar, trouxeram descrédito aos testemunhos de Deus.
-  _Motivo:_ o autor restringe a busca de sentidos figurados nas Escrituras
-- **Adam Clarke · Gálatas 4:24** · tema: tipologia
-  > No qual a lei foi promulgada; que era tipificado por Agar, a escrava de Abraão.
-  _Motivo:_ Agar como tipo do Sinai e da antiga aliança
-- **Adam Clarke · Gálatas 4:26** · tema: tipologia
-  > Há uma Jerusalém terrena, mas essa Jerusalém terrena tipifica uma Jerusalém celestial:
-  _Motivo:_ Jerusalém terrena como tipo da celestial/igreja
-- **Adam Clarke · Gálatas 4:29** · tema: ofensivo
-  > Assim os judeus, em todo lugar, perseguem os cristãos; e mostram com isso que são antes da posteridade de Agar do que da de Sara.
-  _Motivo:_ generalização negativa sobre os judeus
-- **Adam Clarke · Gálatas 4:30** · tema: Israel
-  > Ora, que a Jerusalém atual e os seus filhos serão lançados fora do favor de Deus e não serão herdeiros com o filho da livre:
-  _Motivo:_ posição sobre a rejeição de Israel
-- **Adam Clarke · Gálatas 4:31** · tema: Israel
-  > e que em breve Deus os entregará a um longo e penoso cativeiro;
-  _Motivo:_ interpretação profética sobre o destino dos judeus
-- **Adam Clarke · Gálatas 4:31** · tema: obra do Espírito Santo
-  > está num estado pior do que o da infância aquele que não nasceu de novo pelo poder do Espírito Santo.
-  _Motivo:_ o autor trata do novo nascimento pelo Espírito Santo
-- **Adam Clarke · Gálatas 5:4** · tema: perda da salvação
-  > haviam apostatado do evangelho como sistema de religião e tinham perdido a graça comunicada às suas almas, pela qual eram preservados num estado de salvação.
-  _Motivo:_ o autor afirma que os gálatas perderam a graça e o estado de salvação
-- **Adam Clarke · Gálatas 5:4** · tema: perda da salvação
-  > Eles tinham, portanto, em todos os sentidos da palavra, caído da graça; e se alguns deles chegaram a se levantar de novo é mais do que podemos dizer.
-  _Motivo:_ o autor afirma a queda da graça e a incerteza da restauração
-- **Adam Clarke · Gálatas 5:5** · tema: obra do Espírito Santo
-  > podemos afirmar com segurança que nunca houve um verdadeiro cristão que não tivesse a inspiração do Espírito Santo de Deus.
-  _Motivo:_ o autor afirma que todo verdadeiro cristão tem a inspiração do Espírito Santo
-- **Adam Clarke · Gálatas 5:10** · tema: perda da salvação
-  > de que recuareis a tempo e recuperareis a graça que perdestes.
-  _Motivo:_ o autor fala da graça perdida e recuperável
-- **Adam Clarke · Gálatas 5:16** · tema: obra do Espírito Santo
-  > Recuperai aquele Espírito de Deus que entristecestes e perdestes; retomai aquela religião espiritual que abandonastes.
-  _Motivo:_ o autor afirma que os gálatas perderam o Espírito de Deus
-- **Adam Clarke · Gálatas 5:17** · tema: perda da salvação
-  > Deus continua ainda a contender convosco, apesar da vossa apostasia, mostrando-vos de onde caístes e incitando-vos a voltar para ele; mas a vossa própria obstinação torna tudo ineficaz
-  _Motivo:_ o autor aplica o conflito carne × Espírito a apóstatas e afirma que a obstinação humana torna ineficaz a ação de Deus
-- **Adam Clarke · Gálatas 5:17** · tema: obra do Espírito Santo
-  > Quem pode supor que ele diz isto de cristãos maduros?
-  _Motivo:_ o autor nega que o conflito carne × Espírito descreva o cristão maduro
-- **Adam Clarke · Gálatas 5:24** · tema: obra do Espírito Santo
-  > Por onde vemos que Deus plenamente se propôs salvar todos os que creem em Cristo de todo pecado, seja exterior, seja interior
-  _Motivo:_ o autor ensina a libertação de todo pecado interior (santificação inteira)
 - **Jamieson, Fausset e Brown · Gálatas 1:8** · tema: dons
   > Uma nova revelação, ainda que aparentemente acreditada por milagres, não deve ser recebida se contradiz a revelação já existente.
   _Motivo:_ critério do autor para julgar novas revelações e milagres
@@ -775,4 +730,43 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Gálatas 1:16** · tema: obra do Espírito Santo
   > Dentro de mim, no mais íntimo da minha alma, pelo Espírito Santo ({{Gal.2.20}}).
   _Motivo:_ revelação interior de Cristo pelo Espírito
+- **Jamieson, Fausset e Brown · Gálatas 2:8** · tema: obra do Espírito Santo
+  > Isto é, tornou a palavra pregada eficaz para a conversão, não só por milagres sensíveis, mas pelo poder secreto e poderoso do Espírito Santo.
+  _Motivo:_ o Espírito como agente da conversão pela palavra pregada
+- **Jamieson, Fausset e Brown · Gálatas 2:11** · tema: inspiração
+  > Os apóstolos nem sempre estavam inspirados; mas sempre o estavam ao escrever as Escrituras.
+  _Motivo:_ o autor afirma que os apóstolos não falavam sempre inspirados
+- **Jamieson, Fausset e Brown · Gálatas 2:12** · tema: inspiração
+  > Homens: talvez a opinião de Tiago (na qual ele não era infalível, não mais do que Pedro) fosse a de que os convertidos judeus ainda deviam observar as ordenanças judaicas
+  _Motivo:_ o autor atribui a Tiago opinião falível e inclinação ao legalismo
+- **Jamieson, Fausset e Brown · Gálatas 2:19** · tema: tipologia
+  > mas deve dar lugar a Cristo, a quem prefigura como seu alvo e fim ({{Rom.10.4}})
+  _Motivo:_ a lei como figura que aponta para Cristo
+- **Jamieson, Fausset e Brown · Gálatas 4:5** · tema: predestinação
+  > O grego implica a conveniência da coisa, como havia muito predestinada por Deus.
+  _Motivo:_ o autor apresenta a adoção como predestinada por Deus
+- **Jamieson, Fausset e Brown · Gálatas 4:6** · tema: predestinação
+  > Deus, assim, enviando o seu Espírito no tempo devido, confere de fato aquela filiação que ele já considerava uma realidade presente (“sois”) por causa do seu propósito, mesmo antes que se tivesse cumprido de fato.
+  _Motivo:_ filiação já tida como realidade no propósito eletivo de Deus antes da conversão
+- **Jamieson, Fausset e Brown · Gálatas 4:6** · tema: obra do Espírito Santo
+  > Além disso, assim como o Espírito de Deus procede de Deus Pai, assim o Espírito do Filho procede do Filho; de modo que o Espírito Santo, como diz o Credo, “procede do Pai e do Filho”.
+  _Motivo:_ afirma a dupla procedência do Espírito Santo (filioque)
+- **Jamieson, Fausset e Brown · Gálatas 4:6** · tema: obra do Espírito Santo
+  > Aqui o ESPÍRITO é considerado como o agente na oração, e o crente como o seu órgão.
+  _Motivo:_ posição sobre a obra do Espírito Santo na oração do crente
+- **Jamieson, Fausset e Brown · Gálatas 4:9** · tema: predestinação
+  > Eles não conheceram e amaram primeiro a Deus; mas Deus primeiro, no seu amor eletivo, os conheceu e amou como seus, e por isso os atraiu ao conhecimento salvador de si mesmo
+  _Motivo:_ eleição: o amor eletivo de Deus como causa da atração ao conhecimento salvador
+- **Jamieson, Fausset e Brown · Gálatas 4:10** · tema: sábado
+  > Isto não é incompatível com a observância do sábado, ou do dia do Senhor cristão, como obrigatória, embora não como obra
+  _Motivo:_ o autor defende a observância de um dia (sábado/domingo) como obrigatória para os cristãos
+- **Jamieson, Fausset e Brown · Gálatas 4:15** · tema: ofensivo
+  > Depois mudaram logo, com a volubilidade que é igualmente característica dos celtas.
+  _Motivo:_ generalização depreciativa sobre um povo (os celtas)
+- **Jamieson, Fausset e Brown · Gálatas 4:26** · tema: escatologia
+  > Aqui, “a teocracia messiânica, que antes da segunda vinda de Cristo é a Igreja, e depois dela, o reino de glória de Cristo” [MEYER].
+  _Motivo:_ posição escatológica sobre a Igreja e o reino após a segunda vinda
+- **Jamieson, Fausset e Brown · Gálatas 4:27** · tema: escatologia
+  > Isaías fala primariamente da restauração de Israel após as suas longas calamidades
+  _Motivo:_ interpretação da profecia sobre a restauração de Israel
 
