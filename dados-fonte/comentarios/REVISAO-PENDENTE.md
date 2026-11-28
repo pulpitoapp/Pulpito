@@ -160,69 +160,18 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · 2 Timóteo 1:6** · tema: dons
-  > Não implica que alguma influência misteriosa tivesse saído das mãos dos que o ordenaram, comunicando a Timóteo alguma santidade que ele não tivesse antes.
-  _Motivo:_ o autor entende que o dom não foi comunicado pela imposição de mãos, apenas reconhecido na ordenação
-- **Albert Barnes · 2 Timóteo 1:9** · tema: perda da salvação
-  > Ele nos trouxe a um estado em que a salvação é tão certa que Paulo podia falar dela como se já estivesse feita.
-  _Motivo:_ pode sugerir salvação garantida (perseverança dos santos)
-- **Albert Barnes · 2 Timóteo 1:9** · tema: predestinação
-  > assim também o propósito eterno a respeito da nossa salvação não pode ter sido formado porque ele previu que realizaríamos obras tais que fossem razão para nos escolher.
-  _Motivo:_ o autor afirma eleição eterna independente da presciência; conferir se implica eleição incondicional
-- **Albert Barnes · 2 Timóteo 1:9** · tema: predestinação
-  > A coisa era tão certa nos propósitos divinos que se podia dizer que já estava feita.
-  _Motivo:_ certeza da salvação no decreto divino; conferir com o ensino sobre eleição e livre-arbítrio
-- **Albert Barnes · 2 Timóteo 1:12** · tema: perda da salvação
-  > Ele era poderoso para guardar tudo o que Paulo confiara aos seus cuidados, e não permitiria que ele se perdesse.
-  _Motivo:_ pode sugerir que o crente não pode se perder
-- **Albert Barnes · 2 Timóteo 1:12** · tema: perda da salvação
-  > as suas promessas de que guardará todos os que nele confiam (comp. {{Jhn.10.27-29}});
-  _Motivo:_ uso de Jo 10:27-29 que pode apontar para perseverança garantida
-- **Albert Barnes · 2 Timóteo 1:18** · tema: ofensivo
-  > Os papistas, de fato, argumentam a partir disto em favor da oração pelos mortos
-  _Motivo:_ termo depreciativo para católicos (“papistas”)
-- **Albert Barnes · 2 Timóteo 2:0** · tema: perda da salvação
-  > Os que eram verdadeiramente seus eram conhecidos e não apostatariam,
-  _Motivo:_ afirma que os verdadeiramente salvos não podem apostatar (perseverança garantida)
-- **Albert Barnes · 2 Timóteo 2:10** · tema: predestinação
-  > A salvação deles, embora fossem eleitos, não podia ser assegurada sem os devidos esforços.
-  _Motivo:_ posição sobre a eleição: os eleitos precisam de esforço para alcançar a salvação
-- **Albert Barnes · 2 Timóteo 2:13** · tema: predestinação
-  > A promessa é que aquele que crê será salvo, e não há propósito de salvar senão os que levam vida santa.
-  _Motivo:_ nega que a eleição garanta a salvação independentemente da conduta
-- **Albert Barnes · 2 Timóteo 2:13** · tema: predestinação
-  > Que ninguém suponha, pois, que, por ser eleito, está seguro, se vive no pecado.
-  _Motivo:_ adverte que o eleito que vive no pecado não está seguro
-- **Albert Barnes · 2 Timóteo 2:13** · tema: predestinação
-  > O propósito eletivo de Deus, de fato, torna a salvação certa; mas apenas para os que levam vida justa.
-  _Motivo:_ afirma que o propósito eletivo de Deus torna a salvação certa (eleição calvinista moderada)
-- **Albert Barnes · 2 Timóteo 2:19** · tema: perda da salvação
-  > Ele pode separar os seus amigos de todos os outros, e o seu cuidado constante se estenderá a todos os que são verdadeiramente seus, para guardá-los de cair.
-  _Motivo:_ sugere preservação garantida dos verdadeiramente salvos
-- **Albert Barnes · 2 Timóteo 2:19** · tema: perda da salvação
-  > é claro que ele quis dizer que era uma das coisas fundamentais da religião que Deus conhecia os que eram o seu próprio povo e que os preservaria do perigo de naufragarem na fé.
-  _Motivo:_ afirma que Deus preservará os seus de naufragar na fé (perseverança garantida)
-- **Albert Barnes · 2 Timóteo 2:25** · tema: predestinação
-  > Tomam esta posição de oposição à verdade com a intenção de não se converterem; e esta é a razão por que não se convertem.
-  _Motivo:_ interpretação própria do autor que põe na vontade humana a causa de não se converterem
-- **Albert Barnes · 2 Timóteo 3:5** · tema: escatologia
-  > Todas estas coisas a que ele aqui se refere têm sido praticadas e toleradas naquela igreja apóstata, ao passo que nenhum corpo de homens, em tempo algum, foi mais zeloso em manter uma aparência de piedade, isto é, em conservar as formas da religião.
-  _Motivo:_ o autor identifica a apostasia dos últimos dias (2Ts 2; 1Tm 4) com uma igreja histórica determinada (subentende-se a Igreja Romana)
-- **Albert Barnes · 2 Timóteo 3:6** · tema: ofensivo
-  > Há sempre mulheres de espírito fraco em número suficiente em qualquer comunidade para dar oportunidade à prática destes artifícios
-  _Motivo:_ generalização depreciativa sobre as mulheres como alvo fácil do erro
-- **Albert Barnes · 2 Timóteo 3:9** · tema: escatologia
-  > Na Reforma, sob Lutero, esse ponto foi alcançado quando os ensinos da grande apostasia foram vistos como “loucura”, e quando o intelecto desperto do mundo já não permitiria que ela “fosse mais avante”, e se levantou e a lançou fora.
-  _Motivo:_ o autor aplica a profecia da grande apostasia ao sistema combatido pela Reforma
-- **Albert Barnes · 2 Timóteo 3:9** · tema: escatologia
-  > Quanto ao tempo a que o apóstolo se referia nesta descrição, já se observou ({{2Ti.3.1}}) que provavelmente era aquela grande apostasia dos “últimos dias”, que ele descreveu em {{2Th.2}} e {{1Ti.4}}.
-  _Motivo:_ interpretação da apostasia dos últimos dias como um grande sistema histórico de iniquidade que “cobriria o mundo”
-- **Albert Barnes · 2 Timóteo 3:16** · tema: inspiração
-  > Isto se refere propriamente ao Antigo Testamento, e não deve ser aplicado a nenhuma parte do Novo Testamento, a não ser que se possa mostrar que essa parte já estava escrita então e estava incluída sob o nome geral de Escrituras.
-  _Motivo:_ o autor restringe “toda a Escritura” ao Antigo Testamento
-- **Albert Barnes · 2 Timóteo 3:16** · tema: inspiração
-  > Tudo o que é necessário sustentar é que os escritores sagrados foram guardados do erro nos assuntos que eram objeto da sua própria observação, ou que pertenciam à memória; e que lhes foram comunicadas diretamente pelo Espírito de Deus verdades a que nunca poderiam ter chegado pelo exercício, sem auxílio, da sua própria mente.
-  _Motivo:_ o autor deixa em aberto se a inspiração se estende às palavras e adota uma definição mínima de inspiração
+- **Albert Barnes · Tito 2:10** · tema: ofensivo
+  > isto é, não devia furtar — vício a que, como todos sabem, os servos, e especialmente os escravos, estão particularmente expostos.
+  _Motivo:_ generalização depreciativa sobre servos e escravos
+- **Albert Barnes · Tito 2:11** · tema: predestinação
+  > que ninguém foi excluído da oferta; que se fez provisão para todos, e todos podiam vir e ser salvos.
+  _Motivo:_ o autor afirma a oferta universal da salvação (posição sobre eleição; concorda com o critério)
+- **Albert Barnes · Tito 2:13** · tema: cristologia
+  > Pouca dúvida pode haver, se alguma, de que por “o grande Deus” o apóstolo se referia aqui ao Senhor Jesus, pois não é doutrina do Novo Testamento que Deus mesmo, como tal, ou em distinção do seu Filho encarnado, aparecerá no último dia.
+  _Motivo:_ posição sobre a pessoa de Cristo e a manifestação de Deus no último dia
+- **Albert Barnes · Tito 2:13** · tema: cristologia
+  > Se assim é, então isto fornece uma prova importante da divindade de Cristo.
+  _Motivo:_ o autor usa a passagem como prova da divindade de Cristo
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -706,6 +655,45 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 2 Timóteo 1:14** · tema: obra do Espírito Santo
   > Esse Espírito que habita em ti tornará essas verdades eficazes para a tua própria salvação e te capacitará a pregá-las para a salvação das almas de outros.
   _Motivo:_ o autor descreve a ação do Espírito que habita no crente
+- **Adam Clarke · 2 Timóteo 2:1** · tema: obra do Espírito Santo
+  > Embora o sentido genuíno da palavra graça seja favor, ela muitas vezes implica um princípio ativo comunicado por Deus: luz que orienta como agir e poder que capacita a agir segundo essa luz.
+  _Motivo:_ o autor define a graça como princípio ativo comunicado por Deus
+- **Adam Clarke · 2 Timóteo 2:10** · tema: predestinação
+  > Por amor dos gentios, escolhidos pela bondade de Deus para gozar todos os privilégios outrora possuídos pelos judeus e, além destes, todas as bênçãos do evangelho: a salvação de Cristo aqui e a glória eterna no porvir.
+  _Motivo:_ o autor interpreta os “escolhidos” como os gentios em conjunto (eleição coletiva)
+- **Adam Clarke · 2 Timóteo 2:13** · tema: perda da salvação
+  > Se negarmos a fé e apostatarmos, ele permanece o mesmo, tão fiel às suas ameaças quanto às suas promessas; ele não pode negar-se, isto é, agir contrariamente a si mesmo.
+  _Motivo:_ o autor trata da possibilidade de apostasia e das ameaças de Deus contra o apóstata
+- **Adam Clarke · 2 Timóteo 2:19** · tema: religioes
+  > Em muitas das mesquitas maometanas as paredes são cobertas de inscrições, que ordinariamente são sentenças tiradas do Alcorão, relativas à majestade de Deus ou à natureza do seu culto.
+  _Motivo:_ o autor usa inscrições islâmicas do Alcorão como ilustração do texto
+- **Adam Clarke · 2 Timóteo 2:26** · tema: religioes
+  > Citarei uma apenas como curiosidade, sem supor que seja imediatamente aplicável à ilustração do texto.
+  _Motivo:_ o autor transcreve longamente inscrições islâmicas (profissão de fé muçulmana) de uma moeda mogol
+- **Adam Clarke · 2 Timóteo 3:1** · tema: escatologia
+  > Isto muitas vezes significa os dias do Messias, e às vezes se estende na sua significação até a destruição de Jerusalém, pois esses foram propriamente os últimos dias do Estado judaico.
+  _Motivo:_ o autor interpreta os “últimos dias” como a era do Messias ou a destruição de Jerusalém
+- **Adam Clarke · 2 Timóteo 3:2** · tema: ofensivo
+  > A descrição deste e dos versículos seguintes, os papistas a aplicam aos protestantes; os protestantes, por sua vez, a aplicam aos papistas; Schoettgen, aos judeus; e outros, aos hereges em geral.
+  _Motivo:_ uso do termo depreciativo “papistas”
+- **Adam Clarke · 2 Timóteo 3:4** · tema: ofensivo
+  > como os escoceses de 1648, que entregaram nas mãos dos seus inimigos o seu infeliz compatriota e rei, Carlos I; uma mancha que nenhum decurso de séculos pode apagar.
+  _Motivo:_ juízo depreciativo sobre os escoceses como povo
+- **Adam Clarke · 2 Timóteo 3:6** · tema: ofensivo
+  > Entre os judeus há casos notáveis deste tipo registrados, e não poucos entre os bem nutridos monges da Igreja romana.
+  _Motivo:_ expressões depreciativas sobre judeus e monges católicos
+- **Adam Clarke · 2 Timóteo 3:9** · tema: ofensivo
+  > É o papismo ou o protestantismo essa religião?
+  _Motivo:_ uso do termo depreciativo “papismo”
+- **Adam Clarke · 2 Timóteo 3:14** · tema: perda da salvação
+  > Nenhum homem, por mais bem instruído que esteja nas coisas de Deus ou firmado na graça divina, está fora do alcance da tentação, da apostasia e da ruína final; daí a necessidade de vigiar em oração, depender de Deus, continuar na fé e perseverar até o fim.
+  _Motivo:_ o autor afirma que mesmo o firmado na graça pode apostatar e perder-se
+- **Adam Clarke · 2 Timóteo 3:16** · tema: inspiração
+  > 2. Que Deus deu toda a matéria, deixando os escritores inspirados com a sua própria linguagem; e daí a grande variedade de estilo e os diferentes modos de expressão.
+  _Motivo:_ o autor expõe teorias sobre o modo da inspiração (verbal x de conteúdo)
+- **Adam Clarke · 2 Timóteo 3:17** · tema: obra do Espírito Santo
+  > Nenhum ministro formado pelo homem pode jamais ser tal como aqui se exige. A escola de Cristo, e somente ela, pode formar tal pregador.
+  _Motivo:_ o autor afirma que só Deus forma o verdadeiro pregador, não a formação humana
 - **Adam Clarke · 2 Timóteo 4:5** · tema: perda da salvação
   > É possível ser surpreendido numa falta, negligenciar o próprio dever e perder a própria alma.
   _Motivo:_ o autor afirma que o crente pode perder a alma se não vigiar
@@ -718,76 +706,100 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · 2 Timóteo 4:22** · tema: cristologia
   > Esta é uma oração dirigida a Cristo por um dos mais eminentes dos seus apóstolos; mais uma prova da falsidade da afirmação de que nunca se oferece oração a Cristo no Novo Testamento.
   _Motivo:_ o autor defende a oração dirigida a Cristo (posição sobre a pessoa de Cristo)
-- **Jamieson, Fausset e Brown · 1 Timóteo 1:9** · tema: obra do Espírito Santo
-  > Mas como o justificado muitas vezes não se entrega inteiramente à direção interior do Espírito, ele precisa moralmente da lei exterior para lhe mostrar o seu pecado e as exigências de Deus.
-  _Motivo:_ a justiça comunicada pelo Espírito para santificação e a direção interior do Espírito em relação à lei
-- **Jamieson, Fausset e Brown · 1 Timóteo 1:12** · tema: predestinação/eleição
-  > Ele predeterminou e previu que eu seria fiel ao encargo que me foi confiado.
-  _Motivo:_ o autor fala de predeterminação divina da fidelidade de Paulo
-- **Jamieson, Fausset e Brown · 1 Timóteo 1:12** · tema: predestinação/eleição
-  > “designando-me (nos seus soberanos propósitos de graça) para o ministério”
-  _Motivo:_ propósitos soberanos de graça na designação de Paulo
-- **Jamieson, Fausset e Brown · 1 Timóteo 1:18** · tema: dons
-  > As indicações dadas por profetas a teu respeito na tua ordenação
-  _Motivo:_ profecia na ordenação e escolha de bispos por revelação do Espírito Santo
-- **Jamieson, Fausset e Brown · 1 Timóteo 1:19** · tema: perda da salvação
-  > O grego não implica que alguém que uma vez teve fé naufrague nela, mas que os que rejeitam a boa consciência “naufragam quanto à fé”.
-  _Motivo:_ o autor nega que quem teve fé possa naufragar nela
-- **Jamieson, Fausset e Brown · 1 Timóteo 1:20** · tema: dons
-  > Embora os apóstolos tivessem o poder de excomunhão, acompanhado de castigos corporais enviados milagrosamente ({{2Co.10.8}}), não se segue que os ministros falíveis de agora tenham algum poder, salvo o de excluir da comunhão da igreja os que vivem notoriamente mal.
-  _Motivo:_ o autor restringe aos apóstolos os poderes milagrosos ligados à disciplina
-- **Jamieson, Fausset e Brown · 1 Timóteo 2:4** · tema: predestinação/eleição
-  > mas “quer que todos os homens sejam salvos” implica a possibilidade de o homem aceitar a salvação (pela graça preveniente de Deus) ou rejeitá-la (pela própria perversidade do homem).
-  _Motivo:_ o autor afirma a vontade salvífica universal e a possibilidade de rejeitar a graça
-- **Jamieson, Fausset e Brown · 1 Timóteo 2:6** · tema: predestinação/eleição
-  > A unicidade do Mediador, que envolve a universalidade da redenção (da qual, porém, só a fé se apropria), era o grande assunto do testemunho cristão
-  _Motivo:_ redenção universal apropriada pela fé
-- **Jamieson, Fausset e Brown · 1 Timóteo 2:15** · tema: tipologia
-  > assim como na profecia original ({{Gen.3.15-16}}) a promessa da “Semente da mulher” (o Salvador) está em íntima conexão com a condenação da mulher à “dor” ao “dar à luz filhos”
-  _Motivo:_ a Semente da mulher de Gn 3:15 como anúncio do Salvador
-- **Jamieson, Fausset e Brown · 1 Timóteo 2:15** · tema: dons
-  > O caso de {{Act.21.9}} foi sem dúvida em particular, não em público.
-  _Motivo:_ o autor restringe ao âmbito particular a profecia das filhas de Filipe
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:1** · tema: escatologia
-  > A apostasia havia de ser dentro da Igreja, tornando-se a fiel uma meretriz.
-  _Motivo:_ interpretação da apostasia dos últimos tempos e da meretriz como a Igreja apóstata
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:3** · tema: escatologia
-  > assim os elementos judaizantes de Roma ({{1Ti.4.3}}) serão por fim combinados com o anticristianismo aberto e sábio segundo o mundo do falso profeta ou besta
-  _Motivo:_ identifica Roma com a meretriz e prediz sua união com a besta/falso profeta do Apocalipse
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:5** · tema: ceia
-  > Assim como na Ceia do Senhor a oração de ação de graças santifica os elementos, separando-os da sua posição naturalmente alheia em relação ao mundo espiritual, e transferindo-os para a sua verdadeira relação com a nova vida
-  _Motivo:_ posição sobre a consagração dos elementos da Ceia
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:10** · tema: predestinação
-  > Ele é o Salvador de todos os homens potencialmente ({{1Ti.1.15}}); só dos crentes, efetivamente.
-  _Motivo:_ distinção entre salvação potencial e efetiva
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:13** · tema: dons
-  > Os Evangelhos e as Epístolas do Novo Testamento, sendo reconhecidos como inspirados por aqueles que tinham o dom de discernir os espíritos
-  _Motivo:_ atribui ao dom de discernir espíritos o reconhecimento do cânon
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: dons
-  > O carisma, ou dom espiritual, é o do Espírito que o habilitava para “a obra de um evangelista” ({{Eph.4.11}}; {{2Ti.4.5}}), ou talvez o dom de discernir os espíritos
-  _Motivo:_ natureza do dom de Timóteo e dependência da vontade humana para mantê-lo vivo
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: dons
-  > Isto é, pelo Espírito Santo, na sua ordenação geral, ou então na sua consagração para a sé especial de Éfeso, falando pelos profetas
-  _Motivo:_ profecia na ordenação e conceito de sé episcopal
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: obra do Espírito Santo
-  > “Por” ({{2Ti.1.6}}) indica que a imposição das mãos de Paulo foi o instrumento real da sua concessão.
-  _Motivo:_ a imposição de mãos do apóstolo como instrumento da concessão do dom
-- **Jamieson, Fausset e Brown · 1 Timóteo 4:14** · tema: sacramentos
-  > Assim como o presidente da sinagoga, assim só o bispo da Igreja podia ordenar, agindo como representante e em nome de todo o presbitério [VITRINGA].
-  _Motivo:_ defesa da ordenação episcopal (modelo anglicano)
-- **Jamieson, Fausset e Brown · 1 Timóteo 5:9** · tema: sacramentos
-  > Como viúva (isto é, da ordem eclesiástica da viuvez; uma espécie de presbitério feminino), não seja inscrita (no catálogo) nenhuma que tenha menos de sessenta anos.
-  _Motivo:_ o autor sustenta uma ordem eclesiástica de viúvas “presbíteras”, espécie de presbitério feminino
-- **Jamieson, Fausset e Brown · 1 Timóteo 5:12** · tema: ofensivo
-  > Isto é inteiramente distinto dos votos antinaturais de celibato que Roma impõe a mulheres jovens em idade de casar.
-  _Motivo:_ polêmica contra a Igreja de Roma
-- **Jamieson, Fausset e Brown · 1 Timóteo 5:18** · tema: inspiração
-  > estará com isso reconhecendo o Evangelho de Lucas, seu próprio auxiliar (donde se vê a adequação não intencional da citação), como Escritura inspirada. Penso que esta é a opinião correta.
-  _Motivo:_ posição sobre Paulo citar Lucas como Escritura
-- **Jamieson, Fausset e Brown · 1 Timóteo 5:21** · tema: predestinação
-  > Não só “eleitos” (segundo o propósito eterno de Deus) em contraposição aos anjos réprobos ({{2Pe.2.4}})
-  _Motivo:_ eleição dos anjos segundo o propósito eterno e anjos “réprobos”
-- **Jamieson, Fausset e Brown · 1 Timóteo 5:24** · tema: escatologia
-  > Isto só se poderia dizer do juízo final ({{1Co.4.5}}; portanto, a referência que ALFORD faz deste versículo ao juízo de Timóteo na escolha de anciãos deve estar errada)
-  _Motivo:_ aplicação do texto ao juízo final
+- **Adam Clarke · Tito 3:1** · tema: ofensivo
+  > Para um conselho como o que aqui se dá, o conhecido caráter dos cretenses é razão suficiente: “Eram sempre mentirosos, feras ferozes e glutões preguiçosos.”
+  _Motivo:_ o autor aplica aos cretenses como povo o caráter de mentirosos, feras e glutões
+- **Adam Clarke · Tito 3:9** · tema: ofensivo
+  > Por que os africanos têm os pés largos?
+  _Motivo:_ citação de questões rabínicas com estereótipos sobre povos (babilônios, africanos)
+- **Adam Clarke · Tito 3:14** · tema: ofensivo
+  > que eram, por natureza e por prática, glutões preguiçosos.
+  _Motivo:_ o autor qualifica os cretenses como povo de glutões preguiçosos por natureza
+- **Adam Clarke · Tito 3:5** · tema: batismo
+  > O batismo é apenas um sinal e, portanto, nunca deve ser separado da coisa significada; mas é um rito ordenado pelo próprio Deus e, portanto, a coisa significada nunca deve ser esperada sem ele.
+  _Motivo:_ o autor interpreta a lavagem da regeneração como o batismo com água e o põe como condição ordinária da graça
+- **Adam Clarke · Tito 3:5** · tema: batismo
+  > O batismo nada muda; a graça significada por ele é que limpa e purifica. Os que pensam que o batismo é a regeneração não conhecem as Escrituras nem o poder de Deus; portanto, erram grandemente.
+  _Motivo:_ o autor nega a regeneração batismal
+- **Adam Clarke · Tito 3:5** · tema: obra do Espírito Santo
+  > Pela renovação do Espírito Santo devemos entender não apenas a profissão de estar obrigado a viver uma vida nova, mas a graça que renova o coração e nos capacita a viver assim; de modo que aqui se têm em vista as influências renovadoras.
+  _Motivo:_ o autor define a renovação do Espírito Santo como graça que renova o coração
+- **Adam Clarke · Tito 3:6** · tema: batismo
+  > O qual ele derramou sobre nós, assim como a água era derramada sobre eles no batismo, ao qual há aqui uma alusão manifesta; mas, como esta às vezes era apenas aspergida sobre a pessoa, o dom celestial foi derramado não em gotas, mas πλουσιως, ricamente, em grande abundância.
+  _Motivo:_ o autor relaciona o derramamento do Espírito ao modo do batismo com água (derramamento/aspersão)
+- **Adam Clarke · Tito 3:6** · tema: batismo
+  > O batismo nada é em si mesmo; e não teria havido derramamento do Espírito Santo se não houvesse um Cristo que salva e faz expiação.
+  _Motivo:_ o autor afirma que o batismo nada é em si mesmo
+- **Adam Clarke · Tito 3:7** · tema: expiação
+  > pois o termo “justificação” deve ser tomado aqui como abrangendo toda a obra da graça de Cristo no coração, a fim de prepará-lo para a glória eterna.
+  _Motivo:_ o autor define justificação como obra interior da graça, não como justiça atribuída
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:3** · tema: escatologia
+  > quando o aceitarem, o coração dos filhos estará apenas voltando à fé de seus pais
+  _Motivo:_ o autor prevê a futura conversão dos judeus a Cristo (Israel)
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:6** · tema: dons
+  > A graça espiritual recebida para o seu ofício ministerial, ou na sua ordenação original, ou na sua consagração ao ofício particular de superintender a Igreja de Éfeso
+  _Motivo:_ o autor entende o “dom de Deus” como graça conferida na ordenação
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:6** · tema: sacramentos
+  > Assim também, nas ordenações feitas por um bispo em nossos dias, ele realiza o ato principal; os presbíteros se unem a ele na imposição das mãos.
+  _Motivo:_ o autor usa o texto para apoiar a ordenação episcopal de sua igreja
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:7** · tema: obra do Espírito Santo
+  > O “poder” é o acompanhamento invariável do dom do Espírito Santo.
+  _Motivo:_ afirmação sobre o dom do Espírito Santo e o poder
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:7** · tema: dons
+  > Estes três dons são preferíveis a quaisquer poderes miraculosos que sejam.
+  _Motivo:_ o autor compara os dons com os poderes miraculosos
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:9** · tema: predestinação
+  > precede o seu efetivo “chamado” de nós no tempo devido, com um chamado tornado eficaz para nós pelo Espírito Santo
+  _Motivo:_ o autor fala de salvação no propósito eterno anterior ao chamado e de chamado “eficaz”
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:9** · tema: predestinação
+  > Não tendo em conta as nossas obras na sua eleição e no seu chamado da graça
+  _Motivo:_ eleição e chamado da graça
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:9** · tema: predestinação
+  > mas inteiramente por causa do seu amor gratuito e eletivo [TEODORETO e CALVINO]
+  _Motivo:_ eleição pelo amor gratuito de Deus, citando Calvino
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:9** · tema: predestinação
+  > Sendo os crentes considerados por Deus como estando NELE, com quem o Pai faz a aliança da salvação
+  _Motivo:_ aliança eterna da salvação entre o Pai e Cristo em favor dos crentes
+- **Jamieson, Fausset e Brown · 2 Timóteo 1:14** · tema: obra do Espírito Santo
+  > O Espírito que habita em nós nos capacita a guardar, contra os ladrões da alma, o depósito da sua palavra que Deus nos confiou.
+  _Motivo:_ o Espírito que habita no crente e o capacita
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:10** · tema: predestinação
+  > tanto os eleitos de Deus ainda não convertidos como os que já o estão.
+  _Motivo:_ o autor fala de eleitos definidos antes da conversão
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:11** · tema: batismo
+  > o aoristo grego implica um estado em que se entrou de uma vez por todas, no passado, no momento da regeneração, {{Rom.6.3-4}}; {{Rom.6.8}}; {{Col.2.12}}
+  _Motivo:_ liga o morrer com Cristo à regeneração, citando textos sobre o batismo
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:11** · tema: dons
+  > talvez proferida primeiro por algum dos “profetas” cristãos na assembleia pública ({{1Co.14.26}})
+  _Motivo:_ menção ao dom de profecia na assembleia primitiva
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:12** · tema: escatologia
+  > O privilégio peculiar da Igreja eleita, que agora sofre com Cristo, de depois reinar com ele
+  _Motivo:_ reinado com Cristo como privilégio além da salvação, citando {{Rev.20.4-5}} (milênio)
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:19** · tema: predestinação
+  > ela é composta dos eleitos que “o Senhor conhece” (reconhece, {{Psa.1.6}}; {{Mat.7.23}}; {{Jhn.10.14}}; {{1Co.8.3}}) como “seus”, e que perseveram até o fim, embora outros “se desviem da fé”
+  _Motivo:_ perseverança dos eleitos apresentada como garantida, com citações de {{Jhn.10.28}} e {{1Jn.2.19}}
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:19** · tema: predestinação
+  > Isto contrasta bem com o desvio da fé por parte dos réprobos, {{2Ti.2.18}}.
+  _Motivo:_ classifica os que se desviam como “réprobos”
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:19** · tema: predestinação
+  > Deus escolhe e conhece os seus eleitos; a nossa parte é crer e, pelo Espírito, apartar-nos de toda iniquidade
+  _Motivo:_ eleição divina e responsabilidade humana
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:20** · tema: tipologia
+  > “A arca de Noé é um tipo da Igreja; como na primeira estavam juntos o leopardo e o cabrito, o lobo e o cordeiro, assim na segunda estão os justos e os pecadores
+  _Motivo:_ a arca de Noé como tipo da Igreja (citação de Jerônimo)
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:20** · tema: predestinação
+  > ({{Pro.16.4}}; {{Rom.9.17-23}}).
+  _Motivo:_ os “vasos para desonra” ligados a textos usados para a reprovação
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:25** · tema: predestinação
+  > Este, não o homem, mas somente Deus pode “dar” ({{Act.5.31}}).
+  _Motivo:_ o arrependimento como dom exclusivo de Deus
+- **Jamieson, Fausset e Brown · 2 Timóteo 2:26** · tema: predestinação
+  > É Deus quem vai adiante, dando o arrependimento ({{2Ti.2.25}}); então a obra do seu servo, que vem em seguida, é certamente coroada de êxito
+  _Motivo:_ a obra de Deus que vai adiante tornaria certo o êxito da conversão
+- **Jamieson, Fausset e Brown · Tito 1:1** · tema: predestinação/eleição
+  > eles não se tornam eleitos pela sua fé, mas recebem a fé, e assim se tornam crentes, porque são eleitos.
+  _Motivo:_ o autor afirma eleição incondicional desde a eternidade, com a fé decorrente da preordenação divina
+- **Jamieson, Fausset e Brown · Tito 1:12** · tema: ofensivo
+  > “Cretizar” era proverbial para mentir, como “corintizar” o era para ser dissoluto.
+  _Motivo:_ generalização depreciativa sobre os cretenses (e coríntios)
 
