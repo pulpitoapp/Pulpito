@@ -154,84 +154,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · 2 Tessalonicenses 1:0** · tema: escatologia
-  > Que o apóstolo não cria, nem pretendia ensinar, que o fim do mundo estivesse próximo.
-  _Motivo:_ posição do autor sobre a proximidade da volta de Cristo e do fim do mundo
-- **Albert Barnes · 2 Tessalonicenses 1:0** · tema: escatologia
-  > Esta epístola é uma repreensão permanente ao tipo de interpretação que procura determinar o tempo em que o Salvador virá, e a todas as teorias que apresentam “o dia de Cristo como já perto”.
-  _Motivo:_ o autor rejeita as teorias que apresentam a vinda de Cristo como próxima; conferir com o ensino da Igreja sobre a iminência da volta do Senhor
-- **Albert Barnes · 2 Tessalonicenses 1:11** · tema: predestinação
-  > O apóstolo ora para que se exerça tanto poder quanto seja suficiente para assegurar o objetivo.
-  _Motivo:_ conferir se a ideia de um poder que “assegura” a obra na alma não sugere graça irresistível
-- **Albert Barnes · 2 Tessalonicenses 2:3** · tema: escatologia
-  > A maioria dos comentaristas protestantes a referiu à grande apostasia sob o papado; e pelo “homem do pecado” supõem que haja alusão ao Pontífice Romano, o papa.
-  _Motivo:_ o autor identifica a apostasia e o homem do pecado com o papado
-- **Albert Barnes · 2 Tessalonicenses 2:3** · tema: escatologia
-  > A nenhuma sucessão de homens que jamais viveram se poderia aplicar o apelativo “o homem do pecado” com tanta propriedade como a esta sucessão.
-  _Motivo:_ conclui que o homem do pecado é a sucessão dos papas
-- **Albert Barnes · 2 Tessalonicenses 2:3** · tema: ofensivo
-  > Nenhum outro foi tão amplamente e por tanto tempo o patrono da superstição;
-  _Motivo:_ longo ataque ao papado e ao caráter dos papas (lista de vícios), linguagem polêmica anticatólica
-- **Albert Barnes · 2 Tessalonicenses 2:4** · tema: escatologia
-  > Como se pode duvidar de que a referência aqui seja ao papado?
-  _Motivo:_ interpreta o assentar-se no templo como as pretensões do papa
-- **Albert Barnes · 2 Tessalonicenses 2:7** · tema: escatologia
-  > e há, portanto, toda a evidência de que estes são os acontecimentos a que o Espírito da inspiração se referia.
-  _Motivo:_ identifica o que detém com o poder civil/Império Romano e sua remoção com a mudança da capital para Constantinopla
-- **Albert Barnes · 2 Tessalonicenses 2:8** · tema: escatologia
-  > o triunfo final sobre ele estaria reservado ao próprio Filho de Deus, na sua segunda volta ao nosso mundo.
-  _Motivo:_ destruição do Anticristo (papado) gradual pelo evangelho e final na segunda vinda
-- **Albert Barnes · 2 Tessalonicenses 2:9** · tema: escatologia
-  > O sistema que ele preside é originado por Satanás e sustentado por aquelas coisas que somente ele pode realizar.
-  _Motivo:_ atribui o sistema papal a Satanás
-- **Albert Barnes · 2 Tessalonicenses 2:9** · tema: ceia/sacramentos
-  > há o poder reivindicado de realizar um milagre à vontade do sacerdote, pela mudança do pão e do vinho no “corpo e sangue, alma e divindade” do Senhor Jesus.
-  _Motivo:_ trata a transubstanciação como pretenso milagre do homem do pecado
-- **Albert Barnes · 2 Tessalonicenses 2:10** · tema: ofensivo
-  > Ninguém que tenha lido as <i>Lettres provinciales</i> (Cartas provinciais) de Pascal pode jamais duvidar de que esta descrição se aplica ao sistema dos jesuítas;
-  _Motivo:_ linguagem polêmica contra jesuítas e o papado
-- **Albert Barnes · 2 Tessalonicenses 2:11** · tema: predestinação
-  > A razão original, então, de abraçarem esse sistema e de se apegarem a ele não foi um decreto arbitrário da parte de Deus, mas o fato de não amarem a verdade.
-  _Motivo:_ o autor nega decreto arbitrário; a operação do erro é Deus retirar o freio
-- **Albert Barnes · 2 Tessalonicenses 2:12** · tema: predestinação
-  > Não se pode provar pelas Escrituras que Deus envie sobre os homens operações do erro a fim de que sejam condenados.
-  _Motivo:_ nega que Deus envie engano com o propósito de condenar
-- **Albert Barnes · 2 Tessalonicenses 2:13** · tema: predestinação
-  > A doutrina da eleição eterna, portanto, é verdadeira.
-  _Motivo:_ afirma eleição eterna e pessoal
-- **Albert Barnes · 2 Tessalonicenses 2:13** · tema: predestinação
-  > A doutrina da eleição pessoal, portanto, é verdadeira.
-  _Motivo:_ afirma eleição pessoal
-- **Albert Barnes · 2 Tessalonicenses 2:13** · tema: predestinação
-  > Quaisquer que sejam, portanto, os sentimentos com que os que não foram escolhidos para a salvação encaram esta doutrina,
-  _Motivo:_ fala de pessoas “não escolhidas para a salvação”; conferir se sugere reprovação
-- **Albert Barnes · 2 Tessalonicenses 2:14** · tema: predestinação
-  > Isto é, Deus vos escolheu para a salvação desde a eternidade, e fez do evangelho, tal como pregado por nós, o meio de levar a efeito esse propósito eterno.
-  _Motivo:_ eleição eterna efetivada pelo chamado do evangelho; conferir se sugere chamado infalível
-- **Albert Barnes · 2 Tessalonicenses 2:15** · tema: predestinação
-  > Em vista do fato de que assim fostes escolhidos desde a eternidade,
-  _Motivo:_ eleição eterna
-- **Albert Barnes · 2 Tessalonicenses 2:17** · tema: escatologia
-  > Supondo agora que ele se refira ao papado, de acordo com a exposição que foi feita,
-  _Motivo:_ observações finais assumem que o capítulo trata do papado
-- **Albert Barnes · 2 Tessalonicenses 2:17** · tema: escatologia
-  > parece-me claro que o apóstolo não considerava aquele sistema de que falava como tendo nenhuma das marcas de uma verdadeira igreja;
-  _Motivo:_ nega que o sistema papal seja igreja verdadeira
-- **Albert Barnes · 2 Tessalonicenses 2:17** · tema: ofensivo
-  > daqueles monstros de incesto, ambição, cobiça e sangue que ocuparam o trono papal?
-  _Motivo:_ linguagem ofensiva sobre os papas
-- **Albert Barnes · 2 Tessalonicenses 3:4** · tema: perda da salvação
-  > a sua confiança não está em coisa alguma neles mesmos, mas inteiramente na fidelidade de Deus.
-  _Motivo:_ a perseverança dos crentes é apoiada só na fidelidade de Deus, com {{Php.1.6}}; pode sugerir perseverança garantida — confirmar
-- **Albert Barnes · 2 Tessalonicenses 3:5** · tema: escatologia
-  > porque o apóstolo acabara de lhes mostrar que ele não apareceria senão depois de ocorrer uma longa série de acontecimentos.
-  _Motivo:_ o autor nega que o texto fale da espera da vinda de Cristo, por entender que ela só ocorreria após longa série de eventos
-- **Albert Barnes · 2 Tessalonicenses 3:6** · tema: escatologia
-  > O efeito da expectativa do aparecimento próximo do Senhor Jesus sempre foi levar os homens a negligenciar os seus negócios terrenos e a levar uma vida ociosa.
-  _Motivo:_ o autor associa a expectativa da volta iminente de Cristo à ociosidade
-- **Albert Barnes · 2 Tessalonicenses 3:6** · tema: ofensivo
-  > Quão diferente dos anátemas fulminados pelo papado, e da entrega do herege ao poder civil!
-  _Motivo:_ polêmica contra a Igreja Católica
 - **Albert Barnes · 1 Timóteo 2:4** · tema: predestinação
   > A palavra “quer” não pode ser tomada aqui em sentido absoluto, denotando um decreto como aquele pelo qual ele quis a criação do mundo, pois então isso certamente se cumpriria.
   _Motivo:_ posição sobre a vontade de Deus e a eleição: Deus deseja a salvação de todos, sem decreto absoluto; a culpa de não ser salvo é do homem
@@ -253,6 +175,51 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 1 Timóteo 2:15** · tema: perda da salvação
   > O objetivo do apóstolo é evidentemente mostrar que a mulher tem de permanecer no fiel serviço de Deus se quiser ser salva — doutrina sobre a qual se insiste em toda parte no Novo Testamento com referência a todas as pessoas.
   _Motivo:_ afirma a necessidade de perseverar para ser salvo
+- **Albert Barnes · 1 Timóteo 3:1** · tema: obra do Espírito Santo
+  > Sem dúvida, o Senhor, pelo seu Espírito, muitas vezes desperta um desejo ardente e irreprimível de pregar o evangelho
+  _Motivo:_ o autor trata o desejo de pregar despertado pelo Espírito como evidência de chamado ao ministério
+- **Albert Barnes · 1 Timóteo 3:2** · tema: ofensivo
+  > as ideias dos papistas a respeito do celibato do clero estão em oposição direta à Bíblia.
+  _Motivo:_ termos depreciativos (“papistas”, “romanista”) para católicos
+- **Albert Barnes · 1 Timóteo 3:5** · tema: religioes
+  > Confúcio, citado por Doddridge, tem um pensamento notavelmente semelhante ao que temos diante de nós
+  _Motivo:_ uso de Confúcio como ilustração
+- **Albert Barnes · 1 Timóteo 3:16** · tema: inspiração
+  > Ao mesmo tempo, porém, a evidência não é tão clara que possa ser devidamente usada num argumento.
+  _Motivo:_ discussão de variante textual (“Deus” × “o qual”); o autor diz que a leitura não serve como argumento para a divindade de Cristo
+- **Albert Barnes · 1 Timóteo 3:16** · tema: obra do Espírito Santo
+  > a descida do Espírito Santo no dia de Pentecostes, e a sua ação na conversão de cada pecador, provam a mesma coisa
+  _Motivo:_ posição sobre a obra do Espírito Santo (Pentecostes e conversão)
+- **Albert Barnes · 1 Timóteo 3:16** · tema: predestinação/eleição
+  > crente somente quando é feito tal pela graça.
+  _Motivo:_ afirma que ninguém tem germe de fé e só crê quando feito crente pela graça; conferir se sugere graça irresistível
+- **Albert Barnes · 1 Timóteo 4:1** · tema: perda da salvação
+  > Não significa que, como indivíduos, eles teriam sido verdadeiros cristãos; mas que haveria um afastamento das grandes doutrinas que constituem a fé cristã.
+  _Motivo:_ o autor nega que os apóstatas tenham sido verdadeiros cristãos, posição ligada à perseverança garantida
+- **Albert Barnes · 1 Timóteo 4:1** · tema: escatologia
+  > Não pode haver dúvida, portanto, de que o Espírito Santo pretendeu designar aquela igreja apóstata.
+  _Motivo:_ o autor identifica a apostasia profetizada dos últimos tempos com a Igreja Católica Romana
+- **Albert Barnes · 1 Timóteo 4:1** · tema: dons
+  > E que este poder não devia morrer com os apóstolos, nem cessar depois da era apostólica, aprendemo-lo pela prática perpétua da igreja e pela experiência de todas as épocas.
+  _Motivo:_ o autor cita, como característica da apostasia, a crença de que o poder sobre os demônios não cessou com os apóstolos
+- **Albert Barnes · 1 Timóteo 4:2** · tema: escatologia
+  > Quanto à primeira, não pode haver dúvida entre os protestantes da sua aplicabilidade à comunhão papal.
+  _Motivo:_ aplicação da profecia da apostasia ao clero católico, com acusações generalizadas de fraude e hipocrisia
+- **Albert Barnes · 1 Timóteo 4:3** · tema: escatologia
+  > Tal é a religião católica romana!
+  _Motivo:_ o autor aplica a profecia sobre a proibição de alimentos ao papado, em tom polêmico
+- **Albert Barnes · 1 Timóteo 4:10** · tema: predestinação
+  > isto é, ele não restringiu a oferta da salvação a nenhuma classe de homens; não limitou a expiação a uma parte da raça humana; e efetivamente salva todos os que estão dispostos a ser salvos por ele.
+  _Motivo:_ o autor afirma a expiação ilimitada e a salvação condicionada à disposição do homem
+- **Albert Barnes · 1 Timóteo 4:14** · tema: dons
+  > Não devemos supor, portanto, que houvesse alguma influência misteriosa — algum fluido — transmitida pelo ato da ordenação, ou que esse ato comunicasse algum grau adicional de santidade.
+  _Motivo:_ o autor interpreta o dom de Timóteo como a qualificação para o ministério e nega qualquer graça transmitida pela imposição de mãos
+- **Albert Barnes · 1 Timóteo 4:14** · tema: sacramentos
+  > A passagem, portanto, é prova completa de que, numa das mais importantes ordenações mencionadas no Novo Testamento, ela foi realizada por uma associação de homens, e não por um prelado; e, portanto, de que este era o modo primitivo de ordenação.
+  _Motivo:_ o autor defende a ordenação presbiteriana contra a episcopal
+- **Albert Barnes · 1 Timóteo 4:16** · tema: perda da salvação
+  > Equivale a dizer que um ministro do evangelho infiel não pode ser salvo; e que aquele que cumpre fielmente, com o espírito correto, todos os deveres desse ofício, será.
+  _Motivo:_ o autor condiciona a salvação do ministro à fidelidade, tratando as obras como evidência de piedade
 - **Albert Barnes · 1 Timóteo 5:10** · tema: sacramentos
   > Não há a mínima prova de que ele se refira a isto como um rito religioso, ou ordenança, mais do que se refere ao ato de criar filhos como rito religioso.
   _Motivo:_ o autor nega que o lava-pés seja ordenança religiosa
