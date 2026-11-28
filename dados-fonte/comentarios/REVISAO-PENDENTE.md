@@ -58,6 +58,15 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · Gálatas 3:13** · tema: expiação
   > Se esta interpretação da passagem é correta, segue-se que ela nunca deve ser usada como se implicasse, em algum sentido, que Cristo era culpado, ou que merecia o mal, ou que era objeto do desagrado divino, ou que Deus derramou sobre ele toda a sua ira.
   _Motivo:_ o autor nega que a ira de Deus tenha sido derramada sobre Cristo na cruz
+- **Albert Barnes · Colossenses 1:15** · tema: cristologia
+  > A expressão não significa que ele foi “gerado antes de todas as criaturas”, como muitas vezes se explica, mas refere-se ao simples fato de que ele ocupa a posição mais alta sobre a criação.
+  _Motivo:_ o autor rejeita a leitura de “primogênito” como geração eterna do Filho (Barnes nega a filiação eterna)
+- **Albert Barnes · Colossenses 1:22** · tema: expiação
+  > vindicando a sua verdade e a sua justiça e mantendo os princípios do seu governo tanto como se o próprio pecador tivesse sofrido a pena da lei
+  _Motivo:_ teoria governamental: a morte de Cristo equivale a, mas não é, a pena levada em nosso lugar
+- **Albert Barnes · Colossenses 1:22** · tema: expiação
+  > A lei não os acusará, pois a morte do seu Redentor fez tanto para honrá-la quanto o teria feito o castigo deles mesmos;
+  _Motivo:_ mesma visão governamental da expiação
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
   _Motivo:_ especulação sobre a salvação final de Esaú
@@ -139,75 +148,66 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Colossenses 1:0** · tema: inspiração
-  > Nem há nada de improvável ou absurdo na suposição de que um livro inspirado tenha se perdido.
-  _Motivo:_ o autor afirma que uma epístola inspirada de Paulo (a de Laodiceia) se perdeu
-- **Albert Barnes · Colossenses 1:8** · tema: obra do Espírito Santo
-  > Não era mera afeição natural, mas amor operado no coração deles pela ação do Espírito Santo.
-  _Motivo:_ afirma o amor cristão como obra do Espírito Santo
-- **Albert Barnes · Colossenses 1:13** · tema: obra do Espírito Santo
-  > Essa mudança se faz na regeneração, pela qual passamos do reino das trevas para o reino da luz;
-  _Motivo:_ posição sobre a regeneração como a transferência ao reino da luz
-- **Albert Barnes · Colossenses 1:15** · tema: cristologia
-  > A expressão não significa que ele foi “gerado antes de todas as criaturas”, como muitas vezes se explica, mas refere-se ao simples fato de que ele ocupa a posição mais alta sobre a criação.
-  _Motivo:_ o autor rejeita a leitura de “primogênito” como geração eterna do Filho (Barnes nega a filiação eterna)
-- **Albert Barnes · Colossenses 1:20** · tema: expiação
-  > O único efeito do sangue da expiação sobre as “coisas” do céu, ao efetuar a reconciliação, é tornar compatível que Deus esteja em paz com os pecadores.
-  _Motivo:_ visão governamental da expiação, sem afirmar o castigo substitutivo
-- **Albert Barnes · Colossenses 1:21** · tema: expiação
-  > Toda a mudança para produzir isto é da parte do homem, pois Deus não pode mudar, e não há razão por que devesse mudar, se pudesse.
-  _Motivo:_ reconciliação apresentada só como mudança no homem
-- **Albert Barnes · Colossenses 1:22** · tema: expiação
-  > vindicando a sua verdade e a sua justiça e mantendo os princípios do seu governo tanto como se o próprio pecador tivesse sofrido a pena da lei
-  _Motivo:_ teoria governamental: a morte de Cristo equivale a, mas não é, a pena levada em nosso lugar
-- **Albert Barnes · Colossenses 1:22** · tema: expiação
-  > A lei não os acusará, pois a morte do seu Redentor fez tanto para honrá-la quanto o teria feito o castigo deles mesmos;
-  _Motivo:_ mesma visão governamental da expiação
-- **Albert Barnes · Colossenses 1:23** · tema: perda da salvação
-  > O sentido é que será impossível ser salvo, a não ser que continuemos a levar uma vida digna do evangelho.
-  _Motivo:_ a salvação final condicionada à perseverança (concorda com o critério, mas é posição doutrinária)
-- **Albert Barnes · Colossenses 1:28** · tema: predestinação
-  > Ele o cria adequado para salvar todo homem;
-  _Motivo:_ o evangelho oferecido e adequado a todos (expiação universal)
-- **Albert Barnes · Colossenses 2:12** · tema: batismo
-  > A crença nisto é mostrada pelo nosso batismo, qualquer que seja o modo em que essa ordenança seja realizada, e tão bem mostrada num modo como em outro.
-  _Motivo:_ o autor afirma que o modo do batismo (imersão ou outro) é indiferente
-- **Albert Barnes · Colossenses 2:14** · tema: tipologia
-  > visto que tudo o que elas se destinavam a tipificar fora agora cumprido de maneira melhor.
-  _Motivo:_ o autor afirma que as ordenanças mosaicas tipificavam o que se cumpriu em Cristo
-- **Albert Barnes · Colossenses 2:16** · tema: sábado
-  > Estes mandamentos são, pela própria natureza da lei moral, de obrigação perpétua e universal.
-  _Motivo:_ o autor sustenta que o mandamento do sábado continua obrigatório e que o texto se refere só aos sábados cerimoniais
-- **Albert Barnes · Colossenses 2:17** · tema: tipologia
-  > Entre as próprias coisas que estão em Cristo e as que apenas as representavam ou prefiguravam, há tanta diferença quanto entre um corpo e uma sombra
-  _Motivo:_ o autor apresenta as festas e ritos do AT como sombras que prefiguravam Cristo
-- **Albert Barnes · Colossenses 2:18** · tema: perda da salvação
-  > O único modo de assegurar o prêmio era prosseguir na corrida que então corriam;
-  _Motivo:_ o autor afirma que a coroa pode ser perdida por quem volta atrás; conferir o alcance (prêmio ou salvação)
-- **Albert Barnes · Colossenses 2:23** · tema: escatologia
-  > Ele voltará do céu; ressuscitará todos os mortos; e subirá de novo, à vista do universo, aos seus céus nativos, com todas as suas hostes resgatadas
-  _Motivo:_ visão escatológica de volta de Cristo com ressurreição geral e retorno imediato ao céu, sem milênio nem arrebatamento
-- **Albert Barnes · Colossenses 3:3** · tema: perda da salvação
-  > Ela tem esta garantia: está com o Redentor, e ele está na presença de Deus; e assim nada pode alcançá-la nem tirá-la.
-  _Motivo:_ o autor afirma que a vida eterna do crente está tão segura que nada pode tirá-la (tendência à perseverança garantida)
-- **Albert Barnes · Colossenses 3:3** · tema: perda da salvação
-  > A nossa vida eterna, portanto, está tão segura quanto possivelmente poderia estar.
-  _Motivo:_ segurança absoluta da salvação
-- **Albert Barnes · Colossenses 3:4** · tema: escatologia
-  > Os cristãos serão então ressuscitados dentre os mortos e subirão com o Redentor ao céu.
-  _Motivo:_ posição sobre a vinda de Cristo, a ressurreição e a subida dos crentes ao céu (arrebatamento) ligadas ao dia do juízo
-- **Albert Barnes · Colossenses 3:11** · tema: ofensivo
-  > O nome era quase sinônimo de bárbaro, pois eram considerados uma raça selvagem e feroz.
-  _Motivo:_ qualificação depreciativa de povos (citas, mongóis e tártaros)
-- **Albert Barnes · Colossenses 3:11** · tema: ofensivo
-  > Ninguém era excluído por pertencer à porção mais rude e incivilizada da humanidade.
-  _Motivo:_ qualificação depreciativa de povos
-- **Albert Barnes · Colossenses 4:14** · tema: dons
-  > O poder miraculoso de curar, que o Salvador e os seus apóstolos possuíam, contribuiu muito para o êxito da sua pregação;
-  _Motivo:_ o autor trata o dom de cura como próprio do Salvador e dos apóstolos e, em seguida, põe a medicina como o equivalente moderno para os missionários (sugere cessação dos dons de cura)
-- **Albert Barnes · Colossenses 4:16** · tema: escatologia
-  > A ameaça expressa em {{Rev.3.16}} cumpriu-se, e Laodiceia não passa de um nome.
-  _Motivo:_ interpretação do Apocalipse: a carta a Laodiceia lida como profecia cumprida na ruína da cidade (citação de Riggs adotada pelo autor)
+- **Albert Barnes · 1 Tessalonicenses 1:0** · tema: escatologia
+  > o apóstolo mostra-lhes nela que deviam ocorrer, antes da vinda do Senhor Jesus, acontecimentos que ocupariam longo tempo, e que o fim do mundo, portanto, não podia estar próximo
+  _Motivo:_ o autor afirma que a vinda de Cristo não podia ser próxima, por exigir longos acontecimentos prévios
+- **Albert Barnes · 1 Tessalonicenses 1:0** · tema: escatologia
+  > De fato, diz ele, os que estivessem mortos ressuscitariam antes que se desse nos vivos a transformação que os habilitaria a habitar com o Senhor, e então todos seriam arrebatados para estar para sempre com ele
+  _Motivo:_ posição do autor sobre a ordem da ressurreição e do arrebatamento; trata o “reinado pessoal” como parte do erro dos tessalonicenses
+- **Albert Barnes · 1 Tessalonicenses 1:0** · tema: escatologia
+  > Ninguém poderia ter traçado o retrato do papado, no segundo capítulo da segunda epístola, se não estivesse sob a inspiração do Espírito Santo
+  _Motivo:_ o autor identifica o “homem do pecado”/Anticristo com o papado
+- **Albert Barnes · 1 Tessalonicenses 1:0** · tema: predestinação/eleição
+  > pois por essas coisas tinham mostrado que estavam entre os eleitos de Deus
+  _Motivo:_ leitura da eleição de Deus
+- **Albert Barnes · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
+  > O sentido, então, é: “sabendo que sois escolhidos por Deus para a salvação”.
+  _Motivo:_ o autor entende a eleição como escolha para a salvação
+- **Albert Barnes · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
+  > Além disso, a eleição dos gentios, ou de qualquer parte da família humana, aos privilégios da salvação, com o abandono ou a exclusão de qualquer outra parte, seria acompanhada de todas as dificuldades que ocorrem na doutrina da eleição pessoal e individual.
+  _Motivo:_ o autor rejeita a leitura da eleição coletiva e defende a eleição pessoal e individual
+- **Albert Barnes · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
+  > Por que não é tão justo rejeitar um indivíduo quanto um povo inteiro?
+  _Motivo:_ insinua a rejeição de indivíduos por decisão de Deus (reprovação)
+- **Albert Barnes · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
+  > Que uma verdadeira igreja deve o que tem à “eleição de Deus”.
+  _Motivo:_ posição sobre a eleição
+- **Albert Barnes · 1 Tessalonicenses 1:5** · tema: dons
+  > O apóstolo evidentemente se refere, não a milagres que tivessem sido operados ali, mas ao efeito do evangelho sobre os que o ouviram.
+  _Motivo:_ o autor interpreta o “poder” e o Espírito Santo sem referência a milagres
+- **Albert Barnes · 1 Tessalonicenses 1:10** · tema: escatologia
+  > Estavam atentos a ela, não sabendo quando poderia ocorrer, e como se pudesse ocorrer a qualquer momento.
+  _Motivo:_ posição sobre a iminência da volta de Cristo
+- **Albert Barnes · 1 Tessalonicenses 1:10** · tema: predestinação/eleição
+  > Os cristãos são escolhidos para a salvação, {{1Th.1.4}}. A sua esperança do céu depende da “eleição de Deus”.
+  _Motivo:_ o autor faz a esperança do céu depender da eleição
+- **Albert Barnes · 1 Tessalonicenses 1:10** · tema: predestinação/eleição
+  > Se uma igreja pode saber que é escolhida ou eleita por Deus, também é verdade que um indivíduo pode sabê-lo.
+  _Motivo:_ certeza individual da eleição
+- **Albert Barnes · 1 Tessalonicenses 1:10** · tema: predestinação/eleição
+  > Quem encontra no próprio coração e na própria vida evidência dessas coisas não precisa duvidar de que está entre os “escolhidos de Deus”.
+  _Motivo:_ certeza individual da eleição, possível ligação com perseverança garantida
+- **Albert Barnes · 1 Tessalonicenses 1:10** · tema: escatologia
+  > Não sabemos quando será o seu aparecimento, seja para nos remover pela morte, seja para julgar o mundo; e devemos, portanto, vigiar e estar prontos.
+  _Motivo:_ o autor equipara o “aparecimento” de Cristo à morte do crente ou ao juízo final
+- **Albert Barnes · 1 Tessalonicenses 2:0** · tema: ofensivo
+  > que tinham matado tanto o Senhor Jesus como os seus próprios profetas incontestáveis, e que era característico deles serem contrários a todos os outros homens.
+  _Motivo:_ generalização sobre os judeus como povo
+- **Albert Barnes · 1 Tessalonicenses 2:15** · tema: ofensivo
+  > O sentido aqui é que era característico dos judeus estarem empenhados na obra da perseguição,
+  _Motivo:_ atribui a perseguição como traço característico dos judeus
+- **Albert Barnes · 1 Tessalonicenses 2:15** · tema: ofensivo
+  > Isto era universalmente considerado como a sua característica nacional, pois se tinham comportado de tal modo que deixaram essa impressão na mente daqueles com quem tinham trato.
+  _Motivo:_ o autor endossa, com citações de autores pagãos (Tácito, Juvenal, Apolônio, Diodoro), estereótipos de hostilidade dos judeus a todos os povos
+- **Albert Barnes · 1 Tessalonicenses 2:16** · tema: escatologia
+  > mas sim que a taça da sua iniquidade estava cheia; que eles estavam, de fato, abandonados por Deus;
+  _Motivo:_ posição sobre Israel: a nação abandonada por Deus e a ira “até o fim” aplicada à destruição de Jerusalém
+- **Albert Barnes · 1 Tessalonicenses 2:19** · tema: escatologia
+  > “Quando o Senhor Jesus aparecer no fim do mundo, então a nossa mais alta fonte de felicidade e honra será a vossa conversão e salvação.”
+  _Motivo:_ identifica a vinda de Cristo com o fim do mundo e o dia do juízo
+- **Albert Barnes · 1 Tessalonicenses 2:20** · tema: escatologia
+  > então também nós podemos esperar conhecer os nossos amigos piedosos naquele mundo feliz.
+  _Motivo:_ especulação sobre o reconhecimento mútuo no céu
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -706,6 +706,36 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Colossenses 1:27** · tema: predestinação/eleição
   > Os apóstolos nunca restringiam as ofertas de salvação; faziam-nas francamente a todos, crendo que era vontade de Deus que todos cressem e fossem salvos
   _Motivo:_ vontade salvífica universal
+- **Adam Clarke · Colossenses 2:8** · tema: ofensivo
+  > Excetuados os escritores inspirados, os judeus sempre foram os raciocinadores mais pueris, absurdos e ridículos do mundo.
+  _Motivo:_ generalização depreciativa contra os judeus
+- **Adam Clarke · Colossenses 2:10** · tema: expiação
+  > Nenhuma completude imaginária do crente em Cristo, enquanto incompleto em si mesmo, é expressa ou intencionada por São Paulo. É uma doutrina ruim demais para existir nos oráculos de Deus.
+  _Motivo:_ rejeita a ideia de o crente ser completo em Cristo por imputação
+- **Adam Clarke · Colossenses 2:11** · tema: obra do Espírito Santo
+  > Mas pela circuncisão de Cristo pode-se entender a operação da sua graça e do seu Espírito; a lei exigia a circuncisão da carne, o Evangelho de Cristo exigia a circuncisão do coração.
+  _Motivo:_ circuncisão espiritual como obra do Espírito
+- **Adam Clarke · Colossenses 2:12** · tema: batismo
+  > Alusão às imersões praticadas no caso dos adultos, em que a pessoa parecia ser sepultada debaixo da água, como Cristo foi sepultado no coração da terra.
+  _Motivo:_ posição sobre o modo do batismo (imersão de adultos)
+- **Adam Clarke · Colossenses 2:12** · tema: predestinação/eleição
+  > Crer é ato da alma; mas a graça ou o poder de crer vem do próprio Deus.
+  _Motivo:_ relação entre a graça de Deus e o ato humano de crer
+- **Adam Clarke · Colossenses 2:15** · tema: ofensivo
+  > assim como a propagação do protestantismo, que era o cristianismo revivido, destruiu, onde quer que apareceu, a falsa doutrina e o domínio do papa de Roma.
+  _Motivo:_ polêmica contra o papado/católicos
+- **Adam Clarke · Colossenses 2:16** · tema: sábado
+  > Já mostrei em outro lugar que “Lembra-te do dia do sábado, para o santificar” é um mandamento de obrigação perpétua, e nunca pode ser suprimido senão pelo término final do tempo.
+  _Motivo:_ afirma a obrigação perpétua do sábado
+- **Adam Clarke · Colossenses 2:16** · tema: tipologia
+  > Como é um tipo daquele repouso que resta para o povo de Deus, de uma eternidade de bem-aventurança, deve continuar em pleno vigor até que essa eternidade chegue; pois nenhum tipo jamais cessa até que venha o antítipo.
+  _Motivo:_ sábado como tipo do repouso eterno, usado para defender a sua vigência
+- **Adam Clarke · Colossenses 2:17** · tema: tipologia
+  > Todas estas coisas eram tipos e deviam continuar em vigor até que viesse o Cristo, a quem representavam
+  _Motivo:_ ordenanças da lei como tipos de Cristo
+- **Adam Clarke · Colossenses 2:23** · tema: sábado
+  > Deus prescreve a coisa e deixa ao homem, exceto no caso do sábado, designar o tempo e o lugar
+  _Motivo:_ afirma que o sétimo dia foi designado por Deus para o culto
 - **Adam Clarke · Colossenses 3:11** · tema: expiação
   > todos os seres humanos foram igualmente comprados pelo seu sangue
   _Motivo:_ o autor afirma a redenção universal (Cristo morreu por todos)
@@ -736,6 +766,54 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Colossenses 4:12** · tema: obra do Espírito Santo
   > Esta é uma persuasão tal como o Espírito de Deus, por meio do Evangelho, dá a todo homem sincero e fiel; e dela nasce a sólida felicidade do cristão genuíno.
   _Motivo:_ o autor afirma a plena certeza dada pelo Espírito (testemunho do Espírito)
+- **Adam Clarke · 1 Tessalonicenses 1:3** · tema: obra do Espírito Santo
+  > Isso é prova tão completa da perfeição cristã quanto o amor mais intenso e ardente.
+  _Motivo:_ o autor apresenta a doutrina wesleyana da perfeição cristã
+- **Adam Clarke · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
+  > O apóstolo não se refere a nenhuma eleição incondicional, independente de qualquer consideração, eterna e pessoal para a glória eterna.
+  _Motivo:_ o autor interpreta a eleição como coletiva (dos gentios) e condicional, negando eleição pessoal incondicional
+- **Adam Clarke · 1 Tessalonicenses 1:4** · tema: perda da salvação
+  > Que essas bênçãos podiam ser mal usadas — tornar-se, por fim, inúteis e perdidas —, eles tinham ampla prova no caso dos judeus
+  _Motivo:_ o autor afirma que as bênçãos da eleição podem ser perdidas
+- **Adam Clarke · 1 Tessalonicenses 1:4** · tema: escatologia
+  > Deus agora elegeu os gentios em lugar deles
+  _Motivo:_ o autor afirma que os gentios tomaram o lugar dos judeus, que se tornaram réprobos
+- **Adam Clarke · 1 Tessalonicenses 1:5** · tema: obra do Espírito Santo
+  > o próprio Espírito testificando com o vosso espírito que sois filhos e filhas do Deus Todo-Poderoso
+  _Motivo:_ o autor ensina a certeza da salvação pelo testemunho do Espírito
+- **Adam Clarke · 1 Tessalonicenses 1:10** · tema: ofensivo
+  > e por isso os maometanos continuam a preferir o seu Alcorão, e os hindus os seus Vedas e Shastras, à Bíblia
+  _Motivo:_ menção a outras religiões e linguagem de época sobre povos
+- **Jamieson, Fausset e Brown · Colossenses 1:12** · tema: obra do Espírito Santo
+  > Não é principalmente a obra do Espírito que aqui se tem em vista, como muitas vezes se usa o texto, mas a obra do Pai, ao nos pôr por adoção, uma vez por todas, numa nova posição, a saber, a de filhos.
+  _Motivo:_ distingue a idoneidade judicial (obra do Pai) da santificação progressiva pelo Espírito
+- **Jamieson, Fausset e Brown · Colossenses 1:12** · tema: perda da salvação
+  > Tem de haver, e haverá, uma idoneidade pessoal para o céu onde houver uma idoneidade judicial.
+  _Motivo:_ sugere que a santificação final é garantida a quem foi justificado
+- **Jamieson, Fausset e Brown · Colossenses 1:15** · tema: cristologia
+  > “o primogênito”: “gerado do seu Pai antes de todos os séculos” [Credo Niceno].
+  _Motivo:_ posição sobre a geração eterna do Filho e a interpretação de “primogênito”
+- **Jamieson, Fausset e Brown · Colossenses 1:18** · tema: tipologia
+  > A cabeça dos reis e dos sumos sacerdotes era ungida, como sede das faculdades, fonte da dignidade e origem de todos os membros (segundo a etimologia hebraica). Assim Jesus, pela sua unção, foi designado Cabeça do corpo, a Igreja.
+  _Motivo:_ unção de reis e sumos sacerdotes como figura de Cristo
+- **Jamieson, Fausset e Brown · Colossenses 1:18** · tema: cristologia
+  > A primogenitura de Cristo é tríplice: (1) desde a eternidade, o “primogênito” do Pai ({{Col.1.15}}); (2) como primogênito de sua mãe ({{Mat.1.25}}); (3) como Cabeça da Igreja, gerado misticamente pelo Pai, por assim dizer, para uma nova vida no dia da sua ressurreição, que é a sua “regeneração”
+  _Motivo:_ fala de uma “regeneração” de Cristo na ressurreição
+- **Jamieson, Fausset e Brown · Colossenses 1:20** · tema: ciencia
+  > Alguns conjecturam que Satanás, quando ainda não caído, governava esta terra e o reino animal pré-adâmico; daí a sua malícia contra o homem, que lhe sucedeu no senhorio desta terra e dos seus animais, e daí também ter ele assumido a forma de uma serpente, a mais astuta das espécies animais.
+  _Motivo:_ especulação sobre um mundo animal pré-adâmico governado por Satanás
+- **Jamieson, Fausset e Brown · Colossenses 1:20** · tema: escatologia
+  > por isso ele esteve no céu até que foi quebrada a interdição que pesava sobre o homem (cf. {{Luk.10.18}}).
+  _Motivo:_ interpreta {{Rev.12.7-10}} como a expulsão de Satanás do céu após a cruz
+- **Jamieson, Fausset e Brown · Colossenses 1:20** · tema: escatologia
+  > é somente depois de Cristo ter obtido a vitória plena e legalmente que Miguel ({{Rev.12.7-10}}) e os seus anjos podem expulsar do céu Satanás e os seus demônios (cf. {{Col.2.15}}).
+  _Motivo:_ interpretação de Apocalipse 12
+- **Jamieson, Fausset e Brown · Colossenses 1:23** · tema: perda da salvação
+  > “Supondo que” etc.: de outra forma não sereis assim apresentados na sua manifestação ({{Col.1.22}}).
+  _Motivo:_ condiciona a apresentação final à perseverança no evangelho
+- **Jamieson, Fausset e Brown · Colossenses 1:26** · tema: ciencia
+  > Os “séculos” são os vastos períodos sucessivos marcados por sucessivas ordens de seres e estágios da criação.
+  _Motivo:_ leitura de “séculos” à luz da geologia do séc. XIX (eras pré-adâmicas)
 - **Jamieson, Fausset e Brown · Colossenses 3:1** · tema: batismo
   > (a saber, na vossa conversão e no vosso batismo, {{Rom.6.4}})
   _Motivo:_ o autor liga a ressurreição com Cristo à conversão e ao batismo
@@ -760,4 +838,25 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · Colossenses 3:15** · tema: cristologia
   > Portanto, Cristo é Deus.
   _Motivo:_ afirmação da divindade de Cristo a partir da variante textual
+- **Jamieson, Fausset e Brown · Colossenses 4:16** · tema: inspiração
+  > O Espírito Santo inspirou Paulo a escrever, além das que existem, outras epístolas que ele viu serem necessárias para aquele tempo e para igrejas particulares, e que não o eram para a Igreja de todas as épocas e lugares.
+  _Motivo:_ o autor afirma que houve epístolas inspiradas de Paulo que se perderam
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:4** · tema: predestinação/eleição
+  > “A vossa eleição” significa que Deus vos elegeu, como crentes individuais, para a vida eterna
+  _Motivo:_ o autor afirma eleição individual para a vida eterna
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:5** · tema: predestinação/eleição
+  > O fato de Deus ter feito com que a nossa pregação entre vós fosse acompanhada de tal “poder” é a prova de que sois “eleitos de Deus”
+  _Motivo:_ o poder da pregação como prova da eleição
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:5** · tema: obra do Espírito Santo
+  > Na eficácia do Espírito Santo, que nos revestia de poder
+  _Motivo:_ o Espírito Santo como poder na pregação e produtor do amor
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:6** · tema: predestinação/eleição
+  > É a segunda prova da sua eleição de Deus
+  _Motivo:_ o testemunho alegre na tribulação como prova da eleição
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:6** · tema: obra do Espírito Santo
+  > é o mesmo óleo com que ele, pelo Espírito, unge também os seus companheiros
+  _Motivo:_ a unção do Espírito sobre os crentes
+- **Jamieson, Fausset e Brown · 1 Tessalonicenses 1:10** · tema: profecia e escatologia
+  > porque os dois adventos são considerados fases diferentes da mesma vinda; e a segunda vinda terá, ligadas a ela, características inteiramente novas
+  _Motivo:_ o autor interpreta os dois adventos como fases de uma só vinda
 
