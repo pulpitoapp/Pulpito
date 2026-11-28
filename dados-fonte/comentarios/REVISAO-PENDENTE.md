@@ -97,12 +97,36 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
   _Motivo:_ o autor sustenta que havia regeneração pelo Espírito também no Antigo Testamento
+- **Jamieson, Fausset e Brown · 1 Coríntios 15:3** · tema: expiação
+  > O “por” aqui não implica, como em algumas passagens, substituição vicária, mas “em favor de” ({{Heb.5.3}}; {{1Pe.2.24}}).
+  _Motivo:_ o autor nega que esta passagem expresse a substituição vicária
 - **Vincent · João 1:33** · tema: batismo
   > Aqui, porém, pareceria significar o elemento da vida nova, assim como ἐν ὕδατι, em água, significa o elemento do batismo simbólico, e poderia ser mais bem traduzida por “em”.
   _Motivo:_ o autor interpreta o batismo “no Espírito Santo” como o elemento da vida nova e chama o batismo em água de simbólico
 
 ## Ainda não revisados
 
+- **Albert Barnes · 2 Coríntios 1:21** · tema: obra do Espírito Santo
+  > E, como os cristãos são em toda parte representados como estando sob a influência do Espírito Santo, como aqueles sobre os quais o Espírito Santo é derramado, são representados como “ungidos”.
+  _Motivo:_ o autor identifica a unção do Espírito com a condição comum de todo cristão
+- **Albert Barnes · 2 Coríntios 1:22** · tema: perda da salvação
+  > Deus lhes concede o seu Espírito Santo como penhor certo de que são seus e serão aprovados e salvos no último dia.
+  _Motivo:_ o selo do Espírito apresentado como garantia certa da salvação final
+- **Albert Barnes · 2 Coríntios 1:22** · tema: obra do Espírito Santo
+  > Nisto nada há de miraculoso, nem da natureza de revelação direta. Consiste nas operações ordinárias do Espírito no coração,
+  _Motivo:_ o autor nega caráter sobrenatural/experiência distinta ao selo do Espírito, reduzindo-o às operações ordinárias da conversão
+- **Albert Barnes · 2 Coríntios 1:22** · tema: perda da salvação
+  > Deus dá assim ao seu povo a certeza de que será salvo; e por esse “penhor” torna seguro o seu direito à vida eterna.
+  _Motivo:_ o penhor do Espírito apresentado como garantia de que o crente será salvo
+- **Albert Barnes · 2 Coríntios 1:24** · tema: perda da salvação
+  > Mas o cristão tem um “penhor”, uma garantia, de que o céu é seu.
+  _Motivo:_ nas observações finais, o penhor como garantia de que o céu pertence ao cristão
+- **Albert Barnes · 2 Coríntios 13:5** · tema: predestinação
+  > Não há aqui alusão ao sentido que às vezes se dá à palavra réprobo, de ser rejeitado ou abandonado por Deus, ou destinado por ele à ruína eterna segundo um propósito eterno. Seja qual for a verdade nesse assunto, nada se ensina aqui a respeito dele.
+  _Motivo:_ o autor deixa em aberto a reprovação por decreto eterno
+- **Albert Barnes · 2 Coríntios 13:14** · tema: obra do Espírito Santo
+  > Ele dá amor, alegria, paz, longanimidade, benignidade, bondade, fé ({{Gal.5.22}}), bem como dons miraculosos; e Paulo ora para que estas coisas fossem comunicadas livremente a toda a igreja em comum, para que todos participassem delas, todos as compartilhassem.
+  _Motivo:_ o autor associa a comunhão do Espírito aos dons, inclusive miraculosos
 - **Albert Barnes · 2 Coríntios 2:16** · tema: religioes
   > É provável que a linguagem aqui usada seja tomada de expressões semelhantes que eram comuns entre os judeus.
   _Motivo:_ o autor ilustra o versículo com citações de escritos rabínicos (Debarim Rabbah, Taanith) sobre a lei como “aroma de vida/de morte”
@@ -139,6 +163,132 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Albert Barnes · 2 Coríntios 3:18** · tema: ofensivo
   > há a mesma cegueira e escuridão quanto ao verdadeiro sentido das suas Escrituras.
   _Motivo:_ generalização sobre os judeus de hoje
+- **Albert Barnes · 2 Coríntios 4:6** · tema: dons
+  > Nem o Espírito de Deus dá ou revela agora à mente luz alguma que não se encontre na palavra de Deus e que não seja comunicada por esse meio.
+  _Motivo:_ o autor nega que o Espírito Santo revele hoje algo além da Escritura (posição sobre revelação/profecia atual)
+- **Albert Barnes · 2 Coríntios 4:6** · tema: obra do Espírito Santo
+  > Isso é feito especial e principalmente pelas influências do Espírito Santo.
+  _Motivo:_ o autor descreve a obra iluminadora do Espírito Santo na conversão
+- **Albert Barnes · 2 Coríntios 4:6** · tema: predestinação
+  > Exige o exercício da mesma Onipotência; e a mudança é muitas vezes igualmente notável e surpreendente.
+  _Motivo:_ compara a conversão a um ato criador onipotente, o que pode sugerir graça irresistível; conferir
+- **Albert Barnes · 2 Coríntios 5:0** · tema: predestinação
+  > e, como todos podiam ser salvos, sentiam-se obrigados a oferecer os termos da salvação a tantos quantos fosse possível
+  _Motivo:_ o autor afirma que a salvação é possível para todos (expiação geral)
+- **Albert Barnes · 2 Coríntios 5:1** · tema: perda da salvação
+  > E isso prova que pode haver certeza da vida eterna, ou uma evidência tal de aceitação diante de Deus que não deixe dúvida quanto à admissão final no céu.
+  _Motivo:_ certeza da salvação final; conferir com o ensino sobre o perigo de se desviar
+- **Albert Barnes · 2 Coríntios 5:2** · tema: escatologia
+  > Ele supõe que toda esta passagem se refere ao fato de que, na vinda do Redentor, o corpo será transformado sem passar pela morte
+  _Motivo:_ opinião de Locke sobre a transformação na vinda de Cristo, que o autor relata
+- **Albert Barnes · 2 Coríntios 5:3** · tema: escatologia
+  > Será revestido ali do seu corpo glorificado apropriado e terá ali uma habitação apropriada.
+  _Motivo:_ o autor fala do estado da alma depois da morte e do corpo glorificado no céu
+- **Albert Barnes · 2 Coríntios 5:5** · tema: obra do Espírito Santo
+  > isto é, pelas influências do Espírito e pela sua ação no coração, ele os criara, por assim dizer, para isso, e os tornara aptos para isso.
+  _Motivo:_ o autor atribui a preparação para o céu à ação do Espírito
+- **Albert Barnes · 2 Coríntios 5:5** · tema: obra do Espírito Santo
+  > Ele nos deu o Espírito Santo como penhor ou garantia da herança eterna.
+  _Motivo:_ o autor trata o Espírito como penhor da herança
+- **Albert Barnes · 2 Coríntios 5:8** · tema: escatologia
+  > Isto prova também que os espíritos dos santos, quando partem, estão com o Redentor; isto é, são imediatamente levados ao céu.
+  _Motivo:_ o autor afirma o estado intermediário e rejeita o sono da alma e o purgatório
+- **Albert Barnes · 2 Coríntios 5:8** · tema: ofensivo
+  > seja num estado de purgatório, como supõem os papistas
+  _Motivo:_ “papistas” é termo pejorativo para os católicos
+- **Albert Barnes · 2 Coríntios 5:10** · tema: escatologia
+  > Tudo além da sepultura é recompensa ou castigo; não é provação.
+  _Motivo:_ o autor afirma que o destino é fixado nesta vida
+- **Albert Barnes · 2 Coríntios 5:14** · tema: expiação
+  > que suportou tanto sofrimento, e que Deus, pelas suas grandes dores substitutivas, fez uma tal expressão do seu ódio ao pecado, que atendeu ao mesmo fim, em expressar o seu senso do mal do pecado e em refrear outros da transgressão, como se os culpados sofressem pessoalmente a penalidade plena da lei.
+  _Motivo:_ visão “governamental” da expiação: o sofrimento de Cristo atende ao mesmo fim, em vez de ser o próprio castigo
+- **Albert Barnes · 2 Coríntios 5:14** · tema: predestinação
+  > demonstra também que a expiação foi geral e não tinha, considerada em si mesma, limitação alguma
+  _Motivo:_ o autor defende a expiação geral contra a expiação limitada
+- **Albert Barnes · 2 Coríntios 5:14** · tema: predestinação
+  > E, se não há salvação provida para todos, e nenhuma possibilidade de que todos aqueles a quem a oferta chega sejam salvos, então Deus é insincero; e não há maneira possível de defender o seu caráter.
+  _Motivo:_ o autor argumenta contra a eleição restrita
+- **Albert Barnes · 2 Coríntios 5:14** · tema: obra do Espírito Santo
+  > Nenhum homem jamais foi convertido sem a ação divina direta, assim como Lázaro não foi ressuscitado sem a ação divina.
+  _Motivo:_ o autor trata da necessidade da ação divina na conversão
+- **Albert Barnes · 2 Coríntios 5:15** · tema: predestinação
+  > demonstrando assim que pode haver muitos por quem ele morreu que não vivem para Deus, ou que não são beneficiados salvadoramente pela sua morte.
+  _Motivo:_ o autor afirma que Cristo morreu por todos, não só pelos eleitos
+- **Albert Barnes · 2 Coríntios 5:17** · tema: obra do Espírito Santo
+  > Que há um exercício do poder divino na conversão do pecador tão real quanto no ato de criar o mundo do nada, e que isso é tão indispensável num caso quanto no outro.
+  _Motivo:_ o autor trata do poder divino na conversão; conferir se implica graça irresistível
+- **Albert Barnes · 2 Coríntios 5:18** · tema: predestinação
+  > E, da parte do homem, ele, pela ação do seu Espírito, vence a relutância do pecador em ser reconciliado, humilha o seu orgulho, mostra-lhe o seu pecado, muda o seu coração, subjuga a sua inimizade contra Deus
+  _Motivo:_ a ação do Espírito vencendo a relutância do pecador pode sugerir graça irresistível
+- **Albert Barnes · 2 Coríntios 5:19** · tema: expiação
+  > lançará sobre eles, com severidade implacável — ou de algum modo —, o pecado de Adão?
+  _Motivo:_ o autor põe em dúvida a imputação do pecado de Adão
+- **Albert Barnes · 2 Coríntios 5:21** · tema: expiação
+  > Isto, suponho, é o que geralmente se quer dizer quando se diz que “os nossos pecados lhe foram imputados”; e, embora essa linguagem não seja usada na Bíblia, e embora esteja sujeita a grande má compreensão e deturpação, se este é o seu sentido, não pode haver objeção a ela.
+  _Motivo:_ o autor reinterpreta a imputação dos pecados a Cristo como “tratamento como se”
+- **Albert Barnes · 2 Coríntios 5:21** · tema: expiação
+  > A ideia é que, por causa do que o Senhor Jesus suportou em nosso favor, somos tratados como se nós mesmos tivéssemos cumprido inteiramente a lei de Deus e nunca nos tivéssemos exposto à sua penalidade.
+  _Motivo:_ o autor descreve a justificação como “tratamento como justos”; conferir quanto à atribuição da justiça de Cristo ao crente
+- **Albert Barnes · 2 Coríntios 5:21** · tema: perda da salvação
+  > E, se um homem é cristão, não deve dar-se descanso até obter certeza neste assunto
+  _Motivo:_ certeza de entrar no céu; conferir com o ensino sobre o perigo de se desviar
+- **Albert Barnes · 2 Coríntios 5:21** · tema: escatologia
+  > O cristão, quando deixa o corpo, está imediatamente com o Senhor Jesus
+  _Motivo:_ o autor afirma o estado intermediário com Cristo
+- **Albert Barnes · 2 Coríntios 6:1** · tema: predestinação
+  > Pode ser recebida por todos, e todos podem ser salvos. Mas também pode ser desprezada, e então todos os seus benefícios serão perdidos.
+  _Motivo:_ graça oferecida a todos e que pode ser rejeitada (posição contrária à graça irresistível)
+- **Albert Barnes · 2 Coríntios 6:2** · tema: obra do Espírito Santo
+  > (c.) quando o Espírito de Deus luta conosco e nos leva a uma profunda reflexão, ou à convicção do pecado;
+  _Motivo:_ o Espírito convence do pecado e o tempo aceito é limitado
+- **Albert Barnes · 2 Coríntios 6:2** · tema: obra do Espírito Santo
+  > Se os homens afastarem de si o Espírito Santo, entristecendo-o; se continuarem a rejeitar o evangelho; se forem despreparados para a eternidade, nenhuma misericórdia poderá ser encontrada.
+  _Motivo:_ o homem pode resistir ao Espírito e perder a oportunidade de perdão
+- **Albert Barnes · 2 Coríntios 6:6** · tema: dons
+  > Paulo evidentemente não se refere aqui à ação miraculosa do Espírito Santo, mas ao espírito que ele e os seus companheiros de ministério manifestavam;
+  _Motivo:_ distingue a ação miraculosa do Espírito das graças santificadoras
+- **Albert Barnes · 2 Coríntios 6:7** · tema: dons
+  > os dons miraculosos concedidos aos apóstolos, o poder de falar línguas estrangeiras etc., parecem ter-lhes sido concedidos para serem empregados da mesma maneira que as suas faculdades naturais.
+  _Motivo:_ entende o dom de línguas como idiomas estrangeiros e o restringe aos apóstolos
+- **Albert Barnes · 2 Coríntios 6:14** · tema: sábado
+  > se leva à violação necessária do sábado cristão, então o caso é claro.
+  _Motivo:_ trata o “sábado cristão” (domingo) como lei obrigatória
+- **Albert Barnes · 2 Coríntios 6:14** · tema: sábado
+  > Mas, se envolverem a necessidade de violar o sábado, ou qualquer das leis de Deus, certamente ele não pode, coerentemente, participar deles.
+  _Motivo:_ guarda do sábado como obrigação dos cristãos
+- **Albert Barnes · 2 Coríntios 6:18** · tema: escatologia
+  > ele os lança em masmorras, e eles fazem livros que chegam até o milênio, fazendo guerra vitoriosa contra o império das trevas.
+  _Motivo:_ pressupõe um milênio futuro na história (pós-milenismo)
+- **Albert Barnes · 2 Coríntios 7:1** · tema: obra do Espírito Santo
+  > Embora seja verdade que toda influência purificadora e toda santidade procedem de Deus, também é verdade que o efeito de todas as influências do Espírito Santo é despertar-nos à diligência, a purificar o nosso próprio coração, e impelir-nos a fazer esforços vigorosos para vencer os nossos próprios pecados.
+  _Motivo:_ o autor descreve a obra santificadora do Espírito Santo como estímulo ao esforço humano
+- **Albert Barnes · 2 Coríntios 7:16** · tema: escatologia
+  > O fato parece claro: na morte o cristão será feito imediatamente tão santo como Deus é santo, e assim continuará para sempre no mundo futuro.
+  _Motivo:_ o autor afirma a santificação perfeita e imediata do cristão na morte, especulando se por influência extraordinária do Espírito ou pela simples saída do corpo
+- **Albert Barnes · 2 Coríntios 7:16** · tema: escatologia
+  > Só a morte assegurará a nossa perfeição; e a morte, portanto, é um acontecimento desejável.
+  _Motivo:_ o autor afirma que a perfeição só se alcança pela morte e que todo cristão deve alegrar-se por ter de morrer
+- **Albert Barnes · 2 Coríntios 8:7** · tema: dons
+  > Na capacidade de instruir outros; talvez referindo-se ao poder que tinham de falar línguas estrangeiras ({{1Co.14}}).
+  _Motivo:_ o autor entende o dom de línguas de Corinto como falar línguas estrangeiras
+- **Albert Barnes · 2 Coríntios 8:9** · tema: cristologia
+  > Isto, então, deve referir-se a um estado de riqueza anterior à sua assunção da natureza humana;
+  _Motivo:_ o autor defende a preexistência de Cristo contra a interpretação sociniana
+- **Albert Barnes · 2 Coríntios 8:9** · tema: tipologia
+  > No Antigo Testamento ele é belamente representado como um rebento ou renovo que brota da raiz de uma árvore decaída ({{Isa.11.1}}).
+  _Motivo:_ figura de Cristo no Antigo Testamento
+- **Albert Barnes · 2 Coríntios 8:9** · tema: expiação
+  > Pois não foram apenas os sofrimentos do jardim, ou as dores da cruz, que constituíram a expiação; foi a série de tristezas e de dolorosos atos de humilhação que tão densamente encheram a sua vida.
+  _Motivo:_ o autor estende a expiação a toda a vida de humilhação de Cristo
+- **Albert Barnes · 2 Coríntios 8:12** · tema: predestinação
+  > As nossas obrigações, em todos os casos, são limitadas pela nossa capacidade.
+  _Motivo:_ o autor afirma que Deus nunca exige mais do que o homem tem capacidade de prestar (responsabilidade e capacidade humana)
+- **Albert Barnes · 2 Coríntios 8:24** · tema: predestinação
+  > Deus nunca exigiu dele mais do que ele tinha poder de prestar; e, se ele morrer, será culpa sua, e o trono de Deus continuará imaculado e puro.
+  _Motivo:_ o autor afirma que a perdição é culpa do próprio pecador, que tinha poder de obedecer
+- **Albert Barnes · 2 Coríntios 9:15** · tema: ofensivo
+  > de fazer qualquer coisa para enviar às nações mergulhadas nas trevas aquele evangelho que é o único que pode salvar a alma da morte eterna!
+  _Motivo:_ o autor qualifica genericamente outros povos como nações em trevas (linguagem missionária do séc. XIX)
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
   _Motivo:_ o autor apresenta como fato de experiência geral uma afirmação médica ultrapassada e anedótica
@@ -607,367 +757,25 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
   _Motivo:_ o autor inclui “profanadores do sábado” entre os pecadores com a Bíblia na mão, aplicando o mandamento aos cristãos
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:2** · tema: ceia/sacramentos
-  > “Bastava a Paulo, para reconhecer os coríntios como igreja, ver entre eles a doutrina evangélica, o batismo e a Ceia do Senhor” [CALVINO].
-  _Motivo:_ o batismo e a Ceia como marcas da verdadeira igreja
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:6** · tema: dons
-  > pelo poder interior do seu Espírito e pelos dons e milagres exteriores que o acompanhavam [CALVINO].
-  _Motivo:_ dons e milagres como confirmação do evangelho
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:9** · tema: predestinação/eleição
-  > Segundo o seu propósito ({{Rom.8.28}}).
-  _Motivo:_ o chamado ligado ao propósito de Deus
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:13** · tema: batismo
-  > Antes, “para o nome” ({{Gal.3.27}}), o que indica a incorporação envolvida na ideia do batismo.
-  _Motivo:_ o batismo como incorporação a Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:14** · tema: batismo
-  > Batizar era ofício dos diáconos ({{Act.10.48}}) mais do que dos apóstolos
-  _Motivo:_ o autor atribui o batismo ao ofício dos diáconos
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:16** · tema: batismo
-  > É provável que tais “famílias” incluíssem crianças pequenas ({{Act.16.33}}). A história da Igreja favorece este parecer, pois o batismo de crianças foi o costume desde as eras mais antigas.
-  _Motivo:_ o autor defende o batismo de crianças
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:24** · tema: predestinação/eleição
-  > os eleitos, que obedeceram ao chamado; chamados eficazmente ({{Rom.8.28}}, {{Rom.8.30}}).
-  _Motivo:_ chamado “eficaz” dos eleitos
-- **Jamieson, Fausset e Brown · 1 Coríntios 1:27** · tema: predestinação/eleição
-  > A repetição indica a graciosa deliberação do propósito de Deus ({{Jas.2.5}}).
-  _Motivo:_ a escolha de Deus como propósito deliberado
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:2** · tema: batismo
-  > se o batismo virtual destes não lhes valeu para salvá-los da condenação da concupiscência, tampouco o batismo efetivo daqueles os salvará.
-  _Motivo:_ o autor interpreta a passagem do mar como batismo e compara-o ao batismo cristão
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:2** · tema: batismo
-  > OLSHAUSEN entende “a nuvem” e “o mar” como símbolos do Espírito e da água, respectivamente ({{Jhn.3.5}}; {{Act.10.44-47}}).
-  _Motivo:_ nuvem e mar como símbolos do batismo com o Espírito e com água
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:2** · tema: tipologia
-  > Cristo é a coluna de nuvem que nos protege do calor da ira de Deus.
-  _Motivo:_ nuvem, rocha e maná lidos como figuras de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:2** · tema: inspiração
-  > Uma forte prova da inspiração é dada neste fato: as partes históricas da Escritura, sem que nem mesmo os seus autores tivessem consciência disso, são profecias veladas do futuro.
-  _Motivo:_ o autor afirma uma tese sobre a inspiração (autores inconscientes do sentido profético)
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:3** · tema: ceia/sacramentos
-  > assim tiveram o maná, que correspondia ao outro dos dois sacramentos cristãos, a Ceia do Senhor.
-  _Motivo:_ o autor trata batismo e ceia como os dois sacramentos e defende a sua necessidade
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:3** · tema: tipologia
-  > Antes, “espiritual” em sua significação típica, sendo significado Cristo, o verdadeiro Pão do céu ({{Jhn.6.32}}).
-  _Motivo:_ maná como figura de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:3** · tema: ceia/sacramentos
-  > e a fé implícita e reverente deles, embora indistinta, foi-lhes imputada para justificação, da qual o maná era uma espécie de selo sacramental.
-  _Motivo:_ o maná como selo sacramental da justificação
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:4** · tema: tipologia
-  > e esta bebida para o corpo simbolizava a bebida espiritual da Pedra espiritual
-  _Motivo:_ a rocha do deserto como Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:8** · tema: inspiração
-  > Se esta fosse uma discrepância real, militaria antes contra a inspiração do assunto e do pensamento do que contra a inspiração verbal.
-  _Motivo:_ o autor discute discrepância numérica e graus de inspiração (embora a concilie)
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:9** · tema: tipologia
-  > Neste caso, sendo castigados pelas serpentes abrasadoras, foram salvos pela serpente de bronze, o emblema de Cristo
-  _Motivo:_ a serpente de bronze como figura de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:12** · tema: perda da salvação
-  > Do seu lugar na Igreja de Deus (cf. {{1Co.10.8}}, “caíram”). Tanto temporal como espiritualmente ({{Rom.14.4}}).
-  _Motivo:_ o autor admite que o crente pode cair espiritualmente
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:14** · tema: ceia/sacramentos
-  > O Espírito Santo, com isso, também advertiu presciente a Igreja contra a idolatria que foi depois transferida do banquete idólatra para a própria Ceia do Senhor, na ficção da transubstanciação.
-  _Motivo:_ posição sobre a ceia e a transubstanciação
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:16** · tema: ceia/sacramentos
-  > Quem com fé participa do cálice e do pão participa real, mas espiritualmente, do sangue e do corpo de Cristo ({{Eph.5.30}}; {{Eph.5.32}}) e dos benefícios do seu sacrifício na cruz (cf. {{1Co.10.18}}).
-  _Motivo:_ doutrina da presença real espiritual na ceia
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:16** · tema: ceia/sacramentos
-  > É o selo da nossa união viva com Cristo como nosso Salvador, e um meio de participarmos dele ({{Jhn.6.53-57}}).
-  _Motivo:_ a ceia como selo e meio de graça
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:16** · tema: ceia/sacramentos
-  > A especificação distinta do pão e do vinho refuta a doutrina romana da concomitância e a exclusão dos leigos do cálice.
-  _Motivo:_ posição sobre a forma da ceia (contra Roma)
-- **Jamieson, Fausset e Brown · 1 Coríntios 10:21** · tema: ceia/sacramentos
-  > o comungante na Ceia do Senhor tem nela uma comunhão real do corpo de Cristo, ou participação nele, uma vez sacrificado e agora exaltado como Cabeça da humanidade redimida.
-  _Motivo:_ natureza da comunhão na ceia
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:3** · tema: cristologia
-  > “Jesus, portanto, deve ser da mesma essência que Deus: pois, visto que o homem é a cabeça da mulher, e a cabeça é da mesma essência que o corpo, e Deus é a cabeça do Filho, segue-se que o Filho é da mesma essência que o Pai” [CRISÓSTOMO].
-  _Motivo:_ posição sobre a relação entre o Pai e o Filho
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:4** · tema: dons
-  > Pregando no Espírito ({{1Co.12.10}}).
-  _Motivo:_ o autor define profecia como pregação no Espírito
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:5** · tema: dons
-  > Este exemplo de mulheres falando no culto público é um caso extraordinário, justificado apenas pelos dons miraculosos que tais mulheres possuíam como suas credenciais
-  _Motivo:_ posição sobre o exercício de dons (profecia) por mulheres no culto
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:5** · tema: dons
-  > Mesmo aquelas mulheres dotadas de profecia estavam destinadas a exercer o seu dom antes em outros tempos e lugares do que na congregação pública.
-  _Motivo:_ restrição ao uso do dom de profecia por mulheres na congregação
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:7** · tema: cristologia
-  > O Filho divino não é meramente “semelhante” a Deus; ele é Deus de Deus, “sendo de uma só substância (essência) com o Pai” [Credo Niceno].
-  _Motivo:_ afirmação sobre a divindade do Filho
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:24** · tema: ceia/sacramentos
-  > Eles só podiam tê-lo entendido simbólica e analogicamente: assim como este pão é para a vossa saúde corporal, assim o meu corpo é para a saúde espiritual do comungante crente.
-  _Motivo:_ interpretação simbólica das palavras da instituição
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:26** · tema: ceia/sacramentos
-  > Que a Ceia do Senhor seja em memória dele implica que ele está corporalmente ausente, embora espiritualmente presente, pois não se pode dizer que comemoramos alguém ausente.
-  _Motivo:_ posição sobre a presença de Cristo na ceia
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:26** · tema: tipologia
-  > Os pães da proposição, literalmente “pão da presença”, estavam no santuário, mas não no Santo dos Santos ({{Heb.9.1-8}}); assim, a Ceia do Senhor será substituída no céu, o antítipo do Santo dos Santos, pela própria presença corporal de Cristo
-  _Motivo:_ pães da proposição, Lugar Santo e Santo dos Santos como figuras
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:26** · tema: profecia e escatologia
-  > A primeira e a segunda vindas são consideradas como uma só vinda; por isso a expressão não é “volte”, mas “venha”
-  _Motivo:_ posição sobre a vinda de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:27** · tema: ceia/sacramentos
-  > Quem toma o pão sem o vinho, ou o vinho sem o pão, comunga “indignamente” e, assim, “é culpado do corpo e do sangue de Cristo”
-  _Motivo:_ posição sobre a comunhão nas duas espécies
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:29** · tema: ceia/sacramentos
-  > O corpo do Senhor é o seu corpo literal, apreciado e discernido pela alma na recepção fiel, e não presente nos próprios elementos.
-  _Motivo:_ posição sobre a presença de Cristo nos elementos
-- **Jamieson, Fausset e Brown · 1 Coríntios 11:30** · tema: ceia/sacramentos
-  > não uma morte violenta, mas uma resultante de doença, enviada como castigo do Senhor para a salvação do indivíduo
-  _Motivo:_ doença e morte como juízo pela participação indigna na ceia
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:1** · tema: dons
-  > Os dons extraordinários, longe de tornarem os que professavam a fé mais especialmente santos do que nos nossos dias, nem sempre provavam sequer que tais pessoas estivessem em estado seguro ({{Mat.7.22}}).
-  _Motivo:_ o autor relativiza o valor dos dons extraordinários
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:1** · tema: dons
-  > Eles eram necessários no princípio da Igreja:
-  _Motivo:_ o autor afirma que os dons extraordinários eram necessários só no princípio
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:1** · tema: dons
-  > Agora que temos todo o Novo Testamento escrito (que eles não tinham), e o cristianismo estabelecido como resultado dos milagres, não precisamos de mais nenhum milagre para atestar a verdade.
-  _Motivo:_ o autor afirma que os dons miraculosos cessaram
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:1** · tema: dons
-  > Assim, a coluna de nuvem que guiava os israelitas foi retirada quando eles estavam suficientemente certos da presença divina, ficando a manifestação da glória de Deus, dali em diante, encerrada no Santo dos Santos [ARCEBISPO WHATELY].
-  _Motivo:_ ilustração da cessação dos dons
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:4** · tema: obra do Espírito Santo
-  > A Santíssima Trindade aparece aqui: o Espírito Santo neste versículo; Cristo em {{1Co.12.5}}; e o Pai em {{1Co.12.6}}.
-  _Motivo:_ leitura trinitária dos dons
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:8** · tema: dons
-  > Três classes de dons distinguem-se por uma palavra grega distinta para “outro” (uma classe distinta), marcando os três gêneros diferentes
-  _Motivo:_ classificação e definição dos dons pelo autor
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:8** · tema: dons
-  > A pronta expressão (para comunicar a outros, {{Eph.6.19}}) da sabedoria, a saber, novas revelações da sabedoria divina na redenção, em contraste com a filosofia humana
-  _Motivo:_ definição do dom da palavra da sabedoria
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:8** · tema: dons
-  > A pronta expressão, sobrenaturalmente comunicada, de verdades JÁ REVELADAS (nisto se distingue da “palavra da sabedoria”, que se referia a NOVAS revelações).
-  _Motivo:_ definição do dom da palavra da ciência
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:9** · tema: dons
-  > Não nas doutrinas, mas a dos milagres: confiança em Deus, pelo impulso do seu Espírito, de que ele os capacitaria a realizar qualquer milagre requerido
-  _Motivo:_ definição do dom da fé
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:10** · tema: dons
-  > mas, como dá a entender a sua posição entre os “milagres” e o “discernimento de espíritos”, a revelação inspirada do futuro
-  _Motivo:_ definição do dom de profecia
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:10** · tema: dons
-  > O poder de falar várias línguas; também uma linguagem espiritual desconhecida do homem, proferida em êxtase ({{1Co.14.2-12}}).
-  _Motivo:_ definição do dom de línguas
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:12** · tema: batismo
-  > o corpo de Cristo, no qual todos são batizados pelo único Espírito.
-  _Motivo:_ batismo pelo Espírito no corpo de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:12** · tema: tipologia
-  > Assim em {{Psa.18.50}}: “Ao seu ungido (Messias ou Cristo), a Davi (o Davi antitípico) e à sua descendência”.
-  _Motivo:_ Davi como figura de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:13** · tema: batismo
-  > É o efeito pretendido do batismo, que se realiza quando não é frustrado pela infidelidade do homem.
-  _Motivo:_ o autor liga o batismo no Espírito ao batismo com água
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:13** · tema: ceia/sacramentos
-  > Há uma alusão indireta à Ceia do Senhor, assim como há uma alusão direta ao batismo no começo do versículo.
-  _Motivo:_ leitura sacramental do versículo
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:28** · tema: dons
-  > ao passo que os profetas faziam novas revelações e proferiam todas as suas profecias sob a influência do Espírito.
-  _Motivo:_ definição do ministério profético
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:28** · tema: dons
-  > Estes oficiais, embora agora ordinários e permanentes, foram originalmente dotados de modo especial pelo Espírito para o seu ofício
-  _Motivo:_ o autor distingue dotação especial original e ofícios ordinários atuais
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:31** · tema: dons
-  > mas isto não impede que os homens busquem com empenho, por meio de oração, de vigilância e do cultivo das suas faculdades, os maiores dons.
-  _Motivo:_ posição sobre buscar os dons
-- **Jamieson, Fausset e Brown · 1 Coríntios 12:31** · tema: obra do Espírito Santo
-  > É obra do Espírito Santo, e consiste no amor a Deus, por causa do amor de Deus em Cristo para conosco
-  _Motivo:_ o amor como obra do Espírito
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:1** · tema: dons
-  > A nossa pregação moderna é a sucessora da profecia, mas sem a inspiração.
-  _Motivo:_ o autor dá a entender que a profecia inspirada cessou, restando só a pregação
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:5** · tema: dons
-  > As línguas, portanto, devem significar idiomas, e não rapsódias extáticas e ininteligíveis (como imaginou NEANDER): pois Paulo jamais poderia “querer” estas últimas para eles.
-  _Motivo:_ o autor define o dom de línguas apenas como idiomas humanos
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:22** · tema: dons
-  > mas principalmente para ser uma condenação para aqueles, a maioria, que, como Israel nos dias de Isaías, rejeitam o sinal e a mensagem que o acompanha.
-  _Motivo:_ interpretação das línguas como sinal principalmente condenatório para incrédulos
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:23** · tema: dons
-  > que todo o corpo de adoradores é uma turba de “loucos” fanáticos; e de que “a Igreja é como a companhia dos construtores de Babel depois da confusão das línguas, ou como a causa julgada entre dois surdos diante de um juiz surdo, celebrada no epigrama grego” [GRÓCIO].
-  _Motivo:_ caracterização depreciativa do falar em línguas na congregação
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:30** · tema: dons
-  > dê lugar àquele que na reunião é movido a profetizar por uma revelação súbita do Espírito.
-  _Motivo:_ posição sobre o funcionamento da revelação e da profecia no culto
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:32** · tema: obra do Espírito Santo
-  > os seus próprios espíritos, movidos pelo Espírito Santo, não são de tal modo arrebatados pela influência dele que deixem de estar sob o seu próprio controle
-  _Motivo:_ posição sobre como o Espírito Santo age no profeta
-- **Jamieson, Fausset e Brown · 1 Coríntios 14:37** · tema: dons
-  > que parte dessa demonstração consistiu na comunicação de poder miraculoso, que eles então exerciam de modo tão geral que precisavam ser corrigidos no seu emprego irregular
-  _Motivo:_ o “então” pode sugerir que os dons miraculosos eram próprios daquela época
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:1** · tema: perda da salvação
-  > Este é o vosso privilégio atual e efetivo, se não vos deixardes cair da vossa elevada posição.
-  _Motivo:_ o autor admite que o crente pode cair da sua posição
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:3** · tema: expiação
-  > O “por” aqui não implica, como em algumas passagens, substituição vicária, mas “em favor de” ({{Heb.5.3}}; {{1Pe.2.24}}).
-  _Motivo:_ o autor nega que esta passagem expresse a substituição vicária
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:10** · tema: predestinação
-  > contudo a “graça” preponderava de tal modo na obra que a sua própria cooperação é considerada nada, e a graça virtualmente o único agente.
-  _Motivo:_ posição sobre graça e cooperação da vontade humana
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:23** · tema: escatologia
-  > A segunda vinda de Cristo não é um mero ponto no tempo, mas um período que começa com a ressurreição dos justos na sua manifestação e termina com o juízo geral.
-  _Motivo:_ esquema escatológico de duas ressurreições e período entre a vinda e o juízo final
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:23** · tema: sacramentos
-  > efetuada causativamente pelo Espírito Santo, e instrumentalmente pela fé como meio subjetivo, e pelas ordenanças como meio objetivo.
-  _Motivo:_ as ordenanças (sacramentos) como meio objetivo da união com Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:24** · tema: cristologia
-  > A sua humanidade também continuará eternamente, embora, como agora, subordinada ao Pai.
-  _Motivo:_ posição sobre a entrega do reino mediador e a subordinação do Filho
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:24** · tema: escatologia
-  > O efeito produzido durante o reinado milenar dele e dos seus santos
-  _Motivo:_ o autor afirma um reinado milenar de Cristo com os santos
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:28** · tema: cristologia
-  > Não como as criaturas o são, mas como Filho voluntariamente subordinado ao Pai, embora coigual com Ele.
-  _Motivo:_ posição sobre a sujeição do Filho ao Pai
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:29** · tema: batismo
-  > Muitos na Igreja antiga adiavam o batismo até perto da morte. Esta parece a melhor interpretação;
-  _Motivo:_ interpretação do “batismo pelos mortos”
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:44** · tema: obra do Espírito Santo
-  > O Espírito Santo no espírito dos crentes é, de fato, penhor de um estado superior ({{Rom.8.11}}), mas entretanto, no corpo, a alma animal prepondera; no futuro o Espírito predominará, e a alma animal estará devidamente subordinada.
-  _Motivo:_ posição sobre a ação do Espírito no crente agora e na ressurreição
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:45** · tema: tipologia
-  > Ele é assim chamado em {{Job.19.25}}; ver. em {{Job.19.25}} (compare {{Rom.5.14}}).
-  _Motivo:_ Cristo como o “último Adão” visto em Jó e em Adão como figura
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:51** · tema: escatologia
-  > disto Enoque e Elias são tipos e precursores.
-  _Motivo:_ transformação dos vivos na vinda de Cristo, com Enoque e Elias como tipos
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:52** · tema: escatologia
-  > Ou o Espírito, por meio de Paulo, insinua que as outras trombetas mencionadas posteriormente no Apocalipse precederão, e que esta será a última de todas
-  _Motivo:_ relaciona a última trombeta com as trombetas do Apocalipse
-- **Jamieson, Fausset e Brown · 1 Coríntios 15:53** · tema: escatologia
-  > Em parte alguma se ensina a imortalidade da alma separada do corpo, noção que muitos erroneamente derivaram dos filósofos pagãos.
-  _Motivo:_ posição sobre a imortalidade da alma e o estado intermediário
-- **Jamieson, Fausset e Brown · 1 Coríntios 2:4** · tema: dons
-  > manifestada então tanto exteriormente por milagres como interiormente pela atuação no coração; agora somente desta última e mais importante maneira
-  _Motivo:_ o autor afirma que a demonstração do Espírito por milagres cessou
-- **Jamieson, Fausset e Brown · 1 Coríntios 2:7** · tema: predestinação/eleição
-  > Literalmente, “predestinou” (cf. {{1Co.2.9}}), “preparou para os que o amam”.
-  _Motivo:_ predestinação da sabedoria de Deus para os que o amam
-- **Jamieson, Fausset e Brown · 1 Coríntios 2:10** · tema: obra do Espírito Santo
-  > A inspiração dos pensamentos (no que diz respeito à verdade essencial à salvação) faz o cristão
-  _Motivo:_ o autor distingue a inspiração de pensamentos (do cristão) da inspiração de palavras (do profeta)
-- **Jamieson, Fausset e Brown · 1 Coríntios 2:10** · tema: obra do Espírito Santo
-  > Isto prova a personalidade e a divindade do Espírito Santo.
-  _Motivo:_ personalidade e divindade do Espírito
-- **Jamieson, Fausset e Brown · 1 Coríntios 2:13** · tema: tipologia
-  > ilustrando os mistérios do evangelho pela comparação com os tipos do Antigo Testamento [CRISÓSTOMO].
-  _Motivo:_ os tipos do Antigo Testamento como ilustração do evangelho
-- **Jamieson, Fausset e Brown · 1 Coríntios 2:15** · tema: obra do Espírito Santo
-  > O Espírito guia a toda a verdade e santidade; mas a sua influência sobre os crentes e sobre a Igreja é por enquanto parcial.
-  _Motivo:_ o autor afirma que nem o crente nem a Igreja guiados pelo Espírito são infalíveis
-- **Jamieson, Fausset e Brown · 1 Coríntios 3:6** · tema: obra do Espírito Santo
-  > Deus opera por meio de instrumentos e promete o Espírito Santo no uso fiel dos meios.
-  _Motivo:_ o Espírito prometido no uso fiel dos meios
-- **Jamieson, Fausset e Brown · 1 Coríntios 3:13** · tema: escatologia
-  > O fogo (provavelmente figurado aqui, como o ouro, o feno etc.) não é o purgatório (como Roma ensina, isto é, purificador e punitivo), mas probatório
-  _Motivo:_ interpretação do fogo do juízo final e refutação do purgatório
-- **Jamieson, Fausset e Brown · 1 Coríntios 3:15** · tema: perda da salvação
-  > não que perderá a salvação (que é inteiramente um dom gratuito, não um “galardão” ou salário), pois ele continua sobre o fundamento
-  _Motivo:_ o mestre que edifica mal não perde a salvação
-- **Jamieson, Fausset e Brown · 1 Coríntios 3:15** · tema: perda da salvação
-  > um homem pode errar quanto às primeiras e ainda assim ser salvo, mas não quanto às últimas
-  _Motivo:_ distinção entre doutrinas secundárias e fundamentais para a salvação
-- **Jamieson, Fausset e Brown · 1 Coríntios 3:17** · tema: perda da salvação
-  > assim qualquer cristão que viole a santidade do templo espiritual perecerá eternamente
-  _Motivo:_ o cristão que profana o templo pode perecer eternamente
-- **Jamieson, Fausset e Brown · 1 Coríntios 4:15** · tema: batismo
-  > a regeneração não pode estar inseparavelmente no batismo e pelo batismo ({{1Co.1.14-17}}).
-  _Motivo:_ o autor nega a regeneração batismal
-- **Jamieson, Fausset e Brown · 1 Coríntios 4:20** · tema: obra do Espírito Santo
-  > Não “discursos” vazios, mas o “poder” manifesto do Espírito atesta a presença do “reino de Deus”
-  _Motivo:_ o poder manifesto do Espírito como sinal do reino numa igreja
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:2** · tema: ceia/sacramentos
-  > aquela, a exclusão apenas da Ceia do Senhor, mas não da Igreja.
-  _Motivo:_ o autor descreve graus de excomunhão, um deles a exclusão da Ceia do Senhor
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:4** · tema: dons
-  > Este poder de juízo infalível limitava-se aos apóstolos; pois só eles tinham o poder de operar milagres como credenciais que atestavam a sua infalibilidade.
-  _Motivo:_ o autor restringe aos apóstolos o poder de operar milagres e de juízo infalível
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:4** · tema: inspiração
-  > Mesmo os apóstolos, em casos comuns e quando não estavam especial e conscientemente inspirados, eram falíveis
-  _Motivo:_ o autor afirma que os apóstolos nem sempre falavam inspirados
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:5** · tema: dons
-  > Paulo delega aqui à Igreja de Corinto o seu próprio poder especial de apóstolo, o de infligir doença corporal ou morte como castigo do pecado
-  _Motivo:_ o autor interpreta “entregar a Satanás” como poder apostólico especial de infligir doença ou morte
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:7** · tema: tipologia
-  > assim também, já tendo sido imolado Cristo, a nossa Páscoa, não haja fermento de mal em vós, que sois a “massa sem fermento”.
-  _Motivo:_ o cordeiro pascal como figura de Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:7** · tema: ceia/sacramentos
-  > Assim a Páscoa judaica deu lugar naturalmente à nossa Páscoa cristã.
-  _Motivo:_ o autor liga a Páscoa judaica à festa cristã da Páscoa
-- **Jamieson, Fausset e Brown · 1 Coríntios 5:9** · tema: inspiração
-  > a nossa primeira Epístola, como trata do mesmo assunto com mais amplitude, substituiu a anterior, que o Espírito Santo não destinou à orientação da Igreja em geral e que, por isso, não foi preservada.
-  _Motivo:_ o autor afirma a existência de uma carta apostólica perdida, não destinada pelo Espírito à Igreja
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:2** · tema: escatologia
-  > As nações da terra, e Israel à frente delas, na carne, serão, segundo esta visão, os súditos do governo do Senhor e dos seus santos em corpos glorificados.
-  _Motivo:_ o autor expõe um reino milenar terreno de Cristo e dos santos sobre as nações e Israel
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:2** · tema: escatologia
-  > O erro dos quiliastas foi adotar a visão meramente carnal, restringindo o reino à sua parte terrestre.
-  _Motivo:_ posição sobre o milênio (quiliasmo)
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:2** · tema: eleição
-  > Reinar e ser salvo não são necessariamente sinônimos.
-  _Motivo:_ o autor distingue os santos que reinam dos salvos que são governados
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:5** · tema: dons
-  > uma pessoa sábia que tivesse o carisma, ou dom, de governo da igreja.
-  _Motivo:_ menção ao dom de governo da igreja
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:11** · tema: batismo
-  > “Lavados” precede ambas, e portanto deve referir-se ao novo nascimento exterior do cristão pela água, sinal da separação interior para o Senhor pela inspiração do Espírito como semente de nova vida
-  _Motivo:_ o autor interpreta “lavados” como o batismo com água, “novo nascimento exterior”
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:11** · tema: batismo
-  > presume que o batismo realiza o seu propósito original e que os batizados exteriormente entram interiormente em comunhão vital com Cristo
-  _Motivo:_ o autor cita o Ofício Batismal anglicano e liga o batismo exterior à comunhão com Cristo
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:11** · tema: predestinação
-  > onde parece significar antes a separação de alguém como consagrado pelo Espírito no propósito eterno de Deus.
-  _Motivo:_ santificação ligada ao propósito eterno de Deus
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:14** · tema: escatologia
-  > Os crentes serão ressuscitados dentre os demais mortos (ver sobre {{Php.3.11}}): a primeira ressurreição ({{Rev.20.5}}).
-  _Motivo:_ o autor defende a primeira ressurreição, só dos crentes, distinta da dos demais mortos
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:17** · tema: obra do Espírito Santo
-  > pois o espírito, que normalmente é o órgão do Espírito Santo no homem, está no homem carnal tão encoberto pelo que é sensual que é totalmente ignorado
-  _Motivo:_ o espírito humano como órgão do Espírito Santo
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:19** · tema: obra do Espírito Santo
-  > O Espírito de Deus, invisível, mas muito mais eficaz, no templo espiritual, ocupa agora o lugar da Shekiná visível no antigo templo material.
-  _Motivo:_ o Espírito habitando no crente como templo
-- **Jamieson, Fausset e Brown · 1 Coríntios 6:19** · tema: tipologia
-  > Assim como os judeus tinham um só templo, assim, no sentido mais pleno, todas as igrejas cristãs e todos os crentes individuais formam um só templo.
-  _Motivo:_ o templo antigo como figura da Igreja e do crente
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:10** · tema: inspiração
-  > Em ambos os casos, igualmente, as coisas escritas são inspiradas pelo Espírito de Deus, “mas não todas para todos os tempos, nem todas sobre as verdades primárias da fé” [ALFORD].
-  _Motivo:_ o autor, citando Alford, relativiza a validade permanente de partes do texto inspirado
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:14** · tema: batismo
-  > mas onde um dos pais é crente, os filhos são considerados não estranhos, mas admissíveis, mesmo na infância, como participantes da aliança cristã
-  _Motivo:_ o autor defende o batismo de crianças
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:14** · tema: batismo
-  > O batismo de crianças substituiu tacitamente a circuncisão das crianças
-  _Motivo:_ o autor defende o batismo infantil como substituto da circuncisão e critica os anabatistas
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:14** · tema: batismo
-  > Os anabatistas querem que adiemos o batismo até a maturidade, já que a criança não pode entender a natureza dele.
-  _Motivo:_ o autor rejeita o batismo só na maturidade, com o argumento de Whately
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:14** · tema: sábado
-  > assim como o domingo cristão, o dia do Senhor, substituiu gradualmente o sábado judaico
-  _Motivo:_ posição sobre a substituição do sábado pelo domingo
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:17** · tema: eleição
-  > “Como o Senhor repartiu a cada um, como Deus chamou a cada um, assim ande”
-  _Motivo:_ menção ao chamado de Deus e à condição designada a cada um
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:25** · tema: inspiração
-  > O Senhor me inspira neste caso a vos dar apenas uma recomendação, que sois livres para adotar ou rejeitar, não uma ordem positiva.
-  _Motivo:_ o autor distingue graus de autoridade nas palavras inspiradas de Paulo
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:25** · tema: inspiração
-  > Paulo, pelo Espírito, revoga o mandamento de Deus do Antigo Testamento de despedir as mulheres estrangeiras
-  _Motivo:_ o autor afirma que Paulo revoga um mandamento do Antigo Testamento
-- **Jamieson, Fausset e Brown · 1 Coríntios 7:26** · tema: escatologia
-  > e que haviam de prevalecer por todo o mundo antes da destruição de Jerusalém, segundo a profecia de Cristo
-  _Motivo:_ o autor liga a “instante necessidade” à destruição de Jerusalém
-- **Jamieson, Fausset e Brown · 1 Coríntios 8:3** · tema: eleição
-  > Amar a Deus é conhecer a Deus; e aquele que assim conhece a Deus foi primeiro conhecido por Deus
-  _Motivo:_ o conhecimento prévio de Deus como fonte do amor do crente
-- **Jamieson, Fausset e Brown · 1 Coríntios 8:6** · tema: cristologia
-  > Tão inteiramente o Pai e o Filho são um
-  _Motivo:_ afirmação sobre a unidade do Pai e do Filho
-- **Jamieson, Fausset e Brown · 1 Coríntios 8:11** · tema: perda da salvação
-  > O irmão fraco perde a sua fé e, se não a recuperar, a sua salvação [BENGEL]
-  _Motivo:_ o autor afirma que o irmão pode perder a fé e a salvação
-- **Jamieson, Fausset e Brown · 1 Coríntios 8:11** · tema: expiação
-  > Note-se aqui que não é argumento contra o dogma de que Cristo morreu por todos, até pelos que perecem, dizer que assim Ele teria morrido em vão por muitos.
-  _Motivo:_ o autor defende a expiação universal (Cristo morreu por todos, até pelos que perecem)
-- **Jamieson, Fausset e Brown · 1 Coríntios 8:11** · tema: predestinação
-  > O ingrediente mais terrível do seu cálice será que poderiam ter sido salvos, mas não quiseram: Cristo morreu para redimir até a eles.
-  _Motivo:_ o autor afirma que os perdidos poderiam ter sido salvos, mas recusaram
+- **Adam Clarke · 2 Coríntios 1:8** · tema: dons
+  > Como Listra ficava propriamente na Ásia, a menos que ele queira dizer a Ásia Menor, e o seu apedrejamento em Listra evidentemente lhe tirou a vida, de modo que o seu levantamento foi efeito do poder milagroso de Deus, poder-se-ia supor que ele se refere a isso.
+  _Motivo:_ o autor afirma que Paulo de fato morreu em Listra e foi ressuscitado milagrosamente
+- **Adam Clarke · 2 Coríntios 1:21** · tema: obra do Espírito Santo
+  > e ele nos ungiu, dando-nos as influências extraordinárias do Espírito Santo, para que pudéssemos ministrar eficazmente este evangelho para a vossa salvação.
+  _Motivo:_ o autor entende a unção como dom extraordinário do Espírito dado aos apóstolos
+- **Adam Clarke · 2 Coríntios 1:22** · tema: dons
+  > Não só imprimiu profundamente a sua verdade e a sua imagem no nosso coração, mas, pelos dons miraculosos do Espírito Santo, atestou a verdade da nossa unção ou chamado extraordinário ao ministério.
+  _Motivo:_ o autor liga o selo aos dons miraculosos como atestação do chamado apostólico
+- **Adam Clarke · 2 Coríntios 1:22** · tema: obra do Espírito Santo
+  > Aquele que for então encontrado com o penhor do Espírito de Deus no coração não só será salvo da morte, mas terá aquela vida eterna da qual ele é o penhor, o sinal e a evidência. Sem este arrhabon não pode haver glória.
+  _Motivo:_ o autor afirma que o penhor do Espírito no coração é condição para a vida eterna
+- **Adam Clarke · 2 Coríntios 1:24** · tema: inspiração
+  > Mas haverão quaisquer outros, pessoas que não são apóstolos, que não estão sob a influência inerrante e infalível do Espírito Santo, de arrogar a si mesmos este domínio sobre a fé da humanidade
+  _Motivo:_ o autor restringe a autoridade doutrinária infalível aos apóstolos e polemiza contra a autoridade eclesiástica (Roma)
+- **Adam Clarke · 2 Coríntios 4:4** · tema: predestinação
+  > o grande Deus do céu e da terra é quem judicialmente cega os seus olhos, engorda o seu coração, isto é, torna-o estúpido, dá-lhes o espírito de sono e encurva-lhes as costas etc.
+  _Motivo:_ o autor sustenta que o “deus deste século” é o Deus verdadeiro, que cega judicialmente os incrédulos (contra a leitura comum que o identifica com Satanás)
+- **Adam Clarke · 2 Coríntios 4:4** · tema: religioes
+  > e por isso, na primeiríssima surata do Alcorão, ele é chamado Rubbi Alalameen, “o Senhor de ambos os mundos”, expressão perfeitamente semelhante à de cima.
+  _Motivo:_ usa o Alcorão como ilustração do sentido de “século/mundo”
 
