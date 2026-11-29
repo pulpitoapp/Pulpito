@@ -160,6 +160,8 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > não posso deixar de duvidar da autenticidade do texto em questão
 - **Adam Clarke · 2 João 1:3** · tema: cristologia
   > O apóstolo continua a ter em vista a concepção milagrosa de Cristo; coisa que os gnósticos negavam absolutamente; doutrina que está no fundamento da nossa salvação.
+- **Adam Clarke · Judas 1:9** · tema: cristologia
+  > A palavra Miguel, מיכאל, parece ser composta de מי mi, quem, כ ke, como, e אל El, Deus: aquele que é como Deus; por isso, por esta personagem, no Apocalipse, muitos entendem o Senhor Jesus.
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
 - **Jamieson, Fausset e Brown · 1 Coríntios 15:3** · tema: expiação
@@ -170,11 +172,107 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Por isso, as palavras foram primeiro escritas como comentário marginal para completar o sentido do texto e depois, pelo menos já no século VIII, introduzidas no texto da Vulgata latina.
 - **Jamieson, Fausset e Brown · 1 João 5:18** · tema: perda da salvação
   > A sua regeneração divina cortou de uma vez por todas a sua ligação com o príncipe deste mundo.
+- **Jamieson, Fausset e Brown · Judas 1:4** · tema: predestinação/eleição
+  > é o fundamento sobre o qual tais caracteres apóstatas são destinados à condenação
+- **Jamieson, Fausset e Brown · Judas 1:4** · tema: predestinação/eleição
+  > A própria Escritura reflete o caráter de Deus desde a eternidade, que é o fundamento dos seus decretos desde a eternidade.
 - **Vincent · João 1:33** · tema: batismo
   > Aqui, porém, pareceria significar o elemento da vida nova, assim como ἐν ὕδατι, em água, significa o elemento do batismo simbólico, e poderia ser mais bem traduzida por “em”.
 
 ## Ainda não revisados
 
+- **Albert Barnes · Apocalipse 1:1** · tema: escatologia
+  > A verdadeira ideia parece ser que o escritor contemplava uma série de acontecimentos que haviam de ocorrer, e que essa série estava prestes a começar.
+- **Albert Barnes · Apocalipse 1:4** · tema: religioes
+  > Assim Plutarco (<i>De Is. et Osir.</i> p. 354), falando de um templo de Ísis em Saís, no Egito, diz:
+- **Albert Barnes · Apocalipse 1:4** · tema: religioes
+  > Assim, no Zend-Avesta de Zoroastro, mencionam-se sete amshaspands, ou arcanjos.
+- **Albert Barnes · Apocalipse 1:4** · tema: espirito
+  > Por estas razões, parece-me que se deve preferir a interpretação que aplica a expressão ao Espírito Santo;
+- **Albert Barnes · Apocalipse 1:7** · tema: religioes
+  > Assim também, entre os pagãos, era comum representar as suas divindades aparecendo vestidas de uma nuvem:
+- **Albert Barnes · Apocalipse 1:8** · tema: cristologia
+  > isto não pode ser apresentado com propriedade como texto de prova para demonstrar a sua divindade.
+- **Albert Barnes · Apocalipse 1:10** · tema: espirito
+  > É claro que João não quer dizer aqui que estava sob a influência do Espírito Santo num sentido tal que estivesse inspirado,
+- **Albert Barnes · Apocalipse 1:10** · tema: sábado
+  > não devemos deixar, apesar disso, de observar o sábado cristão.
+- **Albert Barnes · Apocalipse 1:19** · tema: escatologia
+  > A interpretação mais natural, porém, pareceria ser que ela se estenderia muito pelos anos futuros,
+- **Albert Barnes · Apocalipse 1:20** · tema: ceia
+  > Isto é, representam, ou denotam — de acordo com um uso comum nas Escrituras. {{Mat.26.26}}.
+- **Albert Barnes · Apocalipse 2:5** · tema: escatologia
+  > Não há a menor evidência de que a igreja de Éfeso se tenha arrependido, e a ameaça cumpriu-se da maneira mais notável.
+- **Albert Barnes · Apocalipse 2:5** · tema: perda da salvação
+  > Ainda que venham finalmente a ser salvos, os seus dias podem ser sem consolo, e talvez os seus últimos momentos sem um raio de esperança consciente.
+- **Albert Barnes · Apocalipse 2:17** · tema: obra do Espírito Santo
+  > O cristão o recebe como penhor do favor divino e como prova de que será salvo; ao mundo, aquilo em que ele confia parece ser entusiasmo, fanatismo ou ilusão.
+- **Albert Barnes · Apocalipse 2:20** · tema: dons
+  > pois, além do fato de que era contrário a todo o espírito do cristianismo que uma mulher fosse mestra pública, havia uma incongruência especial em que ela fosse defensora de opiniões e práticas tão abomináveis
+- **Albert Barnes · Apocalipse 2:26** · tema: escatologia
+  > Não se diz que teriam poder exclusivo sobre as nações, ou que ocupariam cargos de confiança sob ele durante um reinado pessoal na terra; mas o sentido é que seriam associados a ele na sua glória futura.
+- **Albert Barnes · Apocalipse 2:27** · tema: escatologia
+  > Se assim é, então esta passagem não deve ser alegada como tendo qualquer referência a um imaginário reinado pessoal do Salvador e dos santos na terra.
+- **Albert Barnes · Apocalipse 3:1** · tema: obra do Espírito Santo
+  > aquele grande Agente, de cujas graciosas influências todos dependiam para possuir a verdadeira religião, podia ser dado ou retido por ele, segundo a sua vontade.
+- **Albert Barnes · Apocalipse 3:5** · tema: perda da salvação
+  > há a mais positiva certeza de que isso nunca será feito, e a salvação dos remidos estará, portanto, segura.
+- **Albert Barnes · Apocalipse 3:7** · tema: tipologia
+  > não prova que aqui se refiram a um ou a outro, nem que Eliaquim fosse um tipo de Cristo
+- **Albert Barnes · Apocalipse 3:9** · tema: eleição
+  > prova que ele tem poder sobre o coração do homem e pode assegurar o resultado que quiser.
+- **Albert Barnes · Apocalipse 3:10** · tema: perda da salvação
+  > e de tal maneira que a sua salvação não fosse posta em perigo.
+- **Albert Barnes · Apocalipse 3:10** · tema: perda da salvação
+  > Embora outros caiam, tu não cairás;
+- **Albert Barnes · Apocalipse 3:12** · tema: perda da salvação
+  > Compare {{Jhn.6.37}}; {{Jhn.10.28-29}}; {{1Jn.2.19}}, como ilustração do sentimento aqui expresso.
+- **Albert Barnes · Apocalipse 3:12** · tema: escatologia
+  > É afastar-se de todas as leis próprias de interpretação explicar isto literalmente, como se uma cidade fosse efetivamente baixada do céu; e igualmente inferir desta passagem, e das outras de sentido semelhante neste livro, que uma cidade será literalmente erguida para residência dos santos.
+- **Albert Barnes · Apocalipse 3:12** · tema: escatologia
+  > Mas quem pode crer nisso?
+- **Albert Barnes · Apocalipse 3:14** · tema: cristologia
+  > Resta, portanto, o terceiro significado: que ele é “o princípio da criação de Deus” no sentido de que é a cabeça ou o príncipe da criação;
+- **Albert Barnes · Apocalipse 3:15** · tema: eleição
+  > Pode-se presumir que, por estas razões, o próprio Deus fará menos esforço direto para converter e salvar tais pessoas.
+- **Albert Barnes · Apocalipse 3:16** · tema: escatologia
+  > A ideia é que eles seriam completamente rejeitados e lançados fora como igreja: ameaça da qual houve abundante cumprimento em tempos posteriores.
+- **Albert Barnes · Apocalipse 3:20** · tema: eleição
+  > que ele deseja ser admitido à nossa amizade; e que reconhece a nossa liberdade nesta questão.
+- **Albert Barnes · Apocalipse 3:20** · tema: eleição
+  > Pode-se observar ainda que isto também reconhece a liberdade do homem.
+- **Albert Barnes · Apocalipse 3:20** · tema: eleição
+  > (3) que há um reconhecimento do nosso livre-arbítrio na religião
+- **Albert Barnes · Apocalipse 4:0** · tema: dons
+  > assim João foi investido no ofício de dar a conhecer as coisas futuras — o último profeta do mundo — por uma visão semelhante.
+- **Albert Barnes · Apocalipse 4:0** · tema: escatologia
+  > Ao redor do trono estão reunidos os anciãos da igreja, tendo sobre a cabeça coroas de ouro: símbolos do triunfo final da igreja, {{Rev.4.4}}.
+- **Albert Barnes · Apocalipse 4:0** · tema: obra do Espírito Santo
+  > sete lâmpadas acesas diante do trono representam o Espírito de Deus, em suas diversas operações, saindo pelo mundo para iluminar, santificar e salvar, {{Rev.4.5}}.
+- **Albert Barnes · Apocalipse 4:0** · tema: escatologia
+  > O trono é sustentado por quatro seres viventes, cheios de olhos: emblemas do poder que tudo vê daquele que está assentado sobre o trono, e da sua providência sempre vigilante, {{Rev.4.6}}.
+- **Albert Barnes · Apocalipse 4:4** · tema: escatologia
+  > (5.) Destinam-se a representar toda a igreja, em todas as terras e em todas as épocas do mundo.
+- **Albert Barnes · Apocalipse 4:5** · tema: obra do Espírito Santo
+  > Podem indicar que todas as operações desse Espírito são da natureza da luz, dissipando as trevas e vivificando e animando todas as coisas.
+- **Albert Barnes · Apocalipse 4:6** · tema: escatologia
+  > A visão dos “seres viventes”, portanto, não é, segundo suponho, uma representação dos atributos de Deus como tais, mas uma representação emblemática do governo divino
+- **Albert Barnes · Apocalipse 4:7** · tema: religioes
+  > Um fragmento dos oráculos de Zoroastro, preservado por Eusébio, declara que ‘Deus é aquele que tem cabeça de falcão.
+- **Albert Barnes · Apocalipse 4:7** · tema: religioes
+  > Objeto de culto semelhante se encontrava nas mitologias indiana, grega e escandinava, e a imagem parece ter sido adotada cedo e amplamente para representar a divindade.
+- **Albert Barnes · Apocalipse 4:10** · tema: escatologia
+  > O grande propósito era revelar o que Deus havia de fazer nos tempos futuros, nas diversas revoluções que haviam de ocorrer na terra, até que o seu governo fosse firmemente estabelecido e os princípios da sua administração prevalecessem em toda parte
+- **Albert Barnes · Apocalipse 5:6** · tema: escatologia
+  > Deve-se observar que esta representação é meramente simbólica, e não devemos supor que o Redentor tenha realmente assumido esta forma, nem que ele apareça nesta forma no céu.
+- **Albert Barnes · Apocalipse 5:6** · tema: obra do Espírito Santo
+  > Assim, todas as operações do Espírito estão ligadas à obra da redenção e fazem parte dela.
+- **Albert Barnes · Apocalipse 5:7** · tema: escatologia
+  > Mas é absolutamente certo que ele tenha aparecido na forma de um cordeiro?
+- **Albert Barnes · Apocalipse 5:9** · tema: escatologia
+  > Isso só pode ser verdade pelo fato de que o conhecimento da verdadeira religião ainda será difundido entre todas essas porções menores da raça humana; isto é, de que a sua difusão será universal.
+- **Albert Barnes · Apocalipse 5:10** · tema: escatologia
+  > Não se diz que este será um reinado sob o Salvador num reino literal na terra; nem se diz que os santos descerão do céu e ocuparão tronos de poder sob Cristo como rei visível.
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
 - **Adam Clarke · Êxodo 1:22** · tema: tipologia
@@ -487,44 +585,4 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > E, no entanto, quem supõe que estes estejam sob algum decreto de necessidade que os obrigue a continuar pecando e a ir para a perdição? Nem estão; nem Faraó estava.
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
-- **Jamieson, Fausset e Brown · Judas 1:1** · tema: cristologia
-  > pois as tradições antigas concordam universalmente em que Maria, a mãe de Jesus, permaneceu perpetuamente virgem
-- **Jamieson, Fausset e Brown · Judas 1:1** · tema: perda da salvação
-  > Judas menciona de antemão a fonte e a garantia da consumação final da salvação dos crentes
-- **Jamieson, Fausset e Brown · Judas 1:1** · tema: predestinação/eleição
-  > O chamado eficaz de Deus, no exercício da sua prerrogativa divina, garante a segurança eterna deles.
-- **Jamieson, Fausset e Brown · Judas 1:4** · tema: predestinação/eleição
-  > é o fundamento sobre o qual tais caracteres apóstatas são destinados à condenação
-- **Jamieson, Fausset e Brown · Judas 1:4** · tema: predestinação/eleição
-  > A própria Escritura reflete o caráter de Deus desde a eternidade, que é o fundamento dos seus decretos desde a eternidade.
-- **Jamieson, Fausset e Brown · Judas 1:4** · tema: cristologia
-  > Em virtude da perfeita unidade de Cristo com o Pai, ele, assim como o Pai, é chamado “o ÚNICO” Deus e “SOBERANO”.
-- **Jamieson, Fausset e Brown · Judas 1:5** · tema: cristologia
-  > tão perfeitamente é Jesus um com o Deus da teocracia israelita
-- **Jamieson, Fausset e Brown · Judas 1:9** · tema: cristologia
-  > erram, portanto, os que confundem Cristo com Miguel
-- **Jamieson, Fausset e Brown · Judas 1:9** · tema: escatologia
-  > amostra e penhor do futuro reino da ressurreição, que há de ser inaugurado quando Miguel se levantar em favor do povo de Deus
-- **Jamieson, Fausset e Brown · Judas 1:9** · tema: tipologia
-  > É digno de nota que se registra aqui a mesma repreensão que foi usada pelo Anjo do SENHOR, ou Jeová, a Segunda Pessoa
-- **Jamieson, Fausset e Brown · Judas 1:9** · tema: escatologia
-  > A plena justificação de Israel e de todos os crentes, e a repreensão final do acusador, ainda são futuras.
-- **Jamieson, Fausset e Brown · Judas 1:12** · tema: ceia/sacramentos
-  > assim também ministros na Ceia do Senhor procuraram fazer dela um sacrifício, e de si mesmos os sacerdotes sacrificadores, usurpando a função do nosso único Sacerdote cristão, Cristo Jesus
-- **Jamieson, Fausset e Brown · Judas 1:12** · tema: batismo
-  > e depois, pela profissão de fé e pelo batismo, ressuscitados da morte do pecado para a vida da justiça, mas agora mortos de novo pela apostasia
-- **Jamieson, Fausset e Brown · Judas 1:14** · tema: inspiração
-  > O Espírito Santo, por meio de Judas, selou a verdade desta parte da matéria contida no livro de Enoque
-- **Jamieson, Fausset e Brown · Judas 1:14** · tema: escatologia
-  > O sétimo depois de Adão profetizou as coisas que hão de encerrar a sétima era do mundo [BENGEL].
-- **Jamieson, Fausset e Brown · Judas 1:19** · tema: obra do Espírito Santo
-  > o estado devido, no desígnio de Deus, é que “o espírito”, que é o receptor do Espírito Santo que une o homem a Deus, esteja em primeiro lugar e governe a alma
-- **Jamieson, Fausset e Brown · Judas 1:20** · tema: obra do Espírito Santo
-  > Ninguém pode orar corretamente a não ser estando no Espírito, isto é, no elemento da sua influência.
-- **Jamieson, Fausset e Brown · Judas 1:20** · tema: dons
-  > CRISÓSTOMO afirma que, entre os carismas concedidos no princípio da dispensação do Novo Testamento, estava o dom de oração
-- **Jamieson, Fausset e Brown · Judas 1:21** · tema: perda da salvação
-  > Está implícita a necessidade de o homem vigiar; ao mesmo tempo, ele não pode guardar-se a si mesmo, a menos que Deus, no seu amor, o guarde.
-- **Jamieson, Fausset e Brown · Judas 1:23** · tema: batismo
-  > Os cristãos, que receberam no batismo a veste branca em sinal de pureza
 
