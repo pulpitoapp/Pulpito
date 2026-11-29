@@ -48,8 +48,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > vindicando a sua verdade e a sua justiça e mantendo os princípios do seu governo tanto como se o próprio pecador tivesse sofrido a pena da lei
 - **Albert Barnes · Colossenses 1:22** · tema: expiação
   > A lei não os acusará, pois a morte do seu Redentor fez tanto para honrá-la quanto o teria feito o castigo deles mesmos;
-- **Albert Barnes · 1 Timóteo 5:10** · tema: sacramentos
-  > Não há a mínima prova de que ele se refira a isto como um rito religioso, ou ordenança, mais do que se refere ao ato de criar filhos como rito religioso.
 - **Albert Barnes · 1 Timóteo 5:21** · tema: escatologia
   > Ninguém pode provar que os anjos, e os espíritos dos santos que partiram, não são testemunhas do que fazemos.
 - **Albert Barnes · Filemom 1:18** · tema: expiação
@@ -82,10 +80,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > No todo, portanto, a evidência me parece clara de que esta passagem não é parte genuína dos escritos inspirados e não deve ser invocada como prova da doutrina da Trindade.
 - **Albert Barnes · 1 João 5:7** · tema: patristica
   > III. Nunca é citada pelos pais gregos nas suas controvérsias sobre a doutrina da Trindade — uma passagem que seria tão pertinente e que não poderia ter deixado de ser citada se fosse genuína; e não é mencionada pelos pais latinos até o tempo de Vigílio, no fim do século V. Se a passagem fosse tida por genuína — mais ainda, se se soubesse sequer que existia e que tinha alguma probabilidade a seu favor —, é incrível que em todas as controvérsias que ocorreram a respeito da natureza divina, e em todos os esforços para definir a doutrina da Trindade, essa passagem nunca tivesse sido mencionada. Mas nunca o foi; pois deve ser evidente a qualquer um que examine o assunto com mente imparcial que as passagens em que se confia para provar que ela foi citada por Atanásio, Cipriano, Agostinho etc. (Wetstein, II, p. 725) não são tiradas deste lugar, e não são como as que eles teriam feito se conhecessem esta passagem e tivessem a intenção de citá-la.
-- **Albert Barnes · Apocalipse 17:1** · tema: escatologia
-  > Em {{Rev.17.18}} diz-se expressamente que “a mulher é a grande cidade que reina sobre os reis da terra” — isto é, como suponho, a Roma papal; e o propósito aqui é representá-la como semelhante a uma mulher devassa — representante adequada de uma igreja apóstata, corrupta e infiel.
-- **Albert Barnes · Apocalipse 2:20** · tema: dons
-  > pois, além do fato de que era contrário a todo o espírito do cristianismo que uma mulher fosse mestra pública, havia uma incongruência especial em que ela fosse defensora de opiniões e práticas tão abomináveis
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
 - **Adam Clarke · Êxodo 17:11** · tema: patristica
@@ -94,10 +88,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Na minha opinião, a parte principal do preço da redenção foi paga nesta agonia sem precedentes e indescritível.
 - **Adam Clarke · Mateus 27:46** · tema: cristologia
   > uma coisa é certa, a saber: que as palavras não podiam ser usadas por nosso Senhor no sentido em que geralmente são entendidas
-- **Adam Clarke · Mateus 5:48** · tema: obra do Espírito Santo
-  > assim também na vossa natureza finita não habitará pecado, pois a lei do Espírito de vida em Cristo Jesus vos livrará da lei do pecado e da morte
-- **Adam Clarke · Mateus 6:10** · tema: obra do Espírito Santo
-  > Não implica claramente esta petição que podemos viver sem pecar contra Deus?
 - **Adam Clarke · Marcos 1:1** · tema: cristologia
   > Para indicar a sua origem divina; e assim aludindo à sua concepção miraculosa.
 - **Adam Clarke · Lucas 1:32** · tema: cristologia
@@ -134,14 +124,10 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Jesus não podia deixar de ser justo e obediente; isso é consequência da pureza imaculada da sua natureza; mas a sua morte não era consequência necessária.
 - **Adam Clarke · Romanos 5:21** · tema: predestinação/eleição
   > Nenhum homem será finalmente condenado por ter sido gentio, mas por não ter feito uso apropriado da graça e das vantagens que Deus lhe havia dado.
-- **Adam Clarke · 2 Coríntios 11:30** · tema: obra do Espírito Santo
-  > Em destruir o pecado, raiz e ramo, e encher a alma da sua própria santidade, do amor a Deus e ao homem, com a mente, isto é, todas as disposições santas e celestiais que havia nele mesmo, do que em deixar essas disposições impuras e ímpias viverem para sempre, e muitas vezes reinarem, no coração?
 - **Adam Clarke · 2 Coríntios 5:21** · tema: expiação
   > não teriam dado esta falsa visão de uma passagem que foi feita fundamento de uma doutrina sumamente blasfema, a saber, que os nossos pecados foram imputados a Cristo e que ele foi objeto próprio da indignação da justiça divina, porque estava enegrecido pelo pecado imputado;
 - **Adam Clarke · Efésios 5:27** · tema: expiação
   > supondo ingenuamente que a sua santidade está no seu fiador, porque não está neles mesmos!
-- **Adam Clarke · Colossenses 1:27** · tema: obra do Espírito Santo
-  > Os homens podem disputar como quiserem sobre a perfeição cristã, mas sem ela nenhuma alma jamais verá a Deus. Quem não é salvo de todo pecado aqui não pode, para sua alegria, ver a Deus no além.
 - **Adam Clarke · Colossenses 2:10** · tema: expiação
   > Nenhuma completude imaginária do crente em Cristo, enquanto incompleto em si mesmo, é expressa ou intencionada por São Paulo. É uma doutrina ruim demais para existir nos oráculos de Deus.
 - **Adam Clarke · Tito 3:7** · tema: expiação
@@ -168,8 +154,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Dizer que lhe foram imputados como se fossem seus, e que o Pai o contemplava como enegrecido pelo pecado imputado, é monstruoso, se não blasfemo.
 - **Adam Clarke · 1 João 1:0** · tema: inspiração
   > Estou convencido de que não é genuíno
-- **Adam Clarke · 1 João 1:7** · tema: obra do Espírito Santo
-  > E ser purificado de todo pecado é o que todo crente deve buscar, o que tem direito de esperar e o que precisa ter nesta vida, a fim de estar preparado para se encontrar com o seu Deus.
 - **Adam Clarke · 1 João 4:3** · tema: inspiração
   > Griesbach as deixou fora do texto.
 - **Adam Clarke · 1 João 5:7** · tema: inspiração
