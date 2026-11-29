@@ -523,48 +523,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Aquele que ainda não é perfeito no amor pode tornar-se perfeito rapidamente, porque Deus pode dizer num momento: Quero, fica limpo
 - **Adam Clarke · 1 João 4:20** · tema: ofensivo
   > parece dirigido contra os judeus, que fingiam muito amor a Deus enquanto odiavam os gentios
-- **Jamieson, Fausset e Brown · 2 Pedro 1:1** · tema: predestinação
-  > a eleição divina é tão independente do controle do homem quanto a sorte que é lançada.
-- **Jamieson, Fausset e Brown · 2 Pedro 1:4** · tema: obra do Espírito Santo
-  > A santificação é a comunicação a nós do próprio Deus pelo Espírito Santo na alma.
-- **Jamieson, Fausset e Brown · 2 Pedro 1:4** · tema: cristologia
-  > Pela fé, participamos também da natureza material de Jesus ({{Eph.5.30}}).
-- **Jamieson, Fausset e Brown · 2 Pedro 1:9** · tema: batismo
-  > O batismo é o penhor sacramental disto.
-- **Jamieson, Fausset e Brown · 2 Pedro 1:10** · tema: predestinação
-  > Fala-se de tornar segura a nossa eleição não em relação a Deus, cujo conselho é firme e eterno, mas em relação à nossa parte.
-- **Jamieson, Fausset e Brown · 2 Pedro 1:10** · tema: predestinação
-  > Pedro acrescenta a eleição à vocação porque a vocação é o efeito e a prova da eleição de Deus, a qual vem antes e é o principal
-- **Jamieson, Fausset e Brown · 2 Pedro 1:16** · tema: escatologia
-  > Uma amostra do seu poder foi dada na Transfiguração, e também da sua “vinda” outra vez e da glória que a acompanha.
-- **Jamieson, Fausset e Brown · 2 Pedro 1:19** · tema: escatologia
-  > Assim, a palavra é ainda uma candeia para nós, até que “o dia” irrompa plenamente na segunda vinda do “Sol da justiça”.
-- **Jamieson, Fausset e Brown · 2 Pedro 1:20** · tema: obra do Espírito Santo
-  > ela não pode ser interpretada pelos seus leitores (assim como não o pode pelos seus escritores) pelas suas meras faculdades humanas particulares, mas pelo ensino do Espírito Santo ({{Jhn.16.14}}).
-- **Jamieson, Fausset e Brown · 2 Pedro 1:21** · tema: dons
-  > arrebatados para fora de si mesmos; contudo, não em excitação fanática ({{1Co.14.32}}).
-- **Jamieson, Fausset e Brown · 2 Pedro 1:21** · tema: obra do Espírito Santo
-  > Eles foram instrumentos passivos, mais do que ativos.
-- **Jamieson, Fausset e Brown · 2 Pedro 2:3** · tema: predestinação
-  > No propósito eterno de Deus. “Desde há muito destinados para esta condenação” ({{Jud.1.4}}).
-- **Jamieson, Fausset e Brown · 2 Pedro 2:11** · tema: escatologia
-  > Quão grande é a dignidade dos santos, que, como assessores de Cristo, julgarão futuramente os anjos!
-- **Jamieson, Fausset e Brown · 2 Pedro 2:20** · tema: perda da salvação
-  > Os próprios sedutores escaparam ({{2Pe.2.19}}; ver nota em {{Heb.6.4-6}}).
-- **Jamieson, Fausset e Brown · 2 Pedro 2:22** · tema: perda da salvação
-  > Não vos admireis do acontecido; pois cães e porcos eram eles antes, e cães e porcos continuarão a ser.
-- **Jamieson, Fausset e Brown · 2 Pedro 3:9** · tema: predestinação
-  > Esperando até que se complete o número total dos destinados à “salvação” ({{2Pe.3.15}}).
-- **Jamieson, Fausset e Brown · 2 Pedro 3:10** · tema: escatologia
-  > Mas “o dia do Senhor” abrange toda a série de eventos, começando com o advento pré-milenar e terminando com a destruição dos ímpios, a conflagração final e o juízo geral (este último interpõe-se entre a conflagração e a renovação da terra).
-- **Jamieson, Fausset e Brown · 2 Pedro 3:12** · tema: escatologia
-  > Orando pela sua vinda, promovendo a pregação do evangelho para testemunho a todas as nações e trazendo aqueles a quem “a longanimidade de Deus” espera para salvar, apressamos a vinda do dia de Deus.
-- **Jamieson, Fausset e Brown · 2 Pedro 3:12** · tema: ciencia
-  > As nossas rochas ígneas mostram que estiveram outrora em estado líquido.
-- **Jamieson, Fausset e Brown · 2 Pedro 3:13** · tema: escatologia
-  > assim o batismo com fogo purificará a terra, de modo que ela seja a morada renovada do homem regenerado, inteiramente livre da maldição.
-- **Jamieson, Fausset e Brown · 2 Pedro 3:16** · tema: escatologia
-  > por exemplo, as declarações sobre o homem do pecado e a apostasia antes da vinda de Cristo.
-- **Jamieson, Fausset e Brown · 2 Pedro 3:16** · tema: dons
-  > Os homens que em cada Igreja tinham o discernimento miraculoso dos espíritos teriam impedido que qualquer escrito não inspirado fosse posto em pé de igualdade com a palavra de Deus do Antigo Testamento
+- **Jamieson, Fausset e Brown · 1 João 1:3** · tema: obra do Espírito Santo
+  > pois é pelo Espírito Santo, o Espírito do Pai e do Filho em nós, que somos capacitados a ter comunhão com o Pai e com o Filho (compare {{1Jn.3.24}}). Os crentes desfrutam a comunhão DO Espírito Santo, mas não COM ele.
+- **Jamieson, Fausset e Brown · 1 João 1:3** · tema: tipologia
+  > conheceremos toda a excelência do verdadeiro Salomão
+- **Jamieson, Fausset e Brown · 1 João 1:7** · tema: obra do Espírito Santo
+  > Ele não fala da justificação pelo seu sangue, de uma vez por todas, mas da santificação presente (“purifica” está no tempo presente)
+- **Jamieson, Fausset e Brown · 1 João 1:9** · tema: obra do Espírito Santo
+  > de modo que daí em diante nos tornemos cada vez mais livres da presença do pecado, pelo Espírito de santificação
 
