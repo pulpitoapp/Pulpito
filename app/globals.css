@@ -457,3 +457,8 @@ details[open] > summary.topico .seta { transform: rotate(90deg); }
 .balao-versao b { font: 700 15px/1.1 var(--font-corpo), Georgia, serif; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .balao-versao small { font-size: 11px; font-weight: 600; letter-spacing: .04em; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .balao-versao:active { transform: translateY(1px); }
+/* ferramentas logo acima da barra de baixo, sem sobra */
+.ancora-ferr { bottom: calc(66px + env(safe-area-inset-bottom)); }
+.ancora-ferr > * { bottom: 6px; }
+.painel .ancora-ferr, .lousa-cheia .ancora-ferr { bottom: calc(8px + env(safe-area-inset-bottom)); }
+@media (max-width: 430px) { .paleta-linha { gap: 4px; } .paleta-grupo { gap: 3px; } }
