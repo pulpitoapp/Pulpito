@@ -82,6 +82,10 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > No todo, portanto, a evidência me parece clara de que esta passagem não é parte genuína dos escritos inspirados e não deve ser invocada como prova da doutrina da Trindade.
 - **Albert Barnes · 1 João 5:7** · tema: patristica
   > III. Nunca é citada pelos pais gregos nas suas controvérsias sobre a doutrina da Trindade — uma passagem que seria tão pertinente e que não poderia ter deixado de ser citada se fosse genuína; e não é mencionada pelos pais latinos até o tempo de Vigílio, no fim do século V. Se a passagem fosse tida por genuína — mais ainda, se se soubesse sequer que existia e que tinha alguma probabilidade a seu favor —, é incrível que em todas as controvérsias que ocorreram a respeito da natureza divina, e em todos os esforços para definir a doutrina da Trindade, essa passagem nunca tivesse sido mencionada. Mas nunca o foi; pois deve ser evidente a qualquer um que examine o assunto com mente imparcial que as passagens em que se confia para provar que ela foi citada por Atanásio, Cipriano, Agostinho etc. (Wetstein, II, p. 725) não são tiradas deste lugar, e não são como as que eles teriam feito se conhecessem esta passagem e tivessem a intenção de citá-la.
+- **Albert Barnes · Apocalipse 17:1** · tema: escatologia
+  > Em {{Rev.17.18}} diz-se expressamente que “a mulher é a grande cidade que reina sobre os reis da terra” — isto é, como suponho, a Roma papal; e o propósito aqui é representá-la como semelhante a uma mulher devassa — representante adequada de uma igreja apóstata, corrupta e infiel.
+- **Albert Barnes · Apocalipse 2:20** · tema: dons
+  > pois, além do fato de que era contrário a todo o espírito do cristianismo que uma mulher fosse mestra pública, havia uma incongruência especial em que ela fosse defensora de opiniões e práticas tão abomináveis
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
 - **Adam Clarke · Êxodo 17:11** · tema: patristica
@@ -197,720 +201,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · Apocalipse 1:1** · tema: escatologia
-  > A verdadeira ideia parece ser que o escritor contemplava uma série de acontecimentos que haviam de ocorrer, e que essa série estava prestes a começar.
-- **Albert Barnes · Apocalipse 1:4** · tema: religioes
-  > Assim Plutarco (<i>De Is. et Osir.</i> p. 354), falando de um templo de Ísis em Saís, no Egito, diz:
-- **Albert Barnes · Apocalipse 1:4** · tema: religioes
-  > Assim, no Zend-Avesta de Zoroastro, mencionam-se sete amshaspands, ou arcanjos.
-- **Albert Barnes · Apocalipse 1:4** · tema: espirito
-  > Por estas razões, parece-me que se deve preferir a interpretação que aplica a expressão ao Espírito Santo;
-- **Albert Barnes · Apocalipse 1:7** · tema: religioes
-  > Assim também, entre os pagãos, era comum representar as suas divindades aparecendo vestidas de uma nuvem:
-- **Albert Barnes · Apocalipse 1:8** · tema: cristologia
-  > isto não pode ser apresentado com propriedade como texto de prova para demonstrar a sua divindade.
-- **Albert Barnes · Apocalipse 1:10** · tema: espirito
-  > É claro que João não quer dizer aqui que estava sob a influência do Espírito Santo num sentido tal que estivesse inspirado,
-- **Albert Barnes · Apocalipse 1:10** · tema: sábado
-  > não devemos deixar, apesar disso, de observar o sábado cristão.
-- **Albert Barnes · Apocalipse 1:19** · tema: escatologia
-  > A interpretação mais natural, porém, pareceria ser que ela se estenderia muito pelos anos futuros,
-- **Albert Barnes · Apocalipse 1:20** · tema: ceia
-  > Isto é, representam, ou denotam — de acordo com um uso comum nas Escrituras. {{Mat.26.26}}.
-- **Albert Barnes · Apocalipse 10:0** · tema: escatologia
-  > O acontecimento seguinte, na ordem do tempo, foi a Reforma, e as circunstâncias do caso são tais que nos levam a supor que este capítulo se refere a ela.
-- **Albert Barnes · Apocalipse 10:0** · tema: escatologia
-  > Na exposição daquela passagem ({{Rev.9.20-21}}) mostrou-se que essas coisas prevaleciam na igreja romana, que então abrangia todo o mundo cristão, antes da invasão do Império do Oriente pelos turcos, e que continuaram a prevalecer depois; que, de fato, o caráter moral do mundo não foi afetado por aquelas “pragas”.
-- **Albert Barnes · Apocalipse 10:1** · tema: escatologia
-  > Ora, quanto à aplicação disto, sem aludir a nenhuma outra teoria, ninguém pode deixar de ver que, na suposição de que se destinava a referir-se à Reforma, este seria o símbolo mais notável e apropriado que se poderia ter escolhido.
-- **Albert Barnes · Apocalipse 10:2** · tema: escatologia
-  > O grande agente da Reforma, a sua causa motora, o seu inspirador e sustentáculo, foi um livro: a Bíblia.
-- **Albert Barnes · Apocalipse 10:3** · tema: escatologia
-  > Ora, suponha-se, quanto à aplicação deste símbolo, que a referência é a Roma, a cidade das sete colinas, e aos trovões de excomunhão, anátema e ira que foram proferidos daquela cidade contra os reformadores: não haveria nisso tudo o que está justamente implicado nesta linguagem, e não é este um símbolo tal que seria apropriadamente usado em tal suposição?
-- **Albert Barnes · Apocalipse 10:4** · tema: inspiração
-  > João evidentemente tomou isto por uma revelação real, ou por algo que devia ser registrado como ligado à vontade divina em referência ao progresso dos assuntos humanos.
-- **Albert Barnes · Apocalipse 10:4** · tema: escatologia
-  > Assim entendida, se esta é a explicação e aplicação própria da passagem, ela deve ser considerada uma injunção para não considerar os decretos e decisões do papado como contendo qualquer indicação da vontade divina, ou como tendo autoridade na igreja.
-- **Albert Barnes · Apocalipse 10:6** · tema: escatologia
-  > De fato, verificamos que esta expectativa existia realmente no tempo da Reforma; que se dava tal interpretação às profecias e aos acontecimentos que ocorriam; e que a impressão de que o Messias estava para vir, e de que o reinado dos santos estava para começar, era tão forte que justificava alguma intervenção, como o solene juramento do anjo, para corrigir o equívoco.
-- **Albert Barnes · Apocalipse 10:6** · tema: escatologia
-  > “O reino do Anticristo, segundo o profeta Daniel, deve ser quebrado sem mãos; isto é, as Escrituras serão entendidas daqui a pouco; e cada um pregará contra a tirania papal, pela palavra de Deus, até que o Homem do pecado seja abandonado por todos e morra por si mesmo.”
-- **Albert Barnes · Apocalipse 10:7** · tema: escatologia
-  > Em outras palavras, então começaria o reinado da justiça, o reino do Messias, o domínio dos santos sobre a terra.
-- **Albert Barnes · Apocalipse 10:7** · tema: escatologia
-  > a que se segue, {{Rev.11.19}}; {{Rev.12.1-10}}, ao poder romano considerado como uma grande apostasia, que estabelece um poderoso e opressivíssimo domínio sobre a verdadeira igreja, manifestado em profunda corrupção e em perseguições sangrentas, prosseguindo em sua desastrosa influência sobre o mundo até que esse poder seja destruído, Babilônia caia e seja introduzido o reinado dos santos.
-- **Albert Barnes · Apocalipse 10:9** · tema: apocrifos
-  > Há uma ordem semelhante em {{Ezk.3.1}}. Naturalmente, isto deve ser entendido figuradamente, pois ninguém interpretaria literalmente uma ordem de comer um manuscrito ou volume. Temos no uso comum uma frase algo semelhante, quando falamos de devorar um livro, a qual pode ilustrar isto e que não está sujeita a ser mal entendida. Em {{Jer.15.16}} temos linguagem semelhante: “Achando-se as tuas palavras, logo as comi, e a tua palavra foi para mim o gozo e alegria do meu coração.” Assim, em latim, as palavras <i>propinare</i>, <i>imbibere</i>, <i>devorare</i>, <i>deglutire</i> etc. são usadas para denotar a avidez com que se adquire o conhecimento. Compare-se, nos apócrifos, 2 Esdras 14:38-40. O sentido aqui, pois, é claro. Ele devia apossar-se do conteúdo do livro; recebê-lo em sua mente; aplicá-lo, como fazemos com o alimento, para nutrição espiritual, tendo a verdade, a este respeito, a mesma relação com a mente que o alimento tem com o corpo. Se o livrinho era um símbolo da Bíblia, isto se referiria ao fato de que as verdades desse livro se tornaram o alimento e o sustento da mente pública.
-- **Albert Barnes · Apocalipse 10:11** · tema: escatologia
-  > O fato da restauração da Bíblia ao seu lugar próprio na igreja será, portanto, por fim o meio da conversão do mundo inteiro a Deus; e este fato, tão momentoso em sua natureza e em suas consequências, era digno de ser simbolizado pelo aparecimento do “anjo descendo do céu, vestido de uma nuvem”; foi propriamente representado pelo modo como ele apareceu, “o seu rosto radiante como o sol, e os seus pés colunas de fogo”; era digno de ser expresso pela posição que ele assumiu, “de pé sobre o mar e a terra”, como se todo o mundo estivesse interessado no propósito da sua missão; e era digno da grande proclamação que ele fez, como se uma nova ordem de coisas estivesse para começar.
-- **Albert Barnes · Apocalipse 10:11** · tema: escatologia
-  > A grande ocupação na comunhão papal não era, nem é, a pregação, mas a realização de ritos e cerimônias.
-- **Albert Barnes · Apocalipse 10:2** · tema: filosofia
-  > (1.) O livrinho. A palavra aqui usada, βιβλαριδιον, não ocorre em nenhum outro lugar do Novo Testamento, exceto em {{Rev.10.8-10}}. A palavra βιβλιον, livro, ocorre frequentemente: {{Mat.19.7}}; {{Mrk.10.4}}, aplicada a uma carta de divórcio; {{Luk.4.17}}; {{Luk.4.20}}; {{Jhn.20.30}}; {{Jhn.21.25}}; {{Gal.3.10}}; {{2Ti.4.13}}; {{Heb.9.19}}; {{Heb.10.7}}. No Apocalipse esta palavra é de uso comum: {{Rev.1.11}}; {{Rev.5.1-5}}; {{Rev.5.7-9}}; {{Rev.6.14}}, traduzida por “rolo”; {{Rev.17.8}}; {{Rev.20.12}}; {{Rev.21.27}}; {{Rev.22.7}}; {{Rev.22.9-10}}; {{Rev.22.18-19}}. A palavra foi evidentemente escolhida aqui para denotar algo que era peculiar no tamanho ou na forma do livro, ou para distingui-lo daquilo que seria designado pela palavra comum empregada para denotar um livro. A palavra denota propriamente um pequeno rolo ou volume; um rolinho. (Robinson, Léxico; Pólux, <i>Onomasticon</i> 7, 210.) É evidente que se pretendia algo com o tamanho diminuto do livro, ou que se pretendia fazer uma distinção entre este e aquilo que é indicado pelo uso da palavra livro nas outras partes do Apocalipse. Pelo menos, indicava-se com isso que era algo diferente do que foi visto na mão daquele que estava assentado sobre o trono em {{Rev.5.1}}. Aquele era claramente um volume grande; este era tão pequeno que podia ser tomado na mão e podia ser representado como comido, {{Rev.10.9-10}}. Mas de que é um livro emblema? A esta pergunta pode haver pouca dificuldade em dar resposta. Um livro visto em sonho, segundo Artemidoro, significa a vida ou os atos daquele que o vê. (Wemyss.) Segundo os intérpretes indianos, um livro é o símbolo do poder e da dignidade. Os reis judeus, quando eram coroados, recebiam nas mãos o livro da lei de Deus ({{2Ki.11.12}}; {{2Ch.23.11}}), o que denotava que deviam observar a lei e que a sua administração devia ser de inteligência e retidão. A entrega de uma Bíblia hoje a um monarca quando é coroado, ou ao oficial de uma corporação ou sociedade, denota a mesma coisa. Um livro, como tal, assim levado na mão de um anjo que desce ao mundo, seria uma indicação de que algo de importância havia de ser comunicado aos homens, ou de que algo havia de ser realizado por meio de um livro. Não era, como em {{Rev.6.2}}, um arco, emblema de conquista; nem, como em {{Rev.6.4}}, uma espada, emblema de batalha; nem, como em {{Rev.6.5}}, uma balança, emblema da exatidão com que as coisas haviam de ser determinadas; mas era um livro: uma coisa muda e silenciosa, e contudo poderosa; não destinada a levar a desolação pela terra, mas a difundir luz e verdade. A interpretação natural seria, então, que algo havia de ser realizado por meio de um livro, ou que um livro havia de ser a característica proeminente dos tempos, assim como o arco, a espada e a balança o haviam sido dos períodos anteriores. Quanto ao tamanho do livro, talvez tudo o que se possa inferir é que isto havia de ser realizado, não por tomos extensos, mas por um volume comparativamente pequeno, de modo que pudesse ser tomado na mão, de modo que pudesse, sem impropriedade, ser representado como comido por um indivíduo.
-- **Albert Barnes · Apocalipse 10:2** · tema: religioes
-  > Segundo os intérpretes indianos, um livro é o símbolo do poder e da dignidade.
-- **Albert Barnes · Apocalipse 11:0** · tema: escatologia
-  > Então reinariam a paz e a felicidade universais, e seria estabelecido o reino de Deus sobre a terra, tanto tempo prometido e esperado.
-- **Albert Barnes · Apocalipse 11:2** · tema: escatologia
-  > Literalmente seriam três anos e meio; mas, se o tempo aqui é tempo profético — um dia por um ano —, então o período seria de mil duzentos e sessenta anos, contando o ano como de 360 dias.
-- **Albert Barnes · Apocalipse 11:2** · tema: escatologia
-  > Considerando-o, pois, aplicável ao tempo da Reforma e como continuação da visão do capítulo 10, encontraremos, nos acontecimentos daquele período, o que seria apropriadamente simbolizado pela linguagem aqui usada.
-- **Albert Barnes · Apocalipse 11:2** · tema: escatologia
-  > E mesmo quando foram obrigados a admitir que aquela comunhão corrupta era a forma predita da grande apostasia — o Anticristo — e tinham adquirido ousadia bastante para romper com ela para sempre
-- **Albert Barnes · Apocalipse 11:2** · tema: ceia
-  > O papado tinha elevado a Ceia do Senhor a um sacrifício real
-- **Albert Barnes · Apocalipse 11:2** · tema: batismo
-  > Antes disso, durante séculos, a doutrina da regeneração batismal tinha sido a doutrina estabelecida da igreja
-- **Albert Barnes · Apocalipse 11:2** · tema: espirito-santo
-  > Uma das primeiras coisas necessárias na Reforma foi restaurar ao seu verdadeiro lugar a doutrina estabelecida pelo Salvador, de que uma mudança de coração — a regeneração pelo Espírito Santo — era necessária para ser membro da igreja
-- **Albert Barnes · Apocalipse 11:2** · tema: ofensivo
-  > o sentido é que a comunhão católica romana, como corpo organizado, não deve ser considerada parte alguma da verdadeira igreja
-- **Albert Barnes · Apocalipse 11:2** · tema: ofensivo
-  > Se há inferno, Roma está edificada sobre ele; é um abismo de onde procedem todos os pecados.
-- **Albert Barnes · Apocalipse 11:2** · tema: escatologia
-  > Assim considerado, isto expressaria apropriadamente o tempo da ascendência do poder papal
-- **Albert Barnes · Apocalipse 11:3** · tema: escatologia
-  > Contando um dia por um ano, este período seria de mil duzentos e sessenta anos
-- **Albert Barnes · Apocalipse 11:3** · tema: dons
-  > A palavra profetizar não significa necessariamente que eles predissessem acontecimentos futuros; mas o sentido é que dariam expressão à verdade tal como Deus a tinha revelado.
-- **Albert Barnes · Apocalipse 11:6** · tema: dons
-  > A linguagem, portanto, parece-me, não implica necessariamente que eles teriam o poder de operar milagres.
-- **Albert Barnes · Apocalipse 11:7** · tema: escatologia
-  > Pode-se dar por certo aqui que a opinião ali defendida está correta e, consequentemente, pode-se dar por certo que a “besta” deste livro se refere ao poder papal.
-- **Albert Barnes · Apocalipse 11:7** · tema: escatologia
-  > considero que isto se refere àquele grande poder apóstata que ocupa tanto espaço nas descrições proféticas — o papado.
-- **Albert Barnes · Apocalipse 11:8** · tema: filosofia
-  > Professor Stuart: “Estarão na praça.” As palavras “jazerão” foram supridas pelos tradutores, mas não impropriamente. A tradução literal seria: “e os seus cadáveres sobre a praça da grande cidade”; e o sentido é que haveria, a respeito deles, um estado de coisas que seria bem representado supondo-se que jazessem insepultos. Deixar um corpo insepulto é tratá-lo com desprezo, e entre os antigos nada era considerado mais desonroso do que tal tratamento. Ver o <i>Ajax</i> de Sófocles. Entre os judeus também se considerava uma indignidade especial deixar os mortos insepultos, e por isso eles são sempre representados como profundamente solícitos em garantir o sepultamento dos seus mortos. Ver {{Gen.23.4}}. Compare {{2Sa.21.9-13}}, {{Ecc.6.3}}, {{Isa.14.18-20}}, {{Isa.22.16}}, {{Isa.53.9}}. O sentido aqui é que, durante o tempo especificado, os que aqui são referidos seriam tratados com indignidade e desprezo. No cumprimento disto, naturalmente, não devemos procurar nenhuma realização literal do que aqui se diz, mas algum tratamento das “testemunhas” que fosse bem representado por isto; isto é, que mostrasse que foram tratadas, depois de silenciadas, como cadáveres insepultos apodrecendo ao sol.
-- **Albert Barnes · Apocalipse 11:8** · tema: escatologia
-  > Se se verificar que isto se destinava a referir-se à Roma papal, ninguém pode duvidar de que as abominações que ali prevaleciam justificariam tal designação.
-- **Albert Barnes · Apocalipse 11:8** · tema: escatologia
-  > Mais atos autorizando a perseguição, e destinados a esmagar o verdadeiro povo de Deus, saíram de Roma do que de qualquer outra cidade da face da terra
-- **Albert Barnes · Apocalipse 11:14** · tema: escatologia
-  > Deve-se dar por certo, portanto, que {{Rev.9.20-21}} se refere ao estado do mundo eclesiástico depois da conquista de Constantinopla pelos turcos e antes da Reforma
-- **Albert Barnes · Apocalipse 11:14** · tema: escatologia
-  > Se é assim, então o que aqui se declara ({{Rev.11.3-13}}) deve ser suposto como ocorrendo durante a ascendência do papado
-- **Albert Barnes · Apocalipse 11:15** · tema: escatologia
-  > Isto, tanto em Daniel como em João, há de ocorrer quando o poderoso poder do papado tiver sido derrubado, no término dos mil duzentos e sessenta anos da sua duração.
-- **Albert Barnes · Apocalipse 11:15** · tema: escatologia
-  > Há de vir um tempo em que, no sentido próprio do termo, Deus reinará na terra; em que o seu reino será universal
-- **Albert Barnes · Apocalipse 11:17** · tema: eleicao
-  > O fato de que Deus permanece sempre imutavelmente o mesmo é a única razão por que a sua igreja está segura, ou por que qualquer membro individual dela é guardado e salvo.
-- **Albert Barnes · Apocalipse 11:17** · tema: escatologia
-  > Uma das características do milênio — e, de fato, a característica principal — será que Deus será obedecido em toda parte
-- **Albert Barnes · Apocalipse 11:18** · tema: escatologia
-  > As representações deste livro nos levam a supor que o estabelecimento final do reino de Deus na terra será introduzido ou acompanhado por comoções e guerras
-- **Albert Barnes · Apocalipse 11:18** · tema: escatologia
-  > abrange o mesmo período com referência mais direta ao surgimento do Anticristo
-- **Albert Barnes · Apocalipse 12:0** · tema: escatologia
-  > Esta parte do livro inicia, segundo a opinião apresentada nas observações finais sobre o capítulo anterior, uma nova série de visões, destinada mais particularmente a representar a condição interna da igreja: o surgimento do Anticristo e o efeito do surgimento desse poder formidável sobre a história interna da igreja, até o tempo da derrubada desse poder e do estabelecimento triunfante do reino de Deus.
-- **Albert Barnes · Apocalipse 12:0** · tema: escatologia
-  > A fuga da mulher para o deserto, pelo espaço de mil duzentos e sessenta dias, ou 1260 anos, {{Rev.12.6}}.
-- **Albert Barnes · Apocalipse 12:1** · tema: escatologia
-  > A mulher, fora de toda dúvida, representa a igreja.
-- **Albert Barnes · Apocalipse 12:2** · tema: escatologia
-  > Considero isto, portanto, como referência ao tempo do surgimento do papado, quando, não fosse esse poder formidável, corruptor e destruidor, se poderia esperar que a igreja se espalhasse por todo o mundo.
-- **Albert Barnes · Apocalipse 12:2** · tema: cristologia
-  > Mas contra esta opinião há, segundo me parece, algumas objeções irrespondíveis.
-- **Albert Barnes · Apocalipse 12:3** · tema: escatologia
-  > É simplesmente a Roma que se faz referência — Roma, o grande agente para realizar os propósitos de Satanás para com a igreja.
-- **Albert Barnes · Apocalipse 12:3** · tema: filosofia
-  > Não era incomum atribuir muitas cabeças a monstros, especialmente a monstros fabulosos, e elas aumentavam muito o terror do animal. “Assim a Cérbero se atribuem usualmente três cabeças; mas Hesíodo (<i>Theog.</i> 312) atribui-lhe cinquenta, e Horácio (<i>Ode</i> II. 13, 34) cem. Assim a Hidra do lago de Lerna, morta por Hércules, tinha cinquenta cabeças (Virg. <i>Aen.</i> vi 576); e em <i>Kiddushim</i>, fol. 29, 2, diz-se que o rabino Achse viu um demônio semelhante a um dragão com sete cabeças.” — Professor Stuart, <i>in loc.</i> As sete cabeças denotariam de algum modo poder, ou sedes de poder. Tal número de cabeças aumenta o caráter terrível e, por assim dizer, a vitalidade do monstro. O que aqui se representa seria tão terrível e formidável quanto tal monstro; ou tal monstro representaria apropriadamente o que se pretendia simbolizar aqui. O número sete pode ser usado aqui “como número perfeito”, ou meramente para realçar o terror da imagem; mas é mais natural supor que haveria algo naquilo que aqui se representa que daria fundamento ao uso deste número. Haveria algo ou na origem do poder, ou na união de vários poderes agora combinados naquele que é representado pelo dragão, ou na sede do poder, que isto simbolizaria apropriadamente. Compare a nota em {{Dan.7.6}}.
-- **Albert Barnes · Apocalipse 12:4** · tema: escatologia
-  > Suponha-se, então, que o dragão aqui se destinasse a representar o poder pagão romano;
-- **Albert Barnes · Apocalipse 12:5** · tema: escatologia
-  > Entendo, portanto, que o “filho varão” aqui se refere à igreja no seu crescimento sob o Messias
-- **Albert Barnes · Apocalipse 12:5** · tema: escatologia
-  > Por que não podemos supor que a referência seja ao tempo de Constantino, quando a igreja ficou sob a sua proteção;
-- **Albert Barnes · Apocalipse 12:6** · tema: escatologia
-  > Considero-a aqui, como ali, como referência à duração própria do poder papal, durante a qual a verdadeira igreja permaneceria em relativa obscuridade, como se fosse lançada num deserto.
-- **Albert Barnes · Apocalipse 12:7** · tema: cristologia
-  > Não há evidência, no próprio nome ou nas circunstâncias referidas, de que se trate de Cristo;
-- **Albert Barnes · Apocalipse 12:9** · tema: escatologia
-  > de que uma apostasia tão perto do trono não podia ser perdoada.
-- **Albert Barnes · Apocalipse 12:13** · tema: escatologia
-  > no surgimento do papado e nas perseguições sob ele —, numa oposição à religião espiritual não menos determinada e mortal do que a que fora travada pelo paganismo.
-- **Albert Barnes · Apocalipse 12:14** · tema: escatologia
-  > O sentido da passagem diante de nós é que, durante todo o tempo da duração daquele poder formidável e perseguidor (o papado), a verdadeira igreja não se extinguiria de fato.
-- **Albert Barnes · Apocalipse 12:14** · tema: perda da salvação
-  > Tu inscreveste o meu nome com pena de ferro, em rica misericórdia, e de modo que nada o pode apagar, no teu lado, nas tuas mãos e nos teus pés” etc.
-- **Albert Barnes · Apocalipse 12:15** · tema: escatologia
-  > A figura aqui representaria bem a contínua malícia do corpo papal contra a verdadeira igreja naquelas eras tenebrosas em que ela estava mergulhada na obscuridade e, por assim dizer, lançada no deserto.
-- **Albert Barnes · Apocalipse 12:17** · tema: escatologia
-  > Esta guerra contra cristãos individualmente continuou longamente na igreja papal, e dezenas de milhares de verdadeiros amigos do Salvador sofreram em consequência toda forma de crueldade e injustiça.
-- **Albert Barnes · Apocalipse 12:17** · tema: escatologia
-  > Ele exerce o seu poder e manifesta a sua hostilidade de outra forma — a do papado — e começa uma nova oposição contra a igreja espiritual de Cristo.
-- **Albert Barnes · Apocalipse 12:3** · tema: apocrifos
-  > A interpretação geral que refere esta visão a Roma pode receber confirmação do fato de que o dragão foi, em certa época, o estandarte romano, como se representa na seguinte gravura de Montfaucon. Amiano Marcelino (xvi. 10) descreve assim este estandarte: “O dragão era coberto de pano púrpura e preso à ponta de uma lança dourada e adornada de pedras preciosas. Abria a sua larga garganta, e o vento soprava através dela; e ele sibilava como se estivesse enfurecido, com a cauda flutuando em várias dobras pelo ar.” Em outros lugares ele lhe dá frequentemente o epíteto de <i>purpureus</i> — vermelho-púrpura: <i>purpureum signum draconis</i> etc. Com isto concorda bem também a descrição de Claudiano:
-- **Albert Barnes · Apocalipse 12:3** · tema: apocrifos
-  > Flatibus, et vario mentitur sibila fiatu.”
-- **Albert Barnes · Apocalipse 13:0** · tema: escatologia
-  > uma representação marcante do fato de que o poder romano civil ou secular, que sustentou a igreja de Roma ao longo de toda a sua carreira corrupta e sangrenta, foi a manifestação do poder de Satanás na terra.
-- **Albert Barnes · Apocalipse 13:0** · tema: escatologia
-  > O tempo durante o qual ela há de continuar é de “quarenta e dois meses”, isto é, mil duzentos e sessenta dias, ou mil duzentos e sessenta anos.
-- **Albert Barnes · Apocalipse 13:0** · tema: escatologia
-  > é impossível que não venha à mente o poder romano, como um poder perseguidor poderoso, sob as duas formas de autoridade civil e eclesiástica
-- **Albert Barnes · Apocalipse 13:1** · tema: escatologia
-  > Se a referência é ao poder romano civil ou secular, que sempre apareceu em ligação com o Papado e que sempre seguiu os seus desígnios, então é verdade que ele surgiu em meio às agitações do mundo
-- **Albert Barnes · Apocalipse 13:1** · tema: escatologia
-  > e, consequentemente, isto deve ser considerado como destinado, de algum modo, a ser uma representação de Roma.
-- **Albert Barnes · Apocalipse 13:1** · tema: escatologia
-  > A referência aqui é a Roma, ou ao único poder romano, contemplado como composto de dez reinos subordinados
-- **Albert Barnes · Apocalipse 13:2** · tema: escatologia
-  > Se, portanto, como todo o contexto nos leva a supor, isto se refere ao poder secular romano, considerado como o sustentáculo do Papado, há a mais evidente propriedade na representação.
-- **Albert Barnes · Apocalipse 13:3** · tema: escatologia
-  > A referência neste lugar é, portanto, a Roma considerada como poder civil ou secular, mas Roma considerada como dando apoio à segunda besta, o poder papal.
-- **Albert Barnes · Apocalipse 13:3** · tema: escatologia
-  > O número de formas distintas de governo que o poder romano assumiu, do princípio ao fim, foi o seguinte: reis, cônsules, ditadores, decênviros, tribunos militares, imperadores.
-- **Albert Barnes · Apocalipse 13:3** · tema: escatologia
-  > Isto é, como foi explicado acima, o poder secular romano em declínio foi restaurado pela sua ligação com o poder espiritual, o Papado.
-- **Albert Barnes · Apocalipse 13:4** · tema: escatologia
-  > Pode alguém duvidar de que isto aconteceu sob a Roma papal; de que o poder estabelecido sob toda aquela dominação, civil e eclesiástica, era tal como Satanás aprovava e tal como ele procurava ver estabelecido na terra?
-- **Albert Barnes · Apocalipse 13:5** · tema: escatologia
-  > O sentido da passagem que temos diante de nós, entendo eu, é que o poder papal, considerado como instituição civil ou secular, terá, desde o tempo em que propriamente começou, uma duração de mil duzentos e sessenta anos.
-- **Albert Barnes · Apocalipse 13:6** · tema: escatologia
-  > Lembre-se alguém dos anátemas e excomunhões proferidos contra os valdenses e albigenses
-- **Albert Barnes · Apocalipse 13:7** · tema: escatologia
-  > Isto se cumpriu abundantemente nas guerras contra os valdenses, os albigenses e os outros seguidores sinceros do Salvador no tempo das perseguições papais.
-- **Albert Barnes · Apocalipse 13:8** · tema: predestinação
-  > A representação aqui é que o Senhor Jesus mantém um livro ou registro em que estão inscritos os nomes de todos os que obterão a vida eterna.
-- **Albert Barnes · Apocalipse 13:8** · tema: tipologia
-  > O propósito era tão certo, foi tão constantemente representado por sacrifícios sangrentos desde as eras mais antigas, todos prefigurando o futuro Salvador, que se podia dizer que ele foi “morto desde a fundação do mundo”.
-- **Albert Barnes · Apocalipse 13:10** · tema: escatologia
-  > Isto ainda está, em grande medida, por cumprir-se; e, conforme o entendo, revela o modo pelo qual o poder secular papal chegará ao fim.
-- **Albert Barnes · Apocalipse 13:10** · tema: escatologia
-  > e é de todo provável que aquela terra teria sido livre, e que o poder secular do Papado, se não toda forma do próprio Papado, teria chegado ao fim na recente convulsão (1848)
-- **Albert Barnes · Apocalipse 13:11** · tema: escatologia
-  > e que a segunda, o próprio poder espiritual, representado pela besta que sobe da terra, cresceu sob uma ordem de coisas mais assentada e estável.
-- **Albert Barnes · Apocalipse 13:11** · tema: escatologia
-  > Quase não é preciso dizer que esta é uma representação muitíssimo marcante do modo real pelo qual o poder do Papado sempre se manifestou
-- **Albert Barnes · Apocalipse 13:12** · tema: escatologia
-  > Esta descrição teve cumprimento notável no Papado, considerado como domínio espiritual.
-- **Albert Barnes · Apocalipse 13:12** · tema: escatologia
-  > O fato de que é assim deve ser atribuído unicamente à influência daquele poder aqui representado pela segunda besta que apareceu em visão a João: o Papado.
-- **Albert Barnes · Apocalipse 13:13** · tema: escatologia
-  > A aplicabilidade disto à Roma papal ninguém pode duvidar.
-- **Albert Barnes · Apocalipse 13:14** · tema: ofensivo
-  > Muitas páginas poderiam ser preenchidas com relatos de milagres modernos, da espécie mais ridícula, e contudo cridos pelos católicos romanos
-- **Albert Barnes · Apocalipse 13:14** · tema: escatologia
-  > No império que então surgiu, e que deveu grande parte da sua influência ao auxílio sustentador do Papado, e que parece ter sido feito para sustentar o Papado, discernimos a “imagem” do antigo poder romano
-- **Albert Barnes · Apocalipse 13:15** · tema: escatologia
-  > É verdade também que o império foi revivido, a própria “imagem” ou cópia, tanto quanto possível, do antigo poder romano, no tempo de Carlos Magno
-- **Albert Barnes · Apocalipse 13:16** · tema: escatologia
-  > Esta é a segunda besta e, segundo a interpretação dada acima, refere-se ao poder papal e à sua pretensão de jurisdição universal.
-- **Albert Barnes · Apocalipse 13:16** · tema: escatologia
-  > Aplicado ao Papado, o sentido é que haveria alguma marca de distinção, algum sinal indelével, algo que designaria com inteira certeza as pessoas que lhe pertenciam e que lhe estavam sujeitas.
-- **Albert Barnes · Apocalipse 13:17** · tema: escatologia
-  > Segundo a interpretação aqui proposta, o sentido desta passagem é que o Papado reivindicaria jurisdição sobre o tráfico e o comércio
-- **Albert Barnes · Apocalipse 13:18** · tema: escatologia
-  > A palavra Λατεινος, Lateinos, o [Homem] Latino, tem realmente todas as condições supostas na interpretação desta passagem.
-- **Albert Barnes · Apocalipse 13:18** · tema: escatologia
-  > Tal solução, creio eu, encontra-se na palavra λατεινος, Lateinos, conforme ilustrado acima; e, como esta, se correta, resolve o caso, é desnecessário levar o assunto mais adiante.
-- **Albert Barnes · Apocalipse 13:18** · tema: religioes
-  > (e) O método de designar pessoas obscuramente por referência ao valor numérico das letras dos seus nomes não era muito incomum, e era um a que não era improvável, nas circunstâncias do caso, que João recorresse. “Assim, entre os pagãos, os místicos egípcios falavam de Mercúrio, ou Thouth, sob o nome 1218, porque as letras gregas que compõem a palavra Thouth, avaliadas pelo seu valor numérico, perfaziam juntas esse número. Por outros, Júpiter era invocado sob o número místico 717, porque as letras de Ἡ ΑΡΧΗ, Princípio, ou Primeira Origem, que era uma característica da divindade suprema adorada como Júpiter, perfaziam esse número. E Apolo, sob o número 608, como sendo o de ηυς ou υης, palavras que exprimem certos atributos solares. Além disso, os gnósticos pseudocristãos ou semipagãos, desde o tempo de São João em diante, afixavam às suas gemas e amuletos, dos quais multidões restam até o dia de hoje, a palavra mística αβρασαξ [abrasax] ou αβραξας [abraxas], com a ideia de alguma virtude mágica ligada ao seu número 365, como sendo o dos dias do círculo solar anual” etc. Ver outros exemplos referidos em Elliott, iii. 205. Estes fatos mostram que não seria improvável que João adotasse algum método semelhante de exprimir um pensamento que se pretendia que fosse obscuro na forma, mas possível de ser entendido. Deve-se acrescentar aqui que isto era mais comum entre os judeus do que entre qualquer outro povo.
-- **Albert Barnes · Apocalipse 14:0** · tema: escatologia
-  > representação destinada a mostrar que o evangelho será assim pregado entre todas as nações; e que, quando isso for feito, se aproximará o tempo em que os negócios do mundo serão encerrados.
-- **Albert Barnes · Apocalipse 14:0** · tema: escatologia
-  > A queda de Babilônia, o poderoso poder anticristão ({{Rev.14.8}}).
-- **Albert Barnes · Apocalipse 14:1** · tema: escatologia
-  > Estes são evidentemente as mesmas pessoas que foram vistas na visão registrada em {{Rev.7.3-8}}, e a representação é feita com o mesmo propósito: sustentar a igreja na provação com a certeza da sua glória futura.
-- **Albert Barnes · Apocalipse 14:4** · tema: escatologia
-  > O sentido aqui pareceria ser que os cento e quarenta e quatro mil não deviam ser considerados como o número total dos que foram salvos, mas que eram representantes dos redimidos.
-- **Albert Barnes · Apocalipse 14:4** · tema: perda da salvação
-  > Ninguém estará ali de quem não se possa dizer que é “redimido”; ninguém que tenha sido verdadeiramente redimido do pecado estará ausente.
-- **Albert Barnes · Apocalipse 14:6** · tema: escatologia
-  > e, para o cumprimento disto, portanto, devemos olhar para um período posterior ao surgimento e à queda daquele grande poder anticristão simbolizado pela besta e pela sua imagem.
-- **Albert Barnes · Apocalipse 14:7** · tema: escatologia
-  > e que, com a queda desse poder, o seu próprio reino será estabelecido na terra;
-- **Albert Barnes · Apocalipse 14:7** · tema: escatologia
-  > e em todos os tempos de desânimo devemos deixar que o nosso coração seja animado ao vermos aquele grande poder anticristão em declínio e ao vermos provas de que assim se prepara o caminho para a difusão rápida e universal do puro evangelho de Cristo.
-- **Albert Barnes · Apocalipse 14:8** · tema: escatologia
-  > (c) não é, suponho, a Roma considerada como pagã que se tem em vista aqui, mas a Roma considerada como o prolongamento do antigo poder na forma papal.
-- **Albert Barnes · Apocalipse 14:8** · tema: escatologia
-  > Quando esse poder cair, o último inimigo da igreja será destruído, e o triunfo final da verdadeira religião será rápido e completo.
-- **Albert Barnes · Apocalipse 14:8** · tema: escatologia
-  > O sentido geral aqui é que Roma — a Roma papal — empregaria todas as formas de seduções voluptuosas para levar as nações ao culto da besta e da sua imagem, e que a “ira” de Deus seria derramada por causa dessas abominações.
-- **Albert Barnes · Apocalipse 14:9** · tema: escatologia
-  > E por que não haveriam tais condenações de cair sobre os idólatras sob o papado, tanto quanto sobre outros?
-- **Albert Barnes · Apocalipse 14:9** · tema: ofensivo
-  > Com que fundamento se deveria denunciar e condenar a idolatria em qualquer lugar, se não for na Roma papal?
-- **Albert Barnes · Apocalipse 14:11** · tema: ofensivo
-  > Não se fará nenhuma exceção em favor de um idólatra, ainda que adore ídolos sob as formas de um cristianismo pervertido;
-- **Albert Barnes · Apocalipse 14:13** · tema: escatologia
-  > Witsius entende isto no sentido de que, desde o momento da sua morte, seriam bem-aventurados, como se se dissesse que imediatamente após a sua dissolução seriam bem-aventurados.
-- **Albert Barnes · Apocalipse 14:13** · tema: obra do Espírito Santo
-  > O Espírito Santo; “o Espírito por cuja inspiração e ordem eu registro isto” (Doddridge).
-- **Albert Barnes · Apocalipse 14:15** · tema: cristologia
-  > Isto está de acordo com todas as representações do Novo Testamento, de que o Filho, como Messias ou Redentor, está subordinado ao Pai e realiza a obra que lhe foi dada para fazer.
-- **Albert Barnes · Apocalipse 14:15** · tema: escatologia
-  > O tempo aqui aludido é o fim do mundo, quando os negócios da terra estiverem para ser encerrados.
-- **Albert Barnes · Apocalipse 14:20** · tema: escatologia
-  > O Prof. Stuart supõe que se refere à largura da Itália e que a alusão é ao ataque feito contra a cidade da besta.
-- **Albert Barnes · Apocalipse 15:0** · tema: escatologia
-  > elas representam a ira que há de vir sobre a besta, ou a completa derrubada desse formidável poder anticristão ({{Rev.15.1}}).
-- **Albert Barnes · Apocalipse 15:1** · tema: escatologia
-  > Acontecimentos importantes haviam de ocorrer depois da destruição desse poder anticristão (capítulos 19-22); mas estas eram as pragas que viriam finalmente sobre a besta e a sua imagem, e que poriam fim à existência desse formidável inimigo.
-- **Albert Barnes · Apocalipse 15:2** · tema: escatologia
-  > As pessoas aqui referidas, suponho, são as que, durante o longo domínio do poder papal, e em meio a todos os seus artifícios e corrupções — às suas ameaças e perseguições —, permaneceram firmes na verdade e de quem, assim, se podia dizer que alcançaram uma vitória;
-- **Albert Barnes · Apocalipse 15:4** · tema: escatologia
-  > Em toda parte, no Novo Testamento, a destruição desse poder está ligada à promessa da rápida conversão do mundo.
-- **Albert Barnes · Apocalipse 15:4** · tema: escatologia
-  > Aquele formidável poder é derrubado, e o grande obstáculo à difusão universal da verdadeira religião é agora removido!
-- **Albert Barnes · Apocalipse 15:7** · tema: escatologia
-  > pareceria que o sentido aqui é que os grandes princípios daquele governo divino seriam ilustrados nos acontecimentos que agora haviam de ocorrer.
-- **Albert Barnes · Apocalipse 16:0** · tema: escatologia
-  > O curso da exposição até aqui nos levará a considerar este capítulo como a descrição dos golpes sucessivos pelos quais o Papado cairá.
-- **Albert Barnes · Apocalipse 16:2** · tema: filosofia
-  > O juízo aqui é especificamente diferente do que foi infligido sob a primeira trombeta, {{Rev.8.7}}. Ali se diz que “foi queimada a terça parte das árvores, e toda a erva verde foi queimada”. Aqui, que caiu sobre os homens “uma chaga má e maligna”. As duas coisas, portanto, destinam-se a referir-se a acontecimentos diferentes e a formas diferentes de castigo. A palavra traduzida por chaga denota propriamente uma ferida (Homero, <i>Ilíada</i>, xi. 812) e depois, em escritores posteriores, uma úlcera ou chaga. É usada no Novo Testamento somente nos seguintes lugares: {{Luk.16.21}}, “os cães vinham lamber-lhe as chagas”; e em {{Rev.16.2}}, {{Rev.16.11}}, onde é traduzida por chaga e chagas. É usada na Septuaginta com referência às úlceras que foram trazidas sobre os egípcios, em {{Exo.9.9-12}}, e provavelmente em {{Deu.28.27}}; com referência à lepra, {{Lev.13.18-20}}, {{Lev.13.23}}; com referência à úlcera, chaga ou elefantíase trazida sobre Jó, {{Job.2.7}}; e com referência a qualquer chaga ou úlcera, em {{Deu.28.35}}. Em todos esses lugares é a tradução da palavra Shehhin, traduzida na nossa versão inglesa por úlcera ({{Exo.9.9-11}}, {{Lev.13.18-20}}, {{Lev.13.23}}, {{2Ki.20.7}}, {{Job.2.7}}, {{Isa.38.21}}) e por tumor ({{Deu.28.27}}, {{Deu.28.35}}). O significado próprio, portanto, é o de uma chaga, úlcera ou tumor de caráter grave e doloroso; e a referência mais óbvia na passagem, para quem estava acostumado à linguagem da Escritura, seria a alguma praga terrível como a que foi enviada sobre os egípcios. No caso de Ezequias ({{2Ki.20.7}}, {{Isa.38.21}}), foi provavelmente usada para denotar um tumor de peste, ou a lepra negra. Ver. {{Isa.38.21}}. A palavra “má” — κακον, mau, ruim — é usada aqui para caracterizar a praga mencionada como particularmente dolorosa e perigosa. A palavra maligna — πονηρον, mau, maligno, nocivo — é usada ainda para aumentar a intensidade da expressão e caracterizar a praga como particularmente severa. Não há razão para supor que se queira dizer que isto seria infligido literalmente, assim como não o é na praga seguinte, onde se diz que “os rios e as fontes se tornaram em sangue”. O que obviamente se quer dizer é que haveria alguma calamidade que seria bem representada ou simbolizada por uma praga tão terrível.
-- **Albert Barnes · Apocalipse 16:2** · tema: escatologia
-  > (1.) Refere-se ao poder papal.
-- **Albert Barnes · Apocalipse 16:2** · tema: escatologia
-  > pode-se observar que a maioria dos expositores recentes, como Elliott, Cunninghame, Keith, Faber, Lord e outros, as referem aos acontecimentos da Revolução Francesa, como acontecimentos importantes na derrubada do poder papal
-- **Albert Barnes · Apocalipse 16:6** · tema: dons
-  > Não é necessário entender aqui a palavra profetas no seu sentido técnico, como denotando aqueles que são levantados por Deus e enviados como homens inspirados; pode ser entendida no seu significado mais comum no Novo Testamento, como denotando mestres da religião em geral.
-- **Albert Barnes · Apocalipse 16:7** · tema: escatologia
-  > E aqui, penso eu, não pode haver engano em aplicá-lo aos acontecimentos relativos ao Papado e às potências papais que se seguiram à Revolução Francesa.
-- **Albert Barnes · Apocalipse 16:9** · tema: escatologia
-  > não pode haver grande dificuldade em supor que isto se refere às guerras da Europa que se seguiram à Revolução Francesa
-- **Albert Barnes · Apocalipse 16:10** · tema: escatologia
-  > Entendo isto como referindo-se à própria sede do poder papal: Roma, o Vaticano.
-- **Albert Barnes · Apocalipse 16:11** · tema: escatologia
-  > parece-me que não pode haver hesitação em aplicar isto aos ataques diretos ao poder papal e ao próprio papa, como uma das consequências da Revolução Francesa
-- **Albert Barnes · Apocalipse 16:11** · tema: escatologia
-  > É uma circunstância notavelmente de acordo com este cálculo que, no ano de 1848, o papa tenha sido de fato expulso para Gaeta, e que no tempo presente (1851) esteja restaurado, embora evidentemente com poder diminuído.
-- **Albert Barnes · Apocalipse 16:12** · tema: escatologia
-  > Há toda razão, portanto, para supor que esta passagem se refere a algo na história futura dos domínios turcos
-- **Albert Barnes · Apocalipse 16:12** · tema: escatologia
-  > Tudo o que está razoavelmente implícito na linguagem aqui usada é que os reis do Oriente seriam convertidos à verdadeira religião
-- **Albert Barnes · Apocalipse 16:13** · tema: escatologia
-  > Quanto à aplicação disto, não há opinião tão provável como a de que alude ao poder maometano
-- **Albert Barnes · Apocalipse 16:14** · tema: escatologia
-  > Não o dia do juízo, mas o dia que determinaria a ascendência da verdadeira religião no mundo: o conflito final com aqueles poderes que por tanto tempo se tinham oposto ao evangelho.
-- **Albert Barnes · Apocalipse 16:16** · tema: escatologia
-  > haverá uma reunião dos poderes declinantes do paganismo, do maometismo e do romanismo
-- **Albert Barnes · Apocalipse 16:16** · tema: escatologia
-  > Neste ponto, suponho, entramos naquela parte que ainda resta cumprir-se, e a investigação deve levar-nos ao futuro obscuro e desconhecido.
-- **Albert Barnes · Apocalipse 16:16** · tema: escatologia
-  > Removido este obstáculo, podemos esperar uma conversão geral dos príncipes, dos governantes e dos povos do mundo oriental ao cristianismo
-- **Albert Barnes · Apocalipse 16:19** · tema: escatologia
-  > (a) que se refere à Roma papal, ou ao poder papal;
-- **Albert Barnes · Apocalipse 16:19** · tema: escatologia
-  > É isto que a profecia nos leva a supor que será o destino final do poder papal.
-- **Albert Barnes · Apocalipse 16:21** · tema: escatologia
-  > O cumprimento do que aqui se declara será encontrado, segundo o método de interpretação proposto, na derrubada final do Papado.
-- **Albert Barnes · Apocalipse 17:0** · tema: escatologia
-  > Toda esta descrição (capítulos 17-19) constitui a última grande catástrofe representada sob a sétima taça ({{Rev.16.17-21}}), ao fim da qual o grande inimigo de Deus e da igreja será destruído, e a igreja será triunfante ({{Rev.19.17-21}}).
-- **Albert Barnes · Apocalipse 17:1** · tema: escatologia
-  > Em {{Rev.17.18}} diz-se expressamente que “a mulher é a grande cidade que reina sobre os reis da terra” — isto é, como suponho, a Roma papal; e o propósito aqui é representá-la como semelhante a uma mulher devassa — representante adequada de uma igreja apóstata, corrupta e infiel.
-- **Albert Barnes · Apocalipse 17:2** · tema: escatologia
-  > O sentido é que a Roma papal, infiel a Deus, idólatra e corrupta, seduzira os governantes da terra e os levara à mesma espécie de infidelidade, idolatria e corrupção.
-- **Albert Barnes · Apocalipse 17:3** · tema: escatologia
-  > mas, na suposição — como a interpretação nos levou a crer o tempo todo — de que isto se refere à Roma papal, não se poderá ver a propriedade disto na condição de Roma e da região adjacente no surgimento do poder papal?
-- **Albert Barnes · Apocalipse 17:3** · tema: escatologia
-  > É aplicável na descrição da Roma papal porque é uma cor favorita ali.
-- **Albert Barnes · Apocalipse 17:3** · tema: escatologia
-  > Que poderia descrever com mais exatidão a Roma papal do que isto?
-- **Albert Barnes · Apocalipse 17:4** · tema: escatologia
-  > É um fato notabilíssimo que o papado, como que intencionando fornecer um cumprimento desta profecia, escolheu representar-se quase exatamente desta maneira — como uma mulher que estende um cálice sedutor aos que passam.
-- **Albert Barnes · Apocalipse 17:5** · tema: escatologia
-  > A Roma papal, a cabeça nominal do mundo cristão, como Babilônia o fora do mundo pagão.
-- **Albert Barnes · Apocalipse 17:6** · tema: escatologia
-  > Quão aplicável isto é ao papado, testifiquem-no o sangue derramado nos vales do Piemonte; o sangue derramado nos Países Baixos pelo Duque de Alba; o sangue derramado no dia de São Bartolomeu; e o sangue derramado na Inquisição.
-- **Albert Barnes · Apocalipse 17:8** · tema: predestinacao
-  > A ideia parece ser que aqueles cujos nomes estão escritos no livro da vida, ou que são verdadeiramente amigos de Deus, não seriam arrastados em admiração pela besta, nem a lhe prestar homenagem.
-- **Albert Barnes · Apocalipse 17:9** · tema: escatologia
-  > Referindo-se sem dúvida a Roma — a cidade das sete colinas — Septicollis Roma.
-- **Albert Barnes · Apocalipse 17:11** · tema: escatologia
-  > Ora, isto é estritamente aplicável a Roma quando surgiu o poder papal.
-- **Albert Barnes · Apocalipse 17:11** · tema: escatologia
-  > (b) como tendo, de fato, a sua origem no mundo das trevas e estando sob o domínio do príncipe desse mundo — o que, segundo todas as representações desse formidável poder anticristão nas Escrituras, é verdade, e o que toda a história do papado, e da sua influência sobre a religião, confirma.
-- **Albert Barnes · Apocalipse 17:11** · tema: escatologia
-  > Ora, não pode haver dificuldade, penso eu, em referir isto àquela forma de administração sobre Roma — aquele “ducado” sob o exarcado de Ravena — que sucedeu ao declínio do poder imperial e que precedeu o surgimento do poder papal;
-- **Albert Barnes · Apocalipse 17:11** · tema: escatologia
-  > Se as explicações acima dadas são corretas, não pode haver dificuldade na aplicação disto ao poder papal; pois
-- **Albert Barnes · Apocalipse 17:11** · tema: escatologia
-  > Todos os indícios mostram que assim há de ser, e que, com o declínio do poder papal, toda a dominação romana, que empunhou um cetro durante dois mil e quinhentos anos, terá chegado para sempre ao fim.
-- **Albert Barnes · Apocalipse 17:12** · tema: escatologia
-  > Qualquer um pode ver que, de fato, isto é estritamente aplicável aos governos que surgiram depois da invasão dos bárbaros do Norte, e que foram finalmente sucedidos pelas formas permanentes de governo na Europa.
-- **Albert Barnes · Apocalipse 17:13** · tema: escatologia
-  > O sentido, segundo a interpretação acima proposta, é que todos eles se tornariam reinos papais e apoiadores do poder papal.
-- **Albert Barnes · Apocalipse 17:14** · tema: escatologia
-  > O Cordeiro de Deus — o Senhor Jesus (ver as notas sobre {{Rev.5.6}}); isto é, eles se uniriam ao papado na oposição à religião evangélica.
-- **Albert Barnes · Apocalipse 17:15** · tema: escatologia
-  > É desnecessário mostrar que isto, em ambos os aspectos, é aplicável ao papado.
-- **Albert Barnes · Apocalipse 17:16** · tema: escatologia
-  > E esta passagem leva-nos a antever que virá o tempo — e isso provavelmente não num futuro distante — em que aqueles poderes que por tantas eras sustentaram o papado se tornarão seus inimigos decididos, e se levantarão no seu poder e lhe porão fim para sempre.
-- **Albert Barnes · Apocalipse 17:16** · tema: escatologia
-  > Isto é, aplicado à Roma papal, tudo o que é tão suntuoso e sedutor — a sua riqueza, pompa e esplendor — será tirado, e ela será vista como é, sem nada que deslumbre os olhos ou cegue a mente.
-- **Albert Barnes · Apocalipse 17:18** · tema: escatologia
-  > A Europa precisa de bem pouca provocação mais, e os fogos da liberdade, que por tanto tempo estiveram reprimidos, irromperão, e aquela tempestade de indignação que expulsou os jesuítas de todas as cortes da Europa; que aboliu a Inquisição; que mais de uma vez levou exércitos hostis até as próprias portas da Roma papal, será de novo despertada de uma maneira que não poderá ser aplacada, e aquele grande poder, que dominou tão grande parte das nações da Europa por mais de mil anos da história do mundo, chegará ao fim.
-- **Albert Barnes · Apocalipse 18:0** · tema: escatologia
-  > destinado a mostrar o efeito do derramamento da sétima taça ({{Rev.16.17-21}}) sobre o formidável poder anticristão tantas vezes mencionado.
-- **Albert Barnes · Apocalipse 18:2** · tema: escatologia
-  > o sentido aqui é que a Babilônia espiritual — a Roma papal ({{Rev.14.8}}) — será reduzida a um estado de desolação total semelhante ao da Babilônia real.
-- **Albert Barnes · Apocalipse 18:2** · tema: escatologia
-  > É o papado, representado sob a imagem da cidade e tendo ali a sua sede.
-- **Albert Barnes · Apocalipse 18:3** · tema: escatologia
-  > Babilônia — ou a Roma papal — é aqui representada sob a imagem de uma cidade luxuosa assim;
-- **Albert Barnes · Apocalipse 18:4** · tema: escatologia
-  > Aplicado à Roma papal, em vista da sua ruína iminente, isto significa:
-- **Albert Barnes · Apocalipse 18:4** · tema: escatologia
-  > Nunca houve dever mais claro do que o de retirar-se da Roma papal;
-- **Albert Barnes · Apocalipse 18:6** · tema: escatologia
-  > Aplicada à Babilônia mística — a Roma papal —, pareceria ser um chamado às nações que estiveram por tanto tempo sob o seu domínio
-- **Albert Barnes · Apocalipse 18:7** · tema: escatologia
-  > Neste estado podemos esperar encontrar a Roma papal, mesmo quando os seus últimos juízos estiverem para vir sobre ela;
-- **Albert Barnes · Apocalipse 18:8** · tema: escatologia
-  > Há algum grau de probabilidade, pelo menos, de que a própria Roma seja literalmente destruída desta maneira, e de que seja deste modo que Deus pretende pôr fim ao poder papal
-- **Albert Barnes · Apocalipse 18:9** · tema: escatologia
-  > De fato, os reis da Europa devem grande parte da sua influência e do seu poder ao apoio que obtiveram do papado
-- **Albert Barnes · Apocalipse 18:9** · tema: escatologia
-  > A queda do papado será o sinal para uma derrubada geral dos tronos da Europa.
-- **Albert Barnes · Apocalipse 18:10** · tema: escatologia
-  > O sentimento geral aqui é que, na ruína final da Roma papal, os reis e governos que a tinham sustentado
-- **Albert Barnes · Apocalipse 18:21** · tema: escatologia
-  > Isto concorda com todas as representações deste livro, de que se empregará a violência para derrubar o poder papal.
-- **Albert Barnes · Apocalipse 18:22** · tema: escatologia
-  > que a Babilônia mística — a Roma papal — seria levada à desolação total.
-- **Albert Barnes · Apocalipse 18:23** · tema: escatologia
-  > É uma representação comum da Roma papal que ela enganou ou iludiu as nações da terra ({{Rev.13.14}}), e nenhuma representação já feita concorda mais com os fatos como têm ocorrido.
-- **Albert Barnes · Apocalipse 18:24** · tema: escatologia
-  > Ninguém pode duvidar da propriedade desta representação com respeito à Roma pagã e papal.
-- **Albert Barnes · Apocalipse 18:24** · tema: escatologia
-  > (1.) Ele se refere à Roma papal e destina-se a descrever a derrubada final daquele formidável poder anticristão.
-- **Albert Barnes · Apocalipse 18:24** · tema: escatologia
-  > (4.) Se esta interpretação está correta, então a Reforma esteve em inteiro acordo com o que Deus queria que o seu povo fizesse, e foi exigida por um dever solene para com ele.
-- **Albert Barnes · Apocalipse 18:24** · tema: escatologia
-  > vimos que um grande impedimento à propagação da verdadeira religião seria tirado pelo declínio e queda do poder turco.
-- **Albert Barnes · Apocalipse 18:24** · tema: escatologia
-  > e o caminho estará preparado para a introdução do milênio há tanto tempo esperado.
-- **Albert Barnes · Apocalipse 19:0** · tema: escatologia
-  > O último obstáculo que impedia o raiar da manhã milenar é removido, e a igreja triunfa.
-- **Albert Barnes · Apocalipse 19:7** · tema: escatologia
-  > Deve-se lembrar também que a Roma papal acaba de ser representada como uma mulher alegre e meretriz; e há, portanto, propriedade em representar a verdadeira igreja como uma noiva pura, a esposa do Cordeiro, e o triunfo final dessa igreja como um alegre casamento.
-- **Albert Barnes · Apocalipse 19:7** · tema: escatologia
-  > Entre a igreja sob o papado e a igreja na sua verdadeira forma há toda a diferença que existe entre uma mulher perdida, vistosamente enfeitada com ouro e joias, e uma virgem pura, adornada com castidade e modéstia, prestes a ser conduzida para unir-se pelos laços do amor a um marido virtuoso.
-- **Albert Barnes · Apocalipse 19:10** · tema: tipologia
-  > Mas esta passagem não justificará a tentativa tantas vezes feita de “encontrar Cristo” em toda parte nas profecias do Antigo Testamento, nem justificará as muitas interpretações forçadas e artificiais pelas quais as profecias são muitas vezes aplicadas a ele.
-- **Albert Barnes · Apocalipse 19:19** · tema: escatologia
-  > as cenas ainda futuras que hão de ocorrer quando os poderes romano, pagão e maometano forem despertados para fazer causa comum contra a verdadeira religião e arriscarem tudo no desfecho do grande conflito.
-- **Albert Barnes · Apocalipse 19:20** · tema: escatologia
-  > A besta aqui, como em todo o livro, refere-se ao poder papal; e a ideia é a da sua completa e total derrubada, como se o líder de um exército fosse levado cativo e atormentado em chamas ardentes, e todos os seus seguidores fossem abatidos no campo de batalha.
-- **Albert Barnes · Apocalipse 19:20** · tema: escatologia
-  > Toda a representação é a de uma aliança para impedir a difusão da verdadeira religião, como se o papado e o maometismo estivessem combinados, e um fosse sustentado pelos pretensos milagres do outro.
-- **Albert Barnes · Apocalipse 19:20** · tema: escatologia
-  > Não há necessidade de supor que isto será infligido literalmente — pois toda a cena é simbólica —, significando que a destruição desses poderes seria tão completa como se fossem lançados em tal lago ardente.
-- **Albert Barnes · Apocalipse 19:21** · tema: escatologia
-  > Talvez isto indique que o efeito que há de ser produzido quando esses grandes poderes forem destruídos é um efeito moral; isto é, que serão subjugados pela palavra do Filho de Deus.
-- **Albert Barnes · Apocalipse 19:21** · tema: escatologia
-  > Esta destruição desses grandes inimigos — que todo o curso da interpretação nos leva a supor que é ainda futura — prepara o caminho para o reinado milenar do Filho de Deus, como se declara no capítulo seguinte.
-- **Albert Barnes · Apocalipse 2:5** · tema: escatologia
-  > Não há a menor evidência de que a igreja de Éfeso se tenha arrependido, e a ameaça cumpriu-se da maneira mais notável.
-- **Albert Barnes · Apocalipse 2:5** · tema: perda da salvação
-  > Ainda que venham finalmente a ser salvos, os seus dias podem ser sem consolo, e talvez os seus últimos momentos sem um raio de esperança consciente.
-- **Albert Barnes · Apocalipse 2:17** · tema: obra do Espírito Santo
-  > O cristão o recebe como penhor do favor divino e como prova de que será salvo; ao mundo, aquilo em que ele confia parece ser entusiasmo, fanatismo ou ilusão.
-- **Albert Barnes · Apocalipse 2:20** · tema: dons
-  > pois, além do fato de que era contrário a todo o espírito do cristianismo que uma mulher fosse mestra pública, havia uma incongruência especial em que ela fosse defensora de opiniões e práticas tão abomináveis
-- **Albert Barnes · Apocalipse 2:26** · tema: escatologia
-  > Não se diz que teriam poder exclusivo sobre as nações, ou que ocupariam cargos de confiança sob ele durante um reinado pessoal na terra; mas o sentido é que seriam associados a ele na sua glória futura.
-- **Albert Barnes · Apocalipse 2:27** · tema: escatologia
-  > Se assim é, então esta passagem não deve ser alegada como tendo qualquer referência a um imaginário reinado pessoal do Salvador e dos santos na terra.
-- **Albert Barnes · Apocalipse 20:0** · tema: escatologia
-  > a besta e o falso profeta —, os poderes papal e maometano.
-- **Albert Barnes · Apocalipse 20:0** · tema: escatologia
-  > Este é propriamente o milênio — o longo período em que os princípios da verdadeira religião terão a ascendência na terra,
-- **Albert Barnes · Apocalipse 20:0** · tema: escatologia
-  > mas nada impede a suposição de que, segundo as leis da visão profética, possa haver um longo intervalo em que a justiça reinará sobre a terra.
-- **Albert Barnes · Apocalipse 20:1** · tema: escatologia
-  > o que aqui se pretende descrever acontecerá depois da destruição final dos poderes papal e maometano.
-- **Albert Barnes · Apocalipse 20:2** · tema: escatologia
-  > e talvez possa ensinar-nos que a intervenção de anjos será empregada na introdução do glorioso estado do milênio.
-- **Albert Barnes · Apocalipse 20:2** · tema: escatologia
-  > Parece, contudo, que se refere a alguma manifestação do poder de Satanás que existiria depois que a besta e o falso profeta — isto é, o papado e o maometismo — fossem destruídos, e provavelmente a referência principal é ao poder ainda existente do paganismo.
-- **Albert Barnes · Apocalipse 20:2** · tema: escatologia
-  > ou de que se quer dizer que o mundo gozará de um reinado de paz e justiça durante o longo período de trezentos e sessenta mil anos.
-- **Albert Barnes · Apocalipse 20:2** · tema: ciencia
-  > Na verdade, há algumas coisas nas disposições da natureza que parecem indicar que se contemplava que a terra continuaria sob um reinado de justiça por um período imensamente longo no futuro.
-- **Albert Barnes · Apocalipse 20:3** · tema: escatologia
-  > (1.) Isto será posterior à queda do papado e ao término do poder maometano no mundo.
-- **Albert Barnes · Apocalipse 20:3** · tema: escatologia
-  > A interpretação das várias partes deste livro e do livro de Daniel, contudo, levou à conclusão de que o término desses poderes não pode estar agora distante.
-- **Albert Barnes · Apocalipse 20:3** · tema: ciencia
-  > E aqui se pode introduzir uma observação muito impressionante do Sr. Hugh Miller, como ilustração do assunto.
-- **Albert Barnes · Apocalipse 20:3** · tema: ciencia
-  > Sobre este assunto, vejam-se algumas observações muito interessantes em <i>Old Red Sandstone</i> (O arenito vermelho antigo), de Hugh Miller, pp. 248-250, 258, 259. Compare <i>Religion and Geology</i> (Religião e geologia), do Prof. Hitchcock, pp. 370-409.
-- **Albert Barnes · Apocalipse 20:3** · tema: escatologia
-  > Se a isto acrescentarmos a suposição, que vimos ({{Rev.20.2}}) não ser de modo algum improvável, de que se tem em vista, na descrição do milênio neste capítulo, que o mundo continuará sob um reinado de paz e justiça durante o longo período de trezentos e sessenta mil anos,
-- **Albert Barnes · Apocalipse 20:3** · tema: escatologia
-  > (h) Será um tempo em que o povo hebreu — os judeus — será trazido ao conhecimento da verdade e abraçará o Messias que os seus pais crucificaram,
-- **Albert Barnes · Apocalipse 20:3** · tema: escatologia
-  > (g) Haverá uma prevalência geral da religião evangélica.
-- **Albert Barnes · Apocalipse 20:4** · tema: escatologia
-  > Estas considerações tornam claro ao meu espírito que João não pretendia ensinar que haveria uma ressurreição literal dos santos, para que vivessem e reinassem pessoalmente com Cristo durante o período de mil anos.
-- **Albert Barnes · Apocalipse 20:4** · tema: escatologia
-  > mas a palavra aqui usada é fatal à noção de uma ressurreição literal e de um reinado pessoal com Cristo na terra.
-- **Albert Barnes · Apocalipse 20:4** · tema: escatologia
-  > O sentido, então, no que diz respeito à linguagem, deve ser que existiria, no tempo dos mil anos, um estado de coisas como se os mártires fossem ressuscitados dos mortos — uma honra prestada aos mártires como se eles vivessem e reinassem com Cristo.
-- **Albert Barnes · Apocalipse 20:4** · tema: escatologia
-  > Quem pode dizer, também, se não serão empregados em serviços especiais de misericórdia, na administração dos negócios do seu governo durante aquele período brilhante e feliz?
-- **Albert Barnes · Apocalipse 20:5** · tema: escatologia
-  > “Os outros mortos” — os mortos piedosos — seriam de fato ressuscitados e recompensados, mas ocupariam lugares comparativamente humildes,
-- **Albert Barnes · Apocalipse 20:5** · tema: escatologia
-  > Não é necessário supor que o que aqui se chama a “primeira ressurreição” se assemelhará à ressurreição real e literal em todos os aspectos.
-- **Albert Barnes · Apocalipse 20:6** · tema: escatologia
-  > I. É bem sabido que esta passagem é a principal em que se apoiam os que defendem a doutrina do reinado literal de Cristo na terra por mil anos,
-- **Albert Barnes · Apocalipse 20:6** · tema: escatologia
-  > e então, instantaneamente, os santos vivos naquele tempo serão também arrebatados para encontrá-lo nos ares;
-- **Albert Barnes · Apocalipse 20:6** · tema: escatologia
-  > Nada poderia ser mais inconciliável do que estas duas opiniões, e parece-me, portanto, que as objeções à ressurreição literal dos santos no começo do período milenar são insuperáveis.
-- **Albert Barnes · Apocalipse 20:6** · tema: escatologia
-  > Tudo isto é mera obra da fantasia, e ninguém pode pretender que se encontre nesta passagem.
-- **Albert Barnes · Apocalipse 20:6** · tema: escatologia
-  > (4.) Pode estar implícito que os santos e mártires de outros tempos serão empregados pelo Salvador em embaixadas de misericórdia; em visitas de graça ao nosso mundo para levar adiante a grande obra da salvação na terra.
-- **Albert Barnes · Apocalipse 20:8** · tema: escatologia
-  > A ideia parece ser que, durante esse período, embora houvesse uma prevalência geral do evangelho e uma difusão geral das suas bênçãos, a terra não estaria inteiramente sob a sua influência,
-- **Albert Barnes · Apocalipse 20:8** · tema: religioes
-  > Ver também o <i>Alcorão</i> de Sale, Discurso Preliminar, § 4, e o próprio Alcorão, Surata xviii. 94, e xxi. 95.
-- **Albert Barnes · Apocalipse 20:8** · tema: ofensivo
-  > Deste modo tornaram-se um símbolo apropriado de povos rudes e selvagens;
-- **Albert Barnes · Apocalipse 20:8** · tema: escatologia
-  > (b) haverá uma invasão literal da terra da Palestina como residência dos santos e capital do império visível do Redentor; pois não há uma sugestão disto — nem uma palavra que justifique tal interpretação.
-- **Albert Barnes · Apocalipse 20:9** · tema: escatologia
-  > Mas nenhum princípio justo de interpretação exige que entendamos isto literalmente.
-- **Albert Barnes · Apocalipse 20:10** · tema: escatologia
-  > e todos os inimigos que jamais se opuseram à igreja — em todas as formas de paganismo, maometismo, papismo e ilusão — serão destruídos para sempre.
-- **Albert Barnes · Apocalipse 20:10** · tema: escatologia
-  > A grande glória do mundo será o período milenar, quando a religião tiver a ascendência, e a raça tiver alcançado o seu ponto mais alto de progresso na terra,
-- **Albert Barnes · Apocalipse 20:12** · tema: escatologia
-  > e naturalmente isto excluiria a ideia de uma ressurreição anterior de qualquer parte dos mortos, como a dos santos, no começo do milênio.
-- **Albert Barnes · Apocalipse 20:12** · tema: predestinação/eleição
-  > Estará seguro aquele cujo nome for achado no livro da vida; ninguém estará seguro se o seu destino eterno tiver de ser determinado pelos seus próprios atos.
-- **Albert Barnes · Apocalipse 20:12** · tema: predestinação/eleição
-  > O fato de o nome de alguém ser achado no livro da vida pareceria, como se observou acima, determinar a certeza da salvação;
-- **Albert Barnes · Apocalipse 20:13** · tema: escatologia
-  > Toda esta representação é inteiramente incompatível com a suposição de que uma grande parte dos mortos já havia sido ressuscitada no começo do período milenar
-- **Albert Barnes · Apocalipse 20:14** · tema: escatologia
-  > Não há evidência de que João pretendesse afirmar que a segunda morte implicaria uma extinção da existência.
-- **Albert Barnes · Apocalipse 20:15** · tema: obra do Espírito Santo
-  > a ação do Espírito divino na conversão dos pecadores terá chegado ao fim;
-- **Albert Barnes · Apocalipse 20:15** · tema: escatologia
-  > Não significa que serão aniquilados, pois a morte nunca implica isso.
-- **Albert Barnes · Apocalipse 21:0** · tema: escatologia
-  > Todo o capítulo 21 e os cinco primeiros versículos do capítulo 22 referem-se a cenas posteriores ao juízo e descrevem o estado feliz e triunfante da igreja redimida, quando todos os seus conflitos tiverem cessado e todos os seus inimigos tiverem sido destruídos.
-- **Albert Barnes · Apocalipse 21:0** · tema: escatologia
-  > Tal é o esboço da descrição figurada e ardente da bem-aventurança futura dos redimidos — a morada eterna dos que serão salvos. É poética e emblemática;
-- **Albert Barnes · Apocalipse 21:1** · tema: escatologia
-  > Ele não diz que foram criados então, ou de novo; que os antigos céus e a antiga terra foram aniquilados; tudo o que ele diz é que houve mudanças tais que eles pareciam novos.
-- **Albert Barnes · Apocalipse 21:1** · tema: ciencia
-  > Compare também <i>The Religion of Geology and its Connected Sciences</i> (A religião da geologia e das ciências a ela relacionadas), de Edward Hitchcock, D.D., LL.D., pp. 370-408.
-- **Albert Barnes · Apocalipse 21:1** · tema: ciencia
-  > Convém lembrar que a terra, em suas mudanças, segundo os ensinos da geologia, passou por muitas revoluções tão notáveis quanto seria se todos os lagos, mares e oceanos da terra desaparecessem.
-- **Albert Barnes · Apocalipse 21:1** · tema: escatologia
-  > Ainda assim, não é certo que se pretendesse que esta linguagem fosse entendida literalmente, como aplicada ao globo material.
-- **Albert Barnes · Apocalipse 21:2** · tema: escatologia
-  > Isto, naturalmente, não significa que esta grande cidade haveria de descer literalmente sobre a terra e ocupar alguma parte do mundo renovado; trata-se de uma representação simbólica ou figurada, destinada a mostrar que a habitação dos justos será esplêndida e gloriosa.
-- **Albert Barnes · Apocalipse 21:2** · tema: escatologia
-  > Ninguém pode supor que isto seja literalmente verdadeiro; por isso, deve ser considerado uma descrição figurada ou emblemática.
-- **Albert Barnes · Apocalipse 21:3** · tema: escatologia
-  > pois é possível que a terra, assim como outros mundos, ainda venha a ser a morada dos redimidos.
-- **Albert Barnes · Apocalipse 21:6** · tema: cristologia
-  > Se é aplicada a ele aqui, prova que ele é Divino, pois no versículo seguinte ({{Rev.21.7}}) quem fala diz que seria Deus para aquele que “vencer”.
-- **Albert Barnes · Apocalipse 21:8** · tema: escatologia
-  > Isto é, eles serão excluídos do céu e punidos para sempre.
-- **Albert Barnes · Apocalipse 21:16** · tema: escatologia
-  > A ideia aqui pode ser que a igreja, tal como aparecerá em seu estado de glória, estará de acordo com um plano eterno, e que o grande desígnio original terá sido plenamente realizado.
-- **Albert Barnes · Apocalipse 21:16** · tema: escatologia
-  > Naturalmente, isto deve excluir toda ideia de haver literalmente tal cidade na Palestina.
-- **Albert Barnes · Apocalipse 21:16** · tema: escatologia
-  > Naturalmente, isto não pode ser entendido literalmente; e a própria ideia de um cumprimento literal disto mostra o absurdo desse método de interpretação.
-- **Albert Barnes · Apocalipse 21:18** · tema: escatologia
-  > Naturalmente, isto não pode ser tomado literalmente; e uma tentativa de explicar tudo isto literalmente mostraria que esse método de interpretar o Apocalipse é impraticável.
-- **Albert Barnes · Apocalipse 21:21** · tema: escatologia
-  > Naturalmente, isto não deve ser entendido literalmente.
-- **Albert Barnes · Apocalipse 21:24** · tema: escatologia
-  > A ideia é que todas essas coisas serão consagradas a Deus nos dias futuros da igreja em sua glória, e serão, por assim dizer, trazidas e depositadas aos pés do Salvador no céu.
-- **Albert Barnes · Apocalipse 21:25** · tema: escatologia
-  > Ser-lhes-á permitido sair e visitar todos os mundos, e contemplar as obras de Deus em todas as partes dos seus domínios.
-- **Albert Barnes · Apocalipse 22:2** · tema: apocrifos
-  > De todas as nações ali reunidas, {{Rev.21.24}}. Há uma estreita semelhança entre a linguagem usada aqui por João e a usada por Ezequiel ({{Ezk.47.12}}), e não é improvável que ambos os escritores se refiram à mesma coisa. Compare também, nos apócrifos, 2 Esdras 2:12; 8:52-54.
-- **Albert Barnes · Apocalipse 22:5** · tema: escatologia
-  > Pelo que se vê, o universo inteiro será o céu: a terra e todos os mundos; e ficamos livres para supor que os remidos ainda ocuparão qualquer posição do universo e terão permissão de contemplar as glórias peculiares do caráter divino que se manifestam em cada um dos mundos que ele fez.
-- **Albert Barnes · Apocalipse 22:5** · tema: religioes
-  > É, contudo, de origem católica romana.
-- **Albert Barnes · Apocalipse 22:6** · tema: escatologia
-  > O começo delas devia ocorrer em breve, embora a série de acontecimentos se estendesse por eras distantes, e até pela eternidade.
-- **Albert Barnes · Apocalipse 22:10** · tema: escatologia
-  > Por outro lado, os acontecimentos que João predissera, embora no seu desenvolvimento final se estendessem até o fim do mundo, e até pela eternidade, estavam para começar a cumprir-se e haviam de ser de uso imediato para consolar uma igreja perseguida.
-- **Albert Barnes · Apocalipse 22:11** · tema: escatologia
-  > Isto deve referir-se às cenas que vêm depois do juízo, e deve ter o propósito de afirmar uma verdade importante a respeito da condição dos homens no estado futuro.
-- **Albert Barnes · Apocalipse 22:11** · tema: perda da salvação
-  > A Bíblia dá toda a certeza de que os justos estarão seguros na santidade e na felicidade, e de que não haverá perigo, nenhuma possibilidade, de caírem no pecado e afundarem na desgraça;
-- **Albert Barnes · Apocalipse 22:16** · tema: cristologia
-  > Nenhum argumento, então, pode ser tirado desta passagem como prova da preexistência ou da divindade de Cristo.
-- **Albert Barnes · Apocalipse 22:17** · tema: eleição
-  > que a salvação é livre para todos e que todo aquele que quiser pode ser salvo.
-- **Albert Barnes · Apocalipse 22:17** · tema: obra do Espírito Santo
-  > por todas as suas influências sobre o entendimento, a consciência e o coração dos homens;
-- **Albert Barnes · Apocalipse 22:19** · tema: escatologia
-  > ou que ele receasse que, quando as partes que descrevem o Anticristo se cumprissem em eras distantes, aqueles a quem essas partes se aplicavam estivessem dispostos a riscá-las do volume sagrado, ou a corrompê-las.
-- **Albert Barnes · Apocalipse 22:19** · tema: perda da salvação
-  > o sentido não é que o seu nome tivesse sido escrito naquele livro, mas que ele lhe tiraria a parte que poderia ter tido, ou que professava ter, naquele livro.
-- **Albert Barnes · Apocalipse 22:20** · tema: escatologia
-  > Isto é, o desenvolvimento destes acontecimentos logo começará, embora a sua consumação possa estender-se por eras muito distantes, ou pela eternidade.
-- **Albert Barnes · Apocalipse 3:1** · tema: obra do Espírito Santo
-  > aquele grande Agente, de cujas graciosas influências todos dependiam para possuir a verdadeira religião, podia ser dado ou retido por ele, segundo a sua vontade.
-- **Albert Barnes · Apocalipse 3:5** · tema: perda da salvação
-  > há a mais positiva certeza de que isso nunca será feito, e a salvação dos remidos estará, portanto, segura.
-- **Albert Barnes · Apocalipse 3:7** · tema: tipologia
-  > não prova que aqui se refiram a um ou a outro, nem que Eliaquim fosse um tipo de Cristo
-- **Albert Barnes · Apocalipse 3:9** · tema: eleição
-  > prova que ele tem poder sobre o coração do homem e pode assegurar o resultado que quiser.
-- **Albert Barnes · Apocalipse 3:10** · tema: perda da salvação
-  > e de tal maneira que a sua salvação não fosse posta em perigo.
-- **Albert Barnes · Apocalipse 3:10** · tema: perda da salvação
-  > Embora outros caiam, tu não cairás;
-- **Albert Barnes · Apocalipse 3:12** · tema: perda da salvação
-  > Compare {{Jhn.6.37}}; {{Jhn.10.28-29}}; {{1Jn.2.19}}, como ilustração do sentimento aqui expresso.
-- **Albert Barnes · Apocalipse 3:12** · tema: escatologia
-  > É afastar-se de todas as leis próprias de interpretação explicar isto literalmente, como se uma cidade fosse efetivamente baixada do céu; e igualmente inferir desta passagem, e das outras de sentido semelhante neste livro, que uma cidade será literalmente erguida para residência dos santos.
-- **Albert Barnes · Apocalipse 3:12** · tema: escatologia
-  > Mas quem pode crer nisso?
-- **Albert Barnes · Apocalipse 3:14** · tema: cristologia
-  > Resta, portanto, o terceiro significado: que ele é “o princípio da criação de Deus” no sentido de que é a cabeça ou o príncipe da criação;
-- **Albert Barnes · Apocalipse 3:15** · tema: eleição
-  > Pode-se presumir que, por estas razões, o próprio Deus fará menos esforço direto para converter e salvar tais pessoas.
-- **Albert Barnes · Apocalipse 3:16** · tema: escatologia
-  > A ideia é que eles seriam completamente rejeitados e lançados fora como igreja: ameaça da qual houve abundante cumprimento em tempos posteriores.
-- **Albert Barnes · Apocalipse 3:20** · tema: eleição
-  > que ele deseja ser admitido à nossa amizade; e que reconhece a nossa liberdade nesta questão.
-- **Albert Barnes · Apocalipse 3:20** · tema: eleição
-  > Pode-se observar ainda que isto também reconhece a liberdade do homem.
-- **Albert Barnes · Apocalipse 3:20** · tema: eleição
-  > (3) que há um reconhecimento do nosso livre-arbítrio na religião
-- **Albert Barnes · Apocalipse 4:0** · tema: dons
-  > assim João foi investido no ofício de dar a conhecer as coisas futuras — o último profeta do mundo — por uma visão semelhante.
-- **Albert Barnes · Apocalipse 4:0** · tema: escatologia
-  > Ao redor do trono estão reunidos os anciãos da igreja, tendo sobre a cabeça coroas de ouro: símbolos do triunfo final da igreja, {{Rev.4.4}}.
-- **Albert Barnes · Apocalipse 4:0** · tema: obra do Espírito Santo
-  > sete lâmpadas acesas diante do trono representam o Espírito de Deus, em suas diversas operações, saindo pelo mundo para iluminar, santificar e salvar, {{Rev.4.5}}.
-- **Albert Barnes · Apocalipse 4:0** · tema: escatologia
-  > O trono é sustentado por quatro seres viventes, cheios de olhos: emblemas do poder que tudo vê daquele que está assentado sobre o trono, e da sua providência sempre vigilante, {{Rev.4.6}}.
-- **Albert Barnes · Apocalipse 4:4** · tema: escatologia
-  > (5.) Destinam-se a representar toda a igreja, em todas as terras e em todas as épocas do mundo.
-- **Albert Barnes · Apocalipse 4:5** · tema: obra do Espírito Santo
-  > Podem indicar que todas as operações desse Espírito são da natureza da luz, dissipando as trevas e vivificando e animando todas as coisas.
-- **Albert Barnes · Apocalipse 4:6** · tema: escatologia
-  > A visão dos “seres viventes”, portanto, não é, segundo suponho, uma representação dos atributos de Deus como tais, mas uma representação emblemática do governo divino
-- **Albert Barnes · Apocalipse 4:7** · tema: religioes
-  > Um fragmento dos oráculos de Zoroastro, preservado por Eusébio, declara que ‘Deus é aquele que tem cabeça de falcão.
-- **Albert Barnes · Apocalipse 4:7** · tema: religioes
-  > Objeto de culto semelhante se encontrava nas mitologias indiana, grega e escandinava, e a imagem parece ter sido adotada cedo e amplamente para representar a divindade.
-- **Albert Barnes · Apocalipse 4:10** · tema: escatologia
-  > O grande propósito era revelar o que Deus havia de fazer nos tempos futuros, nas diversas revoluções que haviam de ocorrer na terra, até que o seu governo fosse firmemente estabelecido e os princípios da sua administração prevalecessem em toda parte
-- **Albert Barnes · Apocalipse 5:6** · tema: escatologia
-  > Deve-se observar que esta representação é meramente simbólica, e não devemos supor que o Redentor tenha realmente assumido esta forma, nem que ele apareça nesta forma no céu.
-- **Albert Barnes · Apocalipse 5:6** · tema: obra do Espírito Santo
-  > Assim, todas as operações do Espírito estão ligadas à obra da redenção e fazem parte dela.
-- **Albert Barnes · Apocalipse 5:7** · tema: escatologia
-  > Mas é absolutamente certo que ele tenha aparecido na forma de um cordeiro?
-- **Albert Barnes · Apocalipse 5:9** · tema: escatologia
-  > Isso só pode ser verdade pelo fato de que o conhecimento da verdadeira religião ainda será difundido entre todas essas porções menores da raça humana; isto é, de que a sua difusão será universal.
-- **Albert Barnes · Apocalipse 5:10** · tema: escatologia
-  > Não se diz que este será um reinado sob o Salvador num reino literal na terra; nem se diz que os santos descerão do céu e ocuparão tronos de poder sob Cristo como rei visível.
-- **Albert Barnes · Apocalipse 6:0** · tema: escatologia
-  > Expor, da maneira mais breve e clara possível, o ponto de vista a que fui levado quanto à aplicação própria dos símbolos empregados no livro, com as referências históricas que me pareçam confirmar a interpretação proposta.
-- **Albert Barnes · Apocalipse 6:4** · tema: escatologia
-  > Ao indagar agora o período referido por este símbolo, olhamos naturalmente para aquele que se seguiu imediatamente ao que foi representado pela abertura do primeiro selo, isto é, o período que se seguiu à ascensão de Cômodo, em 180 d.C.
-- **Albert Barnes · Apocalipse 6:4** · tema: escatologia
-  > A única autoridade a que é necessário recorrer aqui é o sr. Gibbon, que, como já se observou, parece ter sido levantado por uma providência especial para fazer o registro daqueles acontecimentos a que se referiam algumas das profecias mais notáveis da Bíblia.
-- **Albert Barnes · Apocalipse 6:5** · tema: escatologia
-  > Ora, acontece que houve acontecimentos importantes que ocorreram no Império Romano, ligados ao seu declínio e queda, de importância suficiente para serem mencionados numa série de acontecimentos calamitosos, que correspondiam ao símbolo aqui, conforme explicado acima.
-- **Albert Barnes · Apocalipse 6:5** · tema: filosofia
-  > (b) A cor do cavalo: eis um cavalo preto. Isto indicaria propriamente aflição e calamidade — pois o preto sempre foi considerado um símbolo assim. Assim Virgílio fala do medo como negro: “atrumque timorem”. — <i>Eneida</i>, ix. 619. Assim também, <i>Geórgicas</i>, iv. 468:
-- **Albert Barnes · Apocalipse 6:8** · tema: escatologia
-  > Quanto ao cumprimento disto, pode haver pouca dificuldade, se os princípios adotados na interpretação dos três primeiros selos estão corretos.
-- **Albert Barnes · Apocalipse 6:9** · tema: escatologia
-  > Esta é uma das provas incidentais na Bíblia de que a alma não deixa de existir com a morte, e também de que não deixa de estar consciente, ou não dorme até a ressurreição.
-- **Albert Barnes · Apocalipse 6:9** · tema: escatologia
-  > nem devemos supor que os injuriados e os injustiçados no céu de fato orem por vingança contra os que lhes fizeram mal, ou que os redimidos no céu continuem a orar com referência às coisas da terra
-- **Albert Barnes · Apocalipse 6:9** · tema: escatologia
-  > Se os selos anteriores foram corretamente interpretados, não estaremos em grande perigo de errar ao supor que isto se refere à perseguição sob Diocleciano
-- **Albert Barnes · Apocalipse 6:12** · tema: escatologia
-  > Como isto é aqui mero símbolo, não é necessário procurar um cumprimento literal, nem esperar achar na história terremotos reais a que isto se referisse
-- **Albert Barnes · Apocalipse 7:0** · tema: predestinação
-  > O número dos escolhidos não estava completo, e a ira iminente foi, por isso, suspensa.
-- **Albert Barnes · Apocalipse 7:4** · tema: escatologia
-  > Ninguém pode sustentar seriamente que o escritor quis referir-se literalmente ao povo judeu;
-- **Albert Barnes · Apocalipse 7:5** · tema: escatologia
-  > ou à suposição de André e de outros, de que Dã é omitido porque o Anticristo havia de surgir dessa tribo — suposição que é igualmente destituída de prova e de probabilidade.
-- **Albert Barnes · Apocalipse 7:5** · tema: escatologia
-  > Ora, a este respeito, os seguintes fatos concordam tão bem com o que a interpretação exige que se pode considerar moralmente certo que foram essas as coisas que assim se fizeram passar em visão diante da mente de João.
-- **Albert Barnes · Apocalipse 7:5** · tema: escatologia
-  > Por volta deste tempo, também, a igreja estava passando para o estado em que surgiria o papado
-- **Albert Barnes · Apocalipse 7:5** · tema: escatologia
-  > os mil duzentos e sessenta dias ou anos proféticos
-- **Albert Barnes · Apocalipse 7:5** · tema: batismo
-  > uma disposição para atribuir graça salvadora às ordenanças da religião, e especialmente ao batismo;
-- **Albert Barnes · Apocalipse 7:5** · tema: predestinação
-  > que vieram como que com o “selo do Deus vivo” — as doutrinas da graça e opiniões justas sobre a religião espiritual —
-- **Albert Barnes · Apocalipse 7:5** · tema: predestinação
-  > O número dos eleitos ia se completando,
-- **Albert Barnes · Apocalipse 7:5** · tema: escatologia
-  > Este processo de “selagem” pode ser considerado como continuado durante a longa noite das trevas papais que estava vindo sobre a igreja,
-- **Albert Barnes · Apocalipse 7:9** · tema: escatologia
-  > Pois a verdadeira religião ainda há de espalhar-se por todo o mundo, e talvez por muitos e muitos milhares de anos a piedade há de ser tão predominante quanto o pecado tem sido;
-- **Albert Barnes · Apocalipse 7:10** · tema: cristologia
-  > Poderiam, se ele não fosse igual ao Pai?
-- **Albert Barnes · Apocalipse 8:0** · tema: escatologia
-  > Mas isso é manifestamente contrário a todo o propósito.
-- **Albert Barnes · Apocalipse 8:0** · tema: escatologia
-  > Seja como for, isso nos levaria ao triunfo final do cristianismo, à introdução do milênio de glória, ao período em que o Filho de Deus reinaria na terra.
-- **Albert Barnes · Apocalipse 8:0** · tema: escatologia
-  > a igreja internamente; o surgimento do Anticristo e o efeito do surgimento desse poder formidável.
-- **Albert Barnes · Apocalipse 8:1** · tema: escatologia
-  > Esta me parece ser a interpretação óbvia desta passagem, embora tenha havido aqui, como em outras partes do livro do Apocalipse, grande variedade de opiniões quanto ao sentido.
-- **Albert Barnes · Apocalipse 8:2** · tema: espirito
-  > Se, porém, a interpretação dessa passagem acima proposta, de que ela se refere ao Espírito Santo, com referência à sua atuação e às suas operações multiplicadas, estiver correta, então temos de procurar outra aplicação para a expressão aqui.
-- **Albert Barnes · Apocalipse 8:7** · tema: escatologia
-  > mas, prosseguindo a exposição segundo os princípios com que a temos conduzido até aqui, devemos procurar o cumprimento numa ou em mais daquelas invasões das hordas do Norte que precederam a queda do Império Romano e contribuíram para ela.
-- **Albert Barnes · Apocalipse 8:7** · tema: escatologia
-  > O primeiro deles é a invasão de Alarico; e a questão agora é se a sua invasão é tal que seria apropriadamente simbolizada pela primeira trombeta.
-- **Albert Barnes · Apocalipse 8:9** · tema: escatologia
-  > (2.) A invasão seguinte foi a dos vândalos, sob o comando de Genserico (Gibbon, ii. 306 e seguintes).
-- **Albert Barnes · Apocalipse 8:11** · tema: escatologia
-  > Entre os expositores tem havido considerável grau de unanimidade em supor que se faz referência a Átila, rei dos hunos; e, se as exposições anteriores estão corretas, não pode haver dúvida sobre o assunto.
-- **Albert Barnes · Apocalipse 8:12** · tema: escatologia
-  > Se os símbolos anteriores se referiam a Alarico, a Genserico e a Átila, não pode haver dificuldade em aplicar este a Odoacro e ao seu reinado: um reinado em que, de fato, o domínio romano no Ocidente chegou ao fim e passou às mãos desse bárbaro.
-- **Albert Barnes · Apocalipse 8:12** · tema: escatologia
-  > Depois disso, a atenção é dirigida outra vez ao Ocidente, para contemplar Roma sob uma nova forma, e exercendo uma nova influência entre as nações, sob o papado, mas destinada finalmente a passar no seu poder espiritual, assim como o seu poder temporal havia cedido aos elementos de decadência interna no seu seio e às invasões das hordas do Norte.
-- **Albert Barnes · Apocalipse 8:13** · tema: escatologia
-  > Tudo o que aqui está razoavelmente implícito se cumpriria supondo-se que a primeira se referia ao Ocidente e que a segunda dizia respeito ao Oriente, e havia de seguir-se quando aquela estivesse completa.
-- **Albert Barnes · Apocalipse 9:0** · tema: escatologia
-  > Em {{Rev.11.19}}, conforme entendo, começa uma nova visão, referente à igreja internamente: o surgimento do Anticristo e o efeito do surgimento desse poder formidável sobre a história interna da igreja, até o tempo da sua queda e do estabelecimento triunfante do reino de Deus.
-- **Albert Barnes · Apocalipse 9:5** · tema: escatologia
-  > Esta última é sem dúvida a interpretação correta aqui, pois é característico do livro contar o tempo dessa maneira.
-- **Albert Barnes · Apocalipse 9:11** · tema: escatologia
-  > Com surpreendente unanimidade, os comentaristas concordaram em considerar que isto se refere ao império dos sarracenos, ou ao surgimento e progresso da religião e do império estabelecidos por Maomé.
-- **Albert Barnes · Apocalipse 9:11** · tema: religioes
-  > O mesmo ocorre no Alcorão: “Deus vos deu cotas de malha para vos defender nas vossas guerras”, II, 104.
-- **Albert Barnes · Apocalipse 9:11** · tema: religioes
-  > Isto concorda notavelmente com uma ordem expressa do Alcorão.
-- **Albert Barnes · Apocalipse 9:12** · tema: escatologia
-  > Estas considerações mostram com que propriedade a quinta trombeta — o símbolo dos gafanhotos — é referida às hordas árabes sob a direção de Maomé e dos seus sucessores.
-- **Albert Barnes · Apocalipse 9:12** · tema: religioes
-  > “A espada”, diz Maomé, “é a chave do céu e do inferno; uma gota de sangue derramada na causa de Deus, uma noite passada em armas, vale mais do que dois meses de jejum e oração: todo aquele que cai na batalha tem os seus pecados perdoados; no dia do juízo as suas feridas serão resplandecentes como o vermelhão e perfumadas como o almíscar; e a perda dos seus membros será suprida pelas asas de anjos e querubins.” — Gibbon, III, 387.
-- **Albert Barnes · Apocalipse 9:12** · tema: ofensivo
-  > E, se for uma descrição poética de Maomé como enviado por esse espírito do mal que preside, como se poderia ter enviado à terra um representante melhor do espírito do mundo inferior do que ele — alguém mais talentoso, mais sagaz, mais poderoso, mais guerreiro, mais perverso, mais apto para subjugar as nações da terra ao domínio do Príncipe das trevas e mantê-las por séculos debaixo do seu jugo?
-- **Albert Barnes · Apocalipse 9:15** · tema: escatologia
-  > A interpretação justa, portanto, exigirá que encontremos alguns acontecimentos que preencham o período de cerca de trezentos e noventa e um anos.
-- **Albert Barnes · Apocalipse 9:17** · tema: filosofia
-  > Os poetas pagãos falam muitas vezes de cavalos que exalam fogo e fumaça (Virgílio, <i>Geórgicas</i>, II, 140; III, 85; Ovídio, <i>Metamorfoses</i>, VII, 104), querendo dizer que o seu hálito parecia uma mistura de fumaça e fogo. Há aqui uma imagem acrescentada que não se encontra em nenhuma das descrições clássicas: que isso estava misturado com enxofre. Tudo isso parecia sair das suas bocas; isto é, era exalado na frente da hoste, como se os cavalos o emitissem pela boca.
-- **Albert Barnes · Apocalipse 9:17** · tema: escatologia
-  > A ideia exata, quer isso tenha sido intencional ou não, seria transmitida pela descarga de mosquetaria ou de artilharia.
-- **Albert Barnes · Apocalipse 9:20** · tema: escatologia
-  > A referência, então, parece-me ser ao poder turco, estendendo-se desde o tempo do primeiro aparecimento dos turcos nas vizinhanças do Eufrates até a conquista final de Constantinopla em 1453.
-- **Albert Barnes · Apocalipse 9:21** · tema: escatologia
-  > Este acontecimento, assim descrito, foi de importância suficiente — por constituir a união do poder turco com a fé muçulmana, por tornar praticável o seu avanço nas conquistas para o oeste e por estar ligado, nos seus resultados finais, à queda do império do Oriente — para fazer dele uma época na história das nações.
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
 - **Adam Clarke · Êxodo 1:22** · tema: tipologia
@@ -1495,6 +785,40 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Alguns dizem Jerusalém, outros a Roma pagã, outros a Roma papal.
 - **Adam Clarke · Apocalipse 16:21** · tema: escatologia
   > Terá isto alguma referência a balas de canhão e bombas?
+- **Adam Clarke · Apocalipse 17:0** · tema: escatologia
+  > O mesmo autor que escreveu tão extensamente sobre o décimo segundo e o décimo terceiro capítulos fez-me também o favor de me dar a sua interpretação deste capítulo.
+- **Adam Clarke · Apocalipse 17:3** · tema: escatologia
+  > Este deserto ao qual o apóstolo foi levado é o estado desolado da verdadeira Igreja de Cristo numa das alas do outrora poderoso Império Romano.
+- **Adam Clarke · Apocalipse 17:3** · tema: escatologia
+  > Não se pode agora ter nenhuma dúvida de que esta mulher é a Igreja latina, pois está assentada sobre a besta de sete cabeças e dez chifres, que já se provou ser o império latino, porque só este império contém o número 666.
+- **Adam Clarke · Apocalipse 17:5** · tema: escatologia
+  > A inscrição na sua testa é exatamente o retrato da Igreja latina.
+- **Adam Clarke · Apocalipse 17:6** · tema: escatologia
+  > Quão exatamente as crueldades exercidas pela Igreja latina contra todos aqueles a quem denominou hereges correspondem a esta descrição, o leitor não precisa ser informado.
+- **Adam Clarke · Apocalipse 17:8** · tema: escatologia
+  > A besta é o reino latino (Ἡ Λατινη βασιλεια)
+- **Adam Clarke · Apocalipse 17:8** · tema: escatologia
+  > Pela terra se entende aqui o mundo latino; portanto, o sentido é que todos os que habitam no mundo latino aderirão à religião idólatra e blasfema da Igreja latina
+- **Adam Clarke · Apocalipse 17:9** · tema: escatologia
+  > por conseguinte, não podem ser outros senão os sete Eleitorados do império alemão.
+- **Adam Clarke · Apocalipse 17:10** · tema: escatologia
+  > As sete cabeças da besta são, portanto, as seguintes: o poder real, a ditadura, o poder dos pretores, o consulado, o triunvirato, o poder imperial e o patriciado.
+- **Adam Clarke · Apocalipse 17:10** · tema: escatologia
+  > O reverendo G. Faber determinou exatamente a verdade ao denominar o patriciado carolíngio a sétima cabeça da besta.
+- **Adam Clarke · Apocalipse 17:11** · tema: escatologia
+  > A cabeça restaurada não pode ser, portanto, outra senão o estado real dos latinos, ou, em outras palavras, o reino latino (Ἡ Λατινη βασιλεια), que se seguiu ao patriciado, ou sétima cabeça do governo latino.
+- **Adam Clarke · Apocalipse 17:12** · tema: escatologia
+  > Embora o império latino exista agora, os dez chifres referem-se a dez reinos latinos ainda futuros
+- **Adam Clarke · Apocalipse 17:14** · tema: escatologia
+  > As dez potências da besta devem compor o reino secular do Anticristo, pois combatem contra o Cordeiro, que é Cristo Jesus. Isto é perfeitamente verdadeiro de todos os estados papistas
+- **Adam Clarke · Apocalipse 17:16** · tema: escatologia
+  > Estes eram exatamente dez, a saber: França, Espanha, Inglaterra, Escócia, o Império, Suécia, Dinamarca, Polônia, Hungria e Portugal.
+- **Adam Clarke · Apocalipse 17:17** · tema: escatologia
+  > e, quando chegar este tempo (que será o do segundo advento de Cristo), então o Filho de Deus matará aquele iníquo
+- **Adam Clarke · Apocalipse 17:18** · tema: escatologia
+  > A mulher, portanto, deve ser a Igreja latina
+- **Adam Clarke · Apocalipse 17:18** · tema: escatologia
+  > Daí a besta de sete cabeças e dez chifres é ao mesmo tempo a representação do antigo poder latino, do Império Romano que lhe sucedeu e do império latino que sustenta a Igreja latina.
 - **Adam Clarke · Apocalipse 18:2** · tema: escatologia
   > Alguns aplicam isto à Roma pagã; outros, à Roma papal; e outros, a Jerusalém.
 - **Adam Clarke · Apocalipse 18:8** · tema: escatologia
@@ -1519,6 +843,30 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > nem se pedirão mais em ti o vivo descante, o canto figurado, o contraponto e o fabordão, a ti que és a própria sinagoga de Satanás.
 - **Adam Clarke · Apocalipse 18:24** · tema: escatologia
   > o papismo foi expulso do trono, dos tribunais, das universidades e das igrejas deste reino favorecido.
+- **Adam Clarke · Apocalipse 19:1** · tema: paganismo
+  > uma forma de louvor que os pagãos parecem ter tomado emprestada dos judeus, como é evidente pelos seus peãs, ou hinos em honra de Apolo,
+- **Adam Clarke · Apocalipse 19:4** · tema: escatologia
+  > A verdadeira Igreja do Senhor Jesus, convertida dentre os judeus.
+- **Adam Clarke · Apocalipse 19:7** · tema: escatologia
+  > depois desta derrubada da idolatria e da superstição, e da derrota do anticristo, haverá um estado do cristianismo mais glorioso do que jamais houve antes.
+- **Adam Clarke · Apocalipse 19:8** · tema: expiação
+  > O linho fino de que aqui se fala não é a justiça de Cristo imputada aos crentes, pois é aqui chamado justiça dos santos: aquilo que a graça e o Espírito de Cristo operaram neles.
+- **Adam Clarke · Apocalipse 19:12** · tema: rabinos
+  > Isto é uma referência ao que os rabinos chamam shem hammephorash, ou tetragrama, יהוה Yhvh, ou o que chamamos Jeová.
+- **Adam Clarke · Apocalipse 19:13** · tema: tipologia
+  > A descrição é tirada de {{Isa.63.2}}, {{Isa.63.3}}, onde se descreve Judas Macabeu ou algum outro conquistador.
+- **Adam Clarke · Apocalipse 19:13** · tema: rabinos
+  > Escrito no Targum e em outros escritos judaicos מימרא דיי meimera daiya, “a palavra de Jeová”;
+- **Adam Clarke · Apocalipse 19:16** · tema: paganismo
+  > parece ter sido costume antigo entre várias nações adornar as imagens das suas divindades, príncipes, vencedores nos jogos públicos e outras pessoas eminentes com inscrições
+- **Adam Clarke · Apocalipse 19:16** · tema: rabinos
+  > Os rabinos dizem que “Deus deu aos israelitas uma espada, na qual estava inscrito o nome inefável יהוה Yehovah;
+- **Adam Clarke · Apocalipse 19:16** · tema: magia
+  > Talvez todas estas sejam destinadas a ser uma espécie de abraxas, ou divindades tutelares;
+- **Adam Clarke · Apocalipse 19:17** · tema: rabinos
+  > Isto está de acordo com uma tradição judaica, <i>Synopsis Sohar</i>, p. 114, n. 25:
+- **Adam Clarke · Apocalipse 19:20** · tema: escatologia
+  > A besta foi representada como o Império Latino; a imagem da besta, como os papas de Roma; e o falso profeta, como o clero papal.
 - **Adam Clarke · Apocalipse 2:0** · tema: escatologia
   > Considero as igrejas como reais; e que o seu estado espiritual é aqui real e literalmente indicado; e que elas não se referem ao estado da Igreja de Cristo em todas as épocas do mundo, como se tem imaginado; e que a noção daquilo que se tem chamado o estado efésio, o estado esmirniano, o estado pergameniano, o estado tiatirense etc., etc., é infundada, absurda e perigosa; e tais exposições não devem ser acolhidas por ninguém que deseje chegar a um conhecimento sóbrio e racional das Santas Escrituras.
 - **Adam Clarke · Apocalipse 2:5** · tema: perda da salvação
@@ -1537,6 +885,82 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Isto parece referir-se ao mundo pagão; e talvez se tenha em vista Constantino, o Grande, que, quando venceu Licínio, se tornou o instrumento nas mãos de Deus para destruir a idolatria em todo o Império Romano; e ela foi tão eficazmente quebrada que ficou para sempre como os fragmentos de um vaso de barro, sem utilidade em si mesmos e incapazes de jamais se reunir para algum bom propósito.
 - **Adam Clarke · Apocalipse 2:28** · tema: escatologia
   > E é certo que o Império Romano sob Constantino, o Grande, foi o emblema mais brilhante da glória dos últimos dias que já se exibiu ao mundo.
+- **Adam Clarke · Apocalipse 20:2** · tema: inspiração
+  > Quem supõe que o termo antiga serpente prova claramente aqui que a criatura que tentou os nossos primeiros pais era de fato uma cobra, que fique com a sua opinião;
+- **Adam Clarke · Apocalipse 20:2** · tema: escatologia
+  > Mas não é provável que o número mil anos deva ser tomado aqui literalmente, e ano simbólica e figuradamente em todo o resto do livro.
+- **Adam Clarke · Apocalipse 20:2** · tema: escatologia
+  > No entanto, não há dúvida de que a terra está num estado de progressivo melhoramento moral,
+- **Adam Clarke · Apocalipse 20:4** · tema: escatologia
+  > O cristianismo estabelecido na terra, sendo cristãos todos os reis e governantes.
+- **Adam Clarke · Apocalipse 20:4** · tema: escatologia
+  > Estou convencido de que este período não deve ser tomado literalmente.
+- **Adam Clarke · Apocalipse 20:4** · tema: rabinos
+  > Quanto ao termo mil anos, é um número místico entre os judeus.
+- **Adam Clarke · Apocalipse 20:4** · tema: filosofia
+  > Há algo semelhante a isto na <i>República</i> de Platão, liv. x, p. 322, ed. Bip.,
+- **Adam Clarke · Apocalipse 20:4** · tema: paganismo
+  > Assim Virgílio, falando do castigo dos ímpios nas regiões infernais, diz:
+- **Adam Clarke · Apocalipse 20:5** · tema: escatologia
+  > mas isto também é muito duvidoso.
+- **Adam Clarke · Apocalipse 20:6** · tema: rabinos
+  > Este é também um modo rabínico de falar.
+- **Adam Clarke · Apocalipse 20:7** · tema: escatologia
+  > Estas só podem ser representações simbólicas, inteiramente incapazes do sentido que geralmente se lhes atribui.
+- **Adam Clarke · Apocalipse 20:8** · tema: rabinos
+  > Isto parece tirado quase literalmente do Targum de Jerusalém e do de Jônatas ben Uziel sobre {{Num.11.26}}.
+- **Adam Clarke · Apocalipse 20:8** · tema: inspiração
+  > Este relato parece ter sido copiado muito evidentemente por São João;
+- **Adam Clarke · Apocalipse 20:12** · tema: rabinos
+  > “Rab. Jehuda disse: Todas as ações dos homens, sejam boas ou más, estão escritas num livro, e de todas darão conta.”
+- **Adam Clarke · Apocalipse 20:15** · tema: perda da salvação
+  > ou que tinham perdido os seus direitos e privilégios pelo pecado e morrido nesse estado, foram lançados no lago de fogo.
+- **Adam Clarke · Apocalipse 20:15** · tema: perda da salvação
+  > Leitor, cuida que o teu nome esteja escrito no registro sagrado; e, se estiver escrito, cuida que nunca seja apagado.
+- **Adam Clarke · Apocalipse 21:1** · tema: rabinos
+  > Os antigos judeus criam que Deus renovaria os céus e a terra ao fim de sete mil anos.
+- **Adam Clarke · Apocalipse 21:2** · tema: inspiração
+  > se foi o evangelista e apóstolo, ou João, o presbítero de Éfeso, é coisa de que há muito se duvida na Igreja.
+- **Adam Clarke · Apocalipse 21:2** · tema: escatologia
+  > Isto sem dúvida significa a Igreja cristã num estado de grande prosperidade e pureza; mas alguns pensam que se trata da bem-aventurança eterna.
+- **Adam Clarke · Apocalipse 21:2** · tema: rabinos
+  > É uma máxima dos antigos judeus que tanto o tabernáculo, como o templo, como a própria Jerusalém desceram do céu.
+- **Adam Clarke · Apocalipse 21:6** · tema: rabinos
+  > Os rabinos consideram a fonte do mundo vindouro como uma das bênçãos particulares do estado futuro.
+- **Adam Clarke · Apocalipse 21:8** · tema: perda da salvação
+  > ou, tendo-a recebido, caíram em tempos de perseguição, não querendo arriscar a vida.
+- **Adam Clarke · Apocalipse 21:11** · tema: ciencia
+  > Nada é tão amigo dos olhos como o azul ou o verde; todas as outras cores cansam e, se muito intensas, ferem os olhos.
+- **Adam Clarke · Apocalipse 21:12** · tema: rabinos
+  > Na <i>Synopsis Sohar</i>, p. 115, n. 27, diz-se:
+- **Adam Clarke · Apocalipse 21:18** · tema: escatologia
+  > sem considerar que nada desta descrição jamais teve a intenção de ser entendido literalmente, e que ouro e joias não podem ter lugar no mundo espiritual e eterno.
+- **Adam Clarke · Apocalipse 21:18** · tema: rabinos
+  > Os antigos judeus ensinam que “quando Jerusalém e o templo forem edificados, serão todos de pedras preciosas, pérolas e safira, e de toda espécie de joias”.
+- **Adam Clarke · Apocalipse 21:21** · tema: rabinos
+  > Mas São João pode referir-se a algumas narrativas deste tipo entre os seus compatriotas, que falam muito de pérolas extremamente prodigiosas.
+- **Adam Clarke · Apocalipse 21:23** · tema: rabinos
+  > Esta é também uma das tradições dos antigos judeus:
+- **Adam Clarke · Apocalipse 21:25** · tema: escatologia
+  > A Igreja cristã estará sempre aberta para receber pecadores de todas as espécies, graus e nações.
+- **Adam Clarke · Apocalipse 21:27** · tema: perda da salvação
+  > Os membros reconhecidos e perseverantes da verdadeira Igreja de Cristo entrarão no céu,
+- **Adam Clarke · Apocalipse 21:27** · tema: batismo
+  > Todos os cristãos estão obrigados pelo seu batismo a renunciar ao diabo e a todas as suas obras,
+- **Adam Clarke · Apocalipse 22:6** · tema: escatologia
+  > e isto é um forte apoio ao esquema de Wetstein e dos que sustentam que as profecias deste livro se referiam todas àqueles tempos em que o apóstolo viveu e às perturbações que então ocorreram, não só entre os judeus, mas também no Império Romano.
+- **Adam Clarke · Apocalipse 22:10** · tema: escatologia
+  > Não as guardes para as gerações futuras; elas dizem respeito aos tempos presentes; devem acontecer em breve, porque o tempo está próximo. Ver acima, {{Rev.22.6}}. O que dizia respeito aos judeus estava certamente próximo.
+- **Adam Clarke · Apocalipse 22:15** · tema: rabinos
+  > Todos os que são incircuncisos de coração. Os judeus chamam cães a todos os incircuncisos. “Quem é cão? Resposta: Aquele que não é circuncidado.” <i>Pirkey Elieser</i>, cap. 29.
+- **Adam Clarke · Apocalipse 22:17** · tema: obra do Espírito Santo
+  > Todos os profetas e todos os apóstolos; a Igreja de Deus sob o Antigo Testamento e a Igreja de Cristo sob o Novo.
+- **Adam Clarke · Apocalipse 22:17** · tema: predestinação
+  > Nenhuma alma é excluída: Jesus morreu por todo homem; todo homem pode ser salvo;
+- **Adam Clarke · Apocalipse 22:19** · tema: escatologia
+  > Confesso que esta advertência exerce a sua poderosa influência sobre a minha mente e me impediu de me entregar às minhas próprias conjecturas sobre o seu significado, ou de adotar as conjecturas de outros.
+- **Adam Clarke · Apocalipse 22:21** · tema: escatologia
+  > Penso que o livro foi escrito antes da destruição de Jerusalém, e não em 95 ou 96, a data que sigo na margem; data que dou não como minha própria opinião, mas como a opinião de outros.
 - **Adam Clarke · Apocalipse 3:2** · tema: obra do Espírito Santo
   > As convicções e os bons desejos, com qualquer medida de temor de Deus e de consciência sensível, que, embora ainda subsistam, estão para perecer, porque o Espírito Santo, que é o seu autor, sendo repetidamente entristecido, está para se retirar definitivamente.
 - **Adam Clarke · Apocalipse 3:9** · tema: ofensivo
@@ -1605,4 +1029,182 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > A Igreja que então restava era a Igreja latina ou ocidental, que de modo algum foi corrigida pelos juízos que caíram sobre a Igreja oriental, mas continuou a sua insensata adoração de anjos, santos, relíquias, etc., e assim faz até o dia de hoje.
 - **Adam Clarke · Apocalipse 9:21** · tema: ofensivo
   > Os que aplicam também isto à Igreja romana entendem por isso os vários truques, artifícios de mão ou prestidigitações com que enganam o povo comum, fazendo sangrar imagens de Cristo, e os vários pretensos milagres operados nos túmulos, etc., de pretensos santos, poços santos e coisas semelhantes.
+- **Jamieson, Fausset e Brown · Apocalipse 1:1** · tema: escatologia
+  > Não uma história detalhada do futuro, mas uma representação das grandes épocas e das principais potências no desenvolvimento do reino de Deus em relação ao mundo.
+- **Jamieson, Fausset e Brown · Apocalipse 1:1** · tema: escatologia
+  > Mas o Apocalipse de João preenche o período intermediário e descreve o milênio e o estado final, para além do Anticristo.
+- **Jamieson, Fausset e Brown · Apocalipse 1:1** · tema: escatologia
+  > Embora estejam incluídos pelo menos “mil anos” ({{Rev.20.1-15}}), declara-se que o tempo está próximo.
+- **Jamieson, Fausset e Brown · Apocalipse 1:5** · tema: patristica
+  > “Ele foi a fiel testemunha, porque tudo o que ouviu do Pai fielmente deu a conhecer aos seus discípulos.
+- **Jamieson, Fausset e Brown · Apocalipse 1:5** · tema: escatologia
+  > ou ministrar futuramente como dispensadores de bênção às nações súditas no reino milenar, ou ministrar diante de Deus no céu.
+- **Jamieson, Fausset e Brown · Apocalipse 1:6** · tema: escatologia
+  > Partilharão o seu trono de Rei-Sacerdote no reino milenar.
+- **Jamieson, Fausset e Brown · Apocalipse 1:7** · tema: escatologia
+  > Primeiramente, na sua vinda pré-milenar, os judeus, que “olharão para aquele a quem traspassaram”, e chorarão em arrependimento, e dirão: “Bendito o que vem em nome do Senhor.”
+- **Jamieson, Fausset e Brown · Apocalipse 1:7** · tema: tipologia
+  > e a água e o sangue do seu lado foram o antítipo das águas levíticas de purificação e das ofertas de sangue.
+- **Jamieson, Fausset e Brown · Apocalipse 1:7** · tema: escatologia
+  > e especialmente, na sua vinda pré-milenar, a confederação anticristã
+- **Jamieson, Fausset e Brown · Apocalipse 1:9** · tema: patristica
+  > “Continuidade perseverante e resistente” ({{Act.14.22}}); “a rainha das graças (virtudes)” [CRISÓSTOMO].
+- **Jamieson, Fausset e Brown · Apocalipse 1:10** · tema: obra do Espírito Santo
+  > Num estado de êxtase; estando o mundo exterior excluído, e a vida interior e mais elevada, ou espírito, tomada plenamente em posse pelo Espírito de Deus, de modo que se estabelece uma conexão imediata com o mundo invisível.
+- **Jamieson, Fausset e Brown · Apocalipse 1:10** · tema: patristica
+  > Embora detido à força, longe da comunhão da Igreja com os irmãos no santuário no dia do Senhor, a comemoração semanal da ressurreição, João mantinha comunhão espiritual com eles.
+- **Jamieson, Fausset e Brown · Apocalipse 1:11** · tema: escatologia
+  > No esquema histórico de interpretação, que parece fantasioso, Éfeso (que significa “a amada” ou “a desejada” [STIER]) representa o período declinante da era apostólica.
+- **Jamieson, Fausset e Brown · Apocalipse 1:11** · tema: ofensivo
+  > Tiatira (“incansável quanto aos sacrifícios”), a Igreja papal na primeira metade da Idade Média; como “Jezabel”, zelosa do seu assim chamado sacrifício da missa e matando os profetas e testemunhas de Deus.
+- **Jamieson, Fausset e Brown · Apocalipse 1:12** · tema: religioes
+  > “De ouro” simboliza ao mesmo tempo a maior preciosidade e sacralidade; de modo que no Zend-Avesta “de ouro” é sinônimo de celestial ou divino [TRENCH].
+- **Jamieson, Fausset e Brown · Apocalipse 1:13** · tema: tipologia
+  > A túnica e o cinto de Arão eram “para glória e ornamento”, e combinavam as insígnias da realeza e do sacerdócio, características do sacerdócio antitípico de Cristo, “segundo a ordem de Melquisedeque”.
+- **Jamieson, Fausset e Brown · Apocalipse 1:13** · tema: tipologia
+  > O cinto do sumo sacerdote era apenas entretecido de ouro, mas o de Cristo é todo de ouro; o antítipo excede o tipo.
+- **Jamieson, Fausset e Brown · Apocalipse 1:16** · tema: patristica
+  > TERTULIANO [<i>Epistle against Judaizers</i> (Contra os Judeus)] entende-os como o Antigo e o Novo Testamento. RICARDO DE SÃO VÍTOR: “o Antigo Testamento cortando externamente os nossos pecados carnais; o Novo Testamento, internamente, os nossos pecados espirituais”.
+- **Jamieson, Fausset e Brown · Apocalipse 1:17** · tema: patristica
+  > “o Primeiro pela criação, o Último pela retribuição: o Primeiro, porque antes de mim nenhum Deus se formou; o Último, porque depois de mim não haverá outro: o Primeiro, porque de mim são todas as coisas; o Último, porque a mim todas as coisas retornam” [RICARDO DE SÃO VÍTOR].
+- **Jamieson, Fausset e Brown · Apocalipse 1:18** · tema: patristica
+  > “A ele pertence o ser absoluto, em contraste com o ser relativo da criatura; outros podem participar dela, mas só ele possui a imortalidade: sendo imortal em essência, e não por mera participação” [TEODORETO, em TRENCH].
+- **Jamieson, Fausset e Brown · Apocalipse 11:1** · tema: patristica
+  > Assim pensam VITORINO, TOMÁS DE AQUINO e VITRINGA.
+- **Jamieson, Fausset e Brown · Apocalipse 11:1** · tema: escatologia
+  > O Israel literal em Jerusalém, e com o templo restaurado
+- **Jamieson, Fausset e Brown · Apocalipse 11:1** · tema: predestinação
+  > a completude definida (sem faltar nenhum) dos números das eleições israelita e gentílica
+- **Jamieson, Fausset e Brown · Apocalipse 11:1** · tema: escatologia
+  > Ele será reconstruído quando os judeus voltarem à sua terra. Ali o Anticristo apresentará as suas pretensões blasfemas.
+- **Jamieson, Fausset e Brown · Apocalipse 11:2** · tema: escatologia
+  > podemos ou adotar a teoria do dia-ano de 1260 anos
+- **Jamieson, Fausset e Brown · Apocalipse 11:2** · tema: ofensivo
+  > Os longos anos de desgoverno papal podem ser seguidos pelo curto tempo do homem do pecado, que concentrará em si toda a apostasia, perseguição e maldade dos diversos anticristos precursores — Antíoco, Maomé, o papismo —, pouco antes do advento de Cristo.
+- **Jamieson, Fausset e Brown · Apocalipse 11:3** · tema: escatologia
+  > Assim, na apostasia final, Deus levantará duas testemunhas inspiradas para ministrar ânimo ao remanescente aflito, embora selado.
+- **Jamieson, Fausset e Brown · Apocalipse 11:3** · tema: escatologia
+  > Moisés e Elias apareceram com Cristo na transfiguração, que prefigurava o seu futuro reino milenar.
+- **Jamieson, Fausset e Brown · Apocalipse 11:3** · tema: patristica
+  > Muitos da Igreja primitiva pensavam que as duas testemunhas fossem Enoque e Elias.
+- **Jamieson, Fausset e Brown · Apocalipse 11:4** · tema: patristica
+  > assim PRIMÁSIO [X, p. 314]: as duas testemunhas pregam vestidas de saco, o que assinala o tratamento ignominioso que a palavra, como o próprio Cristo, recebe do mundo.
+- **Jamieson, Fausset e Brown · Apocalipse 11:8** · tema: escatologia
+  > Alguém da dinastia napoleônica poderá obter esse ponto de apoio, e até ser considerado o Messias pelos judeus, por restaurá-los à sua própria terra; e assim poderá vir a ser o último Anticristo.
+- **Jamieson, Fausset e Brown · Apocalipse 11:8** · tema: patristica
+  > EUSÉBIO menciona que o local da crucificação de Cristo foi incluído dentro da cidade por Constantino
+- **Jamieson, Fausset e Brown · Apocalipse 11:8** · tema: escatologia
+  > donde se segue que Jerusalém será a última capital da apostasia mundial
+- **Jamieson, Fausset e Brown · Apocalipse 11:8** · tema: ofensivo
+  > Tudo isso é verdade a respeito de Roma.
+- **Jamieson, Fausset e Brown · Apocalipse 11:10** · tema: escatologia
+  > e, se se admitir que esta profecia tem outros cumprimentos além do final e literal sob o último Anticristo, este pode razoavelmente ser considerado um deles.
+- **Jamieson, Fausset e Brown · Apocalipse 11:11** · tema: escatologia
+  > A passagem aqui, como lá, está estreitamente ligada à restauração de Israel como nação para a vida política e religiosa.
+- **Jamieson, Fausset e Brown · Apocalipse 11:12** · tema: escatologia
+  > assim também na sua ascensão está a trasladação e transfiguração dos selados de Israel ({{Rev.7.1-8}}) e dos eleitos de todas as nações, arrebatados para fora do alcance do inimigo anticristão.
+- **Jamieson, Fausset e Brown · Apocalipse 11:12** · tema: escatologia
+  > A Igreja, arrebatada para encontrar o Senhor nos ares e transfigurada no corpo, é justificada pelo seu Senhor diante do mundo
+- **Jamieson, Fausset e Brown · Apocalipse 11:13** · tema: escatologia
+  > Os nove décimos restantes, uma vez purificados, tornam-se o centro do reino terreno de Cristo.
+- **Jamieson, Fausset e Brown · Apocalipse 11:13** · tema: ofensivo
+  > ELLIOTT interpreta sete quiliadas, ou províncias, isto é, as sete Províncias Unidas holandesas perdidas para o papado
+- **Jamieson, Fausset e Brown · Apocalipse 11:13** · tema: escatologia
+  > Estes, arrependendo-se ({{Zec.12.10-14}}; {{Zec.13.1}}), tornam-se, na carne, súditos leais de Cristo, que reina sobre a terra com os seus santos transfigurados.
+- **Jamieson, Fausset e Brown · Apocalipse 11:15** · tema: escatologia
+  > É o estabelecimento visível da soberania do Céu sobre a terra
+- **Jamieson, Fausset e Brown · Apocalipse 11:15** · tema: escatologia
+  > Israel será o mediador sacerdotal de bênçãos para todo o mundo, desfrutando-as primeiro.
+- **Jamieson, Fausset e Brown · Apocalipse 11:15** · tema: escatologia
+  > Aqui começa o reino milenar
+- **Jamieson, Fausset e Brown · Apocalipse 11:19** · tema: escatologia
+  > Assim se vê que os sete selos, as sete trombetas e as sete taças não são consecutivos, mas paralelos, e terminam na mesma consumação.
+- **Jamieson, Fausset e Brown · Apocalipse 13:1** · tema: escatologia
+  > As sete cabeças são as sete monarquias mundiais: Egito, Assíria, Babilônia, Pérsia, Grécia, Roma e o império germânico, sob o último dos quais vivemos [AUBERLEN], e que passou por algum tempo a Napoleão, depois que Francisco, imperador da Alemanha e rei de Roma, renunciou ao título em 1806.
+- **Jamieson, Fausset e Brown · Apocalipse 13:1** · tema: escatologia
+  > Nesta visão, um Napoleão será o Anticristo, restaurando os judeus na Palestina e sendo de início aceito por eles como o seu Messias, e depois oprimindo-os terrivelmente.
+- **Jamieson, Fausset e Brown · Apocalipse 13:3** · tema: escatologia
+  > Parece-me que se tem em vista mais de uma ferida: por exemplo, a de sob Constantino (quando o culto pagão à imagem do imperador cedeu lugar ao cristianismo), seguida da cura, quando o culto das imagens e os outros erros papais foram introduzidos na Igreja;
+- **Jamieson, Fausset e Brown · Apocalipse 13:4** · tema: apocrifos
+  > A própria linguagem reservada a Deus, {{Exo.15.11}} (de onde, no hebraico, os Macabeus tiraram o seu nome; os adversários do Anticristo do Antigo Testamento, Antíoco);
+- **Jamieson, Fausset e Brown · Apocalipse 13:8** · tema: predestinação/eleição
+  > Escrito desde a fundação do mundo no livro da vida do Cordeiro que foi morto”. Assim em {{Rev.17.8}}. Os eleitos.
+- **Jamieson, Fausset e Brown · Apocalipse 13:8** · tema: tipologia
+  > “Toda a virtude que havia nos sacrifícios operava somente por meio da morte do Messias. Assim como ele era ‘o Cordeiro morto desde a fundação do mundo’, assim todas as expiações jamais feitas só foram eficazes pelo seu sangue”
+- **Jamieson, Fausset e Brown · Apocalipse 13:10** · tema: predestinação/eleição
+  > Como antigamente, assim agora, os que hão de ser perseguidos pela besta de várias maneiras têm as suas provações designadas a cada um pelo conselho fixo de Deus.
+- **Jamieson, Fausset e Brown · Apocalipse 13:11** · tema: escatologia
+  > “O poder sacerdotal perseguidor, pagão e cristão; o sacerdócio pagão, fazendo uma imagem dos imperadores, que obrigava os cristãos a adorar, e operando prodígios por magia e presságios; o sacerdócio romanista, herdeiro dos ritos, das imagens e das superstições pagãs, semelhante a cordeiro nas profissões cristãs, semelhante a dragão nas palavras e nos atos”
+- **Jamieson, Fausset e Brown · Apocalipse 13:11** · tema: escatologia
+  > A pretensão do papado ao duplo poder, secular e espiritual, é uma amostra e um tipo da besta dupla, a que sobe do mar e a que sobe da terra, ou do abismo.
+- **Jamieson, Fausset e Brown · Apocalipse 13:11** · tema: patristica
+  > PRIMÁSIO DE ADRUMETO, no século VI, diz: “Ele finge ser cordeiro para atacar o Cordeiro — o corpo de Cristo”.
+- **Jamieson, Fausset e Brown · Apocalipse 13:12** · tema: escatologia
+  > “A não existência da besta abrange todo o período cristão germânico. A cura da ferida e a volta da besta estão representadas [quanto à sua manifestação anticristã final, embora incluindo também, entretanto, a sua cura e volta sob o papismo, que é paganismo batizado] naquele princípio que, desde 1789, se tem manifestado em explosões bestiais” [AUBERLEN].
+- **Jamieson, Fausset e Brown · Apocalipse 13:12** · tema: escatologia
+  > A Igreja do Antigo Testamento esteve sob o poder da besta, o poder mundial pagão; a Igreja da Idade Média, sob o da meretriz; nos tempos modernos predomina o falso profeta.
+- **Jamieson, Fausset e Brown · Apocalipse 13:13** · tema: magia
+  > Não meros truques, mas milagres de natureza demoníaca, e com auxílio de demônios, como os dos magos egípcios, serão realizados, os mais próprios para enganar;
+- **Jamieson, Fausset e Brown · Apocalipse 13:15** · tema: escatologia
+  > A dinastia napoleônica revivida poderá, em algum representante, realizar o projeto, tornando-se a besta apoiada pelo falso profeta
+- **Jamieson, Fausset e Brown · Apocalipse 13:15** · tema: patristica
+  > JERÔNIMO, sobre Daniel 7, diz que o Anticristo será “um da raça humana em quem todo o Satanás habitará corporalmente”.
+- **Jamieson, Fausset e Brown · Apocalipse 13:15** · tema: ofensivo
+  > As imagens falantes e os quadros piscantes da Virgem Maria e dos santos, de Roma, são um penhor dos futuros milagres demoníacos do falso profeta
+- **Jamieson, Fausset e Brown · Apocalipse 13:16** · tema: apocrifos
+  > Literalmente, “que lhes dessem um sinal”; uma marca como a que os senhores imprimem nos seus escravos, e os monarcas nos seus súditos. Os soldados voluntariamente picavam nos braços as marcas do general sob o qual serviam. Os devotos dos ídolos marcavam-se a ferro com a cifra ou o símbolo do ídolo. Assim Antíoco Epifânio marcou os judeus com a folha de hera, o símbolo de Baco (2 Macabeus 6:7; 3 Macabeus 2:29).
+- **Jamieson, Fausset e Brown · Apocalipse 13:16** · tema: patristica
+  > “Na testa, por meio da profissão; na mão, quanto à obra e ao serviço” [AGOSTINHO].
+- **Jamieson, Fausset e Brown · Apocalipse 13:17** · tema: escatologia
+  > Assim o sinal da cruz no papismo. O interdito do papa muitas vezes excluiu o excomungado do convívio social e comercial.
+- **Jamieson, Fausset e Brown · Apocalipse 13:18** · tema: patristica
+  > IRENEU, no século II, discípulo de POLICARPO, discípulo de João, explicou este número como contido nas letras gregas de Lateinos
+- **Jamieson, Fausset e Brown · Apocalipse 13:18** · tema: escatologia
+  > O último Anticristo pode ter estreita ligação com Roma, e assim o nome Lateinos (666) pode aplicar-se a ele.
+- **Jamieson, Fausset e Brown · Apocalipse 13:18** · tema: escatologia
+  > A Roma papal substituiu, de modo semelhante, o estandarte da Cruz pelo estandarte das Chaves; assim na moeda papal
+- **Jamieson, Fausset e Brown · Apocalipse 6:1** · tema: escatologia
+  > A abertura dos quatro primeiros selos é seguida de juízos preparatórios para a sua vinda.
+- **Jamieson, Fausset e Brown · Apocalipse 6:2** · tema: escatologia
+  > Evidentemente Cristo, seja em pessoa, seja por meio do seu anjo, como preparação para a sua segunda vinda, como se vê em {{Rev.19.11-12}}.
+- **Jamieson, Fausset e Brown · Apocalipse 6:8** · tema: escatologia
+  > As calamidades indicadas não se restringem a um único tempo, mas se estendem por todo o período da história da Igreja até a vinda de Cristo, antes de cujo último, grande e terrível dia do Senhor chegarão ao seu maior agravamento.
+- **Jamieson, Fausset e Brown · Apocalipse 6:9** · tema: tipologia
+  > O altar no céu, antítipo do altar do sacrifício, é Cristo crucificado.
+- **Jamieson, Fausset e Brown · Apocalipse 6:9** · tema: apocrifos
+  > Compare a linguagem de 2 Macabeus 7:36, como indicativa da opinião judaica sobre o assunto: “Os nossos irmãos, que agora sofreram uma breve dor, estão mortos debaixo (grego) da aliança de vida eterna de Deus”.
+- **Jamieson, Fausset e Brown · Apocalipse 6:10** · tema: escatologia
+  > A glória, mesmo dos que estão no Paraíso, só será completa quando os inimigos de Cristo e da Igreja forem lançados fora e a terra se tornar o reino de Cristo, na sua vinda para ressuscitar os santos que dormem.
+- **Jamieson, Fausset e Brown · Apocalipse 6:11** · tema: rabinos
+  > MAIMÔNIDES diz que os judeus costumavam vestir de branco os sacerdotes, quando aprovados; assim, o sentido é que eles são admitidos entre os bem-aventurados, que, como sacerdotes imaculados, ministram a Deus e ao Cordeiro.
+- **Jamieson, Fausset e Brown · Apocalipse 6:11** · tema: escatologia
+  > BENGEL, de modo fantasioso, fez um “tempo” (em grego, “chronos”, a palavra aqui usada) equivaler a mil cento e onze anos e um nono, e uma “época” ({{Rev.12.12}}, {{Rev.12.14}}, em grego “kairos”) a um quinto de um “tempo”, isto é, duzentos e vinte e dois anos e dois nonos.
+- **Jamieson, Fausset e Brown · Apocalipse 6:11** · tema: predestinacao
+  > O número dos eleitos está definitivamente fixado: talvez para preencher o dos anjos caídos.
+- **Jamieson, Fausset e Brown · Apocalipse 6:12** · tema: escatologia
+  > imagens que descrevem os prodígios da vinda imediata do dia do Senhor; mas não a vinda propriamente dita, até que os eleitos sejam selados e os juízos invocados pelos mártires desçam sobre a terra, o mar e as árvores ({{Rev.7.1-3}}).
+- **Jamieson, Fausset e Brown · Apocalipse 6:13** · tema: ciencia
+  > e, no entanto, enquanto assim se adapta aos homens comuns, deixa cair indícios que mostram que antecipa as descobertas da ciência moderna.
+- **Jamieson, Fausset e Brown · Apocalipse 6:14** · tema: ciencia
+  > Esta ruptura total será a precursora da nova terra, assim como as convulsões pré-adâmicas a prepararam para os seus atuais ocupantes.
+- **Jamieson, Fausset e Brown · Apocalipse 6:17** · tema: escatologia
+  > {{Mat.24.6-29}} forma claramente um paralelismo perfeito com os seis selos, não só nos acontecimentos, mas também na ordem em que ocorrem
+- **Jamieson, Fausset e Brown · Apocalipse 6:17** · tema: escatologia
+  > Mas, antes que ele de fato desfira o golpe em pessoa, “os eleitos” precisam ser “recolhidos” para fora.
+- **Jamieson, Fausset e Brown · Apocalipse 7:1** · tema: escatologia
+  > aqui, onde os nomes das tribos são especificados um a um, esses nomes não podem ter senão o sentido literal. O segundo advento será o tempo da restauração do reino a Israel, quando os tempos dos gentios se tiverem cumprido e os judeus finalmente disserem: “Bendito o que vem em nome do Senhor”.
+- **Jamieson, Fausset e Brown · Apocalipse 7:3** · tema: escatologia
+  > Israel, às vésperas da vinda do Senhor, será encontrado reconstituído como nação; pois as suas tribos são distintamente especificadas (José, porém, sendo posto no lugar de Dã; seja porque o Anticristo há de vir de Dã, seja porque Dã há de ser o instrumento especial do Anticristo [ARETAS, século X]
+- **Jamieson, Fausset e Brown · Apocalipse 7:3** · tema: escatologia
+  > Antes dos juízos do Senhor sobre o Anticristo e os seus exércitos, estes destruirão dois terços da nação, escapando um terço, que, pela operação do Espírito por meio da aflição, se converterá ao Senhor; esse remanescente formará na terra o núcleo da nação israelita, que desde então há de estar à frente das nações milenares do mundo.
+- **Jamieson, Fausset e Brown · Apocalipse 7:3** · tema: escatologia
+  > {{Mat.24.34}}: “esta geração (a nação judaica) não passará sem que todas estas coisas se cumpram”
+- **Jamieson, Fausset e Brown · Apocalipse 7:5** · tema: rabinos
+  > Muito antes, dizem os hebreus [GRÓCIO], ficara reduzida à única família de Husim, que pereceu depois nas guerras antes do tempo de Esdras.
+- **Jamieson, Fausset e Brown · Apocalipse 7:5** · tema: escatologia
+  > Ambos estão no céu, mas reinando sobre a terra, como ministros de bênção aos seus habitantes; enquanto na terra o mundo das nações é acrescentado ao reino de Israel.
+- **Jamieson, Fausset e Brown · Apocalipse 7:9** · tema: escatologia
+  > Compare {{Zec.14.16}}, de onde se depreende que a festa terrena dos tabernáculos será renovada, em comemoração da preservação de Israel na sua longa peregrinação, semelhante à do deserto, entre as nações, das quais será então libertado
+- **Jamieson, Fausset e Brown · Apocalipse 7:14** · tema: escatologia
+  > Ali, porém, o seu número aguardava ser completado, mas aqui está completo, e eles são vistos retirados da terra antes dos juízos sobre a apostasia anticristã
 
