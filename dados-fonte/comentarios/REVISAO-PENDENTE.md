@@ -68,6 +68,8 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > (3.) significa que ele foi literalmente castigado pelos nossos pecados.
 - **Albert Barnes · Tiago 1:18** · tema: predestinação
   > Quando se diz, porém, que ele fez isto pela sua simples vontade, não se deve inferir que não houvesse razão para que fosse feito, ou que o exercício da sua vontade fosse arbitrário, mas somente que a sua vontade decidiu a questão, e que essa é a causa da nossa conversão.
+- **Albert Barnes · 1 Pedro 1:18** · tema: expiação
+  > Foi aquilo que Deus houve por bem aceitar em lugar do castigo do pecador, por servir aos mesmos grandes fins na sua administração.
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
 - **Adam Clarke · Mateus 26:38** · tema: cristologia
@@ -138,6 +140,8 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Mas, neste sentido, Cristo não pode ser chamado fiador, pelas razões dadas acima; pois ele não presta a obediência ou a fé em favor de homem algum.
 - **Adam Clarke · Tiago 5:14** · tema: dons
   > E aqui estou convencido de que não tem outro sentido senão o de meio natural de restaurar a saúde; e de que São Tiago deseja que usem os meios naturais enquanto esperam de Deus uma bênção especial.
+- **Adam Clarke · 1 Pedro 2:24** · tema: expiação
+  > Dizer que lhe foram imputados como se fossem seus, e que o Pai o contemplava como enegrecido pelo pecado imputado, é monstruoso, se não blasfemo.
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
 - **Jamieson, Fausset e Brown · 1 Coríntios 15:3** · tema: expiação
@@ -149,54 +153,46 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · 1 Pedro 2:4** · tema: tipologia
-  > A referência é a Cristo como o fundamento sobre o qual a igreja é levantada.
-- **Albert Barnes · 1 Pedro 2:5** · tema: ceia
-  > É errado, porque essa doutrina é inteiramente contrária ao Novo Testamento e derrogatória da única oblação perfeita que foi feita uma vez pelos pecados do mundo, e porque confere a uma classe de homens um grau de importância e de poder a que não têm direito e que está tão sujeito a abuso.
-- **Albert Barnes · 1 Pedro 2:8** · tema: predestinação
-  > O sentido justo, portanto, e do qual não podemos escapar, é que isto não aconteceu por acaso ou acidente, mas que houve uma disposição, designação ou plano divino da parte de Deus com referência a esse resultado, e que o resultado foi conforme a isso.
-- **Albert Barnes · 1 Pedro 2:8** · tema: predestinação
-  > (6) pode-se dizer neste sentido, e nesta conexão, que os que o rejeitariam foram destinados a este tropeço e queda.
-- **Albert Barnes · 1 Pedro 2:9** · tema: Israel
-  > Os hebreus eram considerados uma nação consagrada a Deus; e agora que tinham sido lançados fora ou rejeitados por causa da sua desobediência, a mesma linguagem foi aplicada com propriedade ao povo que Deus havia escolhido em lugar deles: a igreja cristã.
-- **Albert Barnes · 1 Pedro 2:24** · tema: expiação
-  > Eles não podem ser literalmente transferidos para outro; e tudo o que se pode querer dizer é que ele tomou sobre si as consequências e sofreu como se tivesse cometido ele mesmo as transgressões.
-- **Albert Barnes · 1 Pedro 2:24** · tema: expiação
-  > Pela fé vemos as contusões nele infligidas, as manchas roxas feitas pelas pancadas; lembramo-nos de que foram por causa dos nossos pecados, e não dos dele; e o efeito em nos reconduzir é o mesmo que se tivessem sido infligidas a nós.
-- **Albert Barnes · 1 Pedro 4:5** · tema: inspiração
-  > O sentido não é que ele estivesse para fazê-lo, ou que o dia do juízo estivesse próximo — seja o que for que o apóstolo possa ter suposto verdadeiro sobre esse ponto —, mas que ele estava preparado para isso;
-- **Albert Barnes · 1 Pedro 4:6** · tema: escatologia
-  > Parece-me que a interpretação mais natural e óbvia é referi-lo aos que então estavam mortos, a quem o evangelho fora pregado quando vivos e que se tinham tornado verdadeiros cristãos.
-- **Albert Barnes · 1 Pedro 4:7** · tema: escatologia
-  > É possível que este último sentido tenha acabado por predominar, e que Pedro o tenha usado nesse sentido sem se referir ao outro.
-- **Albert Barnes · 1 Pedro 4:7** · tema: inspiração
-  > mostra que não se pode demonstrar que Pedro não a usou no mesmo sentido e, consequentemente, que não se pode provar que ele pretendeu ensinar que o fim do mundo ocorreria logo.
-- **Albert Barnes · 1 Pedro 4:7** · tema: escatologia
-  > Ele encerra o nosso tempo de prova. Fixa o nosso caráter. Sela o nosso destino.
-- **Albert Barnes · 1 Pedro 4:10** · tema: dons
-  > Aqui parece referir-se a toda espécie de dotação pela qual podemos fazer bem aos outros; especialmente a toda espécie de habilitação proporcionada pela religião pela qual podemos ajudar os outros.
-- **Albert Barnes · 1 Pedro 4:10** · tema: dons
-  > Todas essas coisas devem ser consideradas como dons dele; todas devem ser empregadas em fazer o bem aos outros, conforme tivermos oportunidade.
-- **Albert Barnes · 1 Pedro 4:11** · tema: dons
-  > Como pregador, referindo-se aqui particularmente ao ofício do ministério.
-- **Albert Barnes · 1 Pedro 4:13** · tema: escatologia
-  > Todo homem bom terá alegria quando, imediatamente ao morrer, for recebido na presença do seu Salvador; mas a sua alegria só será completa quando, na presença dos mundos reunidos, ouvir a sentença que o confirmará na felicidade para sempre.
-- **Albert Barnes · 1 Pedro 4:14** · tema: obra do Espírito Santo
-  > As suas perseguições se tornam a razão de uma efusão muito mais copiosa do Espírito sobre as suas almas.
-- **Albert Barnes · 1 Pedro 4:17** · tema: escatologia
-  > Mas a linguagem aqui usada pelo apóstolo não denota literalmente o templo, nem os judeus, mas os que no seu tempo eram considerados o povo de Deus — os cristãos —, a igreja.
-- **Albert Barnes · 1 Pedro 4:18** · tema: obra do Espírito Santo
-  > Havia um só agente que podia vencer essas coisas e induzir alguém da raça a abraçar o evangelho — o Espírito Santo.
-- **Albert Barnes · 1 Pedro 4:18** · tema: perda da salvação
-  > Muitas vezes parece inteiramente duvidoso se os que foram convertidos serão guardados para a vida eterna.
-- **Albert Barnes · 1 Pedro 4:18** · tema: perda da salvação
-  > São salvos quando pareciam quase prontos a ceder em tudo.
-- **Albert Barnes · 1 Pedro 4:18** · tema: escatologia
-  > Que o castigo dos ímpios será eterno, pois é o oposto do que se entende por “salvos”.
-- **Albert Barnes · 1 Pedro 5:3** · tema: ofensivo
-  > quão diferente daquela comunhão corrupta que professa, de maneira especial, reconhecer Pedro como o cabeça e o vigário de Cristo!
-- **Albert Barnes · 1 Pedro 5:10** · tema: perda da salvação
-  > Visto que nos chamou à sua glória, não precisamos temer que nos deixe ou nos abandone.
+- **Albert Barnes · 1 João 1:0** · tema: escatologia
+  > Esta frase, como é usada nas Escrituras, não denota mais do que a última dispensação ou economia das coisas, a dispensação sob a qual os negócios do mundo seriam encerrados, embora esse período pudesse ser, de fato, muito mais longo do que qualquer um dos que o precederam.
+- **Albert Barnes · 1 João 1:1** · tema: cristologia
+  > então a expressão “desde o princípio” (απαρχης) não se refere aqui à sua eternidade, ou ao seu existir no princípio de todas as coisas
+- **Albert Barnes · 1 João 1:2** · tema: cristologia
+  > Esta passagem demonstra a preexistência do Filho de Deus e prova que ele era eterno.
+- **Albert Barnes · 1 João 1:3** · tema: predestinação
+  > Nos nossos esforços para salvar a nossa própria alma e a alma de outros, Deus graciosamente opera conosco; e, a menos que trabalhemos, o objetivo não é alcançado.
+- **Albert Barnes · 1 João 1:3** · tema: escatologia
+  > O cristão terá comunhão com o seu Deus e Salvador nos triunfos dos últimos dias, quando ocorrerem as cenas do juízo e quando o Redentor aparecer, para ser admirado e adorado por mundos reunidos.
+- **Albert Barnes · 1 João 1:8** · tema: obra do Espírito Santo
+  > A interpretação justa da declaração aqui se aplicará não apenas aos que sustentam que não foram culpados de pecado no passado, mas também aos que professam ter-se tornado perfeitamente santificados e viver sem pecado.
+- **Albert Barnes · 1 João 1:10** · tema: perda da salvação
+  > A perspectiva que o verdadeiro cristão tem diante de si, de que se tornará perfeitamente santo, é absoluta; e, aconteça-lhe o que acontecer, ele tem a certeza de que ainda será santo como Deus é santo.
+- **Albert Barnes · 1 João 3:6** · tema: perda da salvação
+  > Aquele que é nascido de novo não pecará finalmente, ou não cairá.
+- **Albert Barnes · 1 João 3:6** · tema: perda da salvação
+  > pois, se um homem pudesse ser cristão e, no entanto, cair inteiramente e perecer, como se poderia dizer com alguma verdade que tal homem “não peca”
+- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
+  > que continuará a viver ali de tal modo que ele não cairá nem perecerá.
+- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
+  > nenhuma palavra poderia provar mais claramente que os verdadeiros cristãos nunca cairão da graça nem perecerão.
+- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
+  > Como pode ser verdade o que o apóstolo aqui diz, se um verdadeiro cristão pode cair e tornar-se outra vez pecador?
+- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
+  > Deus lhe deu, pelo novo nascimento, vida real e espiritual, e essa vida nunca pode extinguir-se.
+- **Albert Barnes · 1 João 3:15** · tema: predestinação
+  > não apenas refreia e contém, mas subjuga eficazmente todos esses sentimentos
+- **Albert Barnes · 1 João 3:16** · tema: cristologia
+  > não se pode tirar dela nenhum argumento, nem para provar que Cristo é Deus, nem que a natureza divina é capaz de sofrer.
+- **Albert Barnes · 1 João 3:24** · tema: obra do Espírito Santo
+  > Nenhum homem pode ser verdadeiro cristão se nele esse Espírito não habita constantemente, ou se a ele o Espírito não é “dado”. E, contudo, ninguém pode concluir que o Espírito habita nele senão pelos efeitos produzidos no seu coração e na sua vida.
+- **Albert Barnes · 1 João 4:1** · tema: dons
+  > Havia na igreja cristã primitiva os que tinham o dom de “discernir os espíritos” ({{1Co.12.10}}), mas não é certo que o apóstolo se refira aqui a algum poder sobrenatural desse tipo.
+- **Albert Barnes · 1 João 4:3** · tema: escatologia
+  > João não se refere aqui a um indivíduo que seria conhecido como o anticristo, mas a uma classe de pessoas. Isto, porém, não exclui a ideia de que pudesse haver algum indivíduo, ou uma sucessão de pessoas na igreja, a quem o nome pudesse ser aplicado por excelência.
+- **Albert Barnes · 1 João 4:4** · tema: perda da salvação
+  > e, portanto, a vitória sobre todas as suas artes e tentações pode ser certa. Nos seus conflitos com o pecado, a tentação e o erro, o cristão nunca deve desesperar, pois o seu Deus lhe assegurará a vitória.
+- **Albert Barnes · 1 João 4:13** · tema: obra do Espírito Santo
+  > uma das mais claras evidências que podemos ter de que somos filhos de Deus provém das influências daquele Espírito sobre o nosso coração.
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
 - **Adam Clarke · Êxodo 1:22** · tema: tipologia
@@ -509,52 +505,66 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > E, no entanto, quem supõe que estes estejam sob algum decreto de necessidade que os obrigue a continuar pecando e a ir para a perdição? Nem estão; nem Faraó estava.
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
-- **Adam Clarke · 1 Pedro 2:8** · tema: predestinação/eleição
-  > mas não há nenhuma indicação de que tenham sido destinados ou decretados a desobedecer, para que tropeçassem, caíssem e fossem quebrantados.
-- **Adam Clarke · 1 Pedro 2:12** · tema: ofensivo
-  > como estes últimos eram em toda parte extremamente turbulentos e sediciosos
-- **Adam Clarke · 1 Pedro 2:12** · tema: escatologia
-  > Creio que isto se refere ao tempo em que Deus viria executar juízo sobre os judeus desobedientes, na destruição da sua organização civil e na ruína do seu templo e da sua cidade.
-- **Adam Clarke · 1 Pedro 2:24** · tema: expiação
-  > Dizer que lhe foram imputados como se fossem seus, e que o Pai o contemplava como enegrecido pelo pecado imputado, é monstruoso, se não blasfemo.
-- **Adam Clarke · 1 Pedro 2:25** · tema: ofensivo
-  > título que os pontífices romanos blasfemamente usurparam. Mas este não é o único atributo de Jesus sobre o qual eles lançaram mãos sacrílegas.
-- **Adam Clarke · 1 Pedro 3:6** · tema: perda da salvação
-  > Pois não podeis manter o vosso parentesco com ela por mais tempo do que credes; e não podeis crer por mais tempo do que continuais a obedecer.
-- **Adam Clarke · 1 Pedro 3:15** · tema: predestinação/eleição
-  > como muitos cristãos bem-intencionados prendem o verdadeiro Deus a decretos; concebei-o como infinitamente livre para agir ou não agir, como lhe aprouver.
-- **Adam Clarke · 1 Pedro 3:15** · tema: predestinação/eleição
-  > a ponto de, por decreto positivo, condená-los, antes de nascerem, à perdição eterna, ou, o que tem o mesmo sentido, passar por eles sem lhes proporcionar os meios de salvação, tornando-lhes, por conseguinte, impossível ser salvos.
-- **Adam Clarke · 1 Pedro 3:18** · tema: cristologia
-  > Aquele mesmo corpo morto reanimado pelo poder da sua Divindade.
-- **Adam Clarke · 1 Pedro 3:19** · tema: cristologia
-  > Há muito creio ser este o sentido desta passagem difícil, e nenhum outro que tenho visto é tão coerente com todo o alcance do lugar.
-- **Adam Clarke · 1 Pedro 3:19** · tema: escatologia
-  > para mostrar que nelas não há fundamento para crer que o texto fale de Cristo ter ido ao inferno pregar o evangelho aos condenados
-- **Adam Clarke · 1 Pedro 3:20** · tema: escatologia
-  > embora muitos deles, enquanto as chuvas caíam e as águas cresciam dia após dia, sem dúvida se humilharam perante Deus, clamaram por misericórdia e a receberam
-- **Adam Clarke · 1 Pedro 3:21** · tema: batismo
-  > Assim a água do batismo, figurando a influência regeneradora do Espírito Santo, é meio de salvação para todos os que recebem este Espírito Santo na sua eficácia vivificadora e purificadora.
-- **Adam Clarke · 1 Pedro 3:21** · tema: batismo
-  > Este texto, tanto quanto posso ver, nada diz em favor da imersão no batismo; antes é, pela circunstância mencionada acima, a favor da aspersão.
-- **Adam Clarke · 1 Pedro 4:6** · tema: escatologia
-  > contudo, ouvindo esse evangelho por meio de Noé, pudessem crer e viver segundo Deus no Espírito, isto é, viver uma vida bem-aventurada na eternidade segundo a misericórdia de Deus, que enviou o seu Espírito para contender com eles.
-- **Adam Clarke · 1 Pedro 4:7** · tema: escatologia
-  > A essa destruição, que estava então literalmente próxima, alude o apóstolo quando diz: “O fim de todas as coisas está próximo”; o fim do templo, o fim do sacerdócio levítico, o fim de toda a economia judaica estava então próximo.
-- **Adam Clarke · 1 Pedro 4:10** · tema: dons
-  > Não consigo pensar que a palavra signifique aqui o Espírito Santo, ou algum dos seus dons ou influências sobrenaturais; pode incluí-los, mas significa qualquer coisa dada pela simples misericórdia e generosidade de Deus
-- **Adam Clarke · 1 Pedro 4:11** · tema: obra do Espírito Santo
-  > Portanto, os do Ponto etc. que se encarregavam de ensinar outros deviam falar pela mesma influência; ou, se não estivessem sob essa influência imediata, deviam falar como ou segundo os oráculos já entregues
-- **Adam Clarke · 1 Pedro 4:17** · tema: escatologia
-  > O nosso Senhor havia predito que, antes da destruição de Jerusalém, os seus próprios seguidores teriam de suportar várias calamidades
-- **Adam Clarke · 1 Pedro 4:19** · tema: perda da salvação
-  > É grande a dificuldade de escapar da corrupção que há no mundo; e, por conseguinte, o perigo de perder a nossa alma.
-- **Adam Clarke · 1 Pedro 5:10** · tema: religioes
-  > Maomé expressou esta bela descrição do Ser Divino nas palavras com que começa cada surata, ou capítulo, do seu Alcorão, exceto duas, a saber:
-- **Adam Clarke · 1 Pedro 5:13** · tema: escatologia
-  > sou plenamente de opinião que o apóstolo não se refere à Babilônia do Egito, nem a Jerusalém, nem a Roma como Babilônia figurada, mas à antiga e célebre Babilônia da Assíria
-- **Adam Clarke · 1 Pedro 5:13** · tema: eleição
-  > Provavelmente significando que eles e os crentes de Babilônia receberam o evangelho mais ou menos ao mesmo tempo.
-- **Adam Clarke · 1 Pedro 5:9** · tema: perda da salvação
-  > o mais fraco seguidor de Deus pode confundi-lo e dominá-lo, se continuar firme na fé — crendo no Filho de Deus e andando retamente diante dele.
+- **Adam Clarke · 1 João 4:3** · tema: inspiração
+  > Griesbach as deixou fora do texto.
+- **Adam Clarke · 1 João 4:3** · tema: escatologia
+  > Todos os opositores da encarnação de Cristo e, por conseguinte, da sua paixão, morte e ressurreição, e dos benefícios que delas se devem obter.
+- **Adam Clarke · 1 João 4:8** · tema: predestinação/eleição
+  > Como pode um decreto de reprovação absoluta e incondicional, da maior parte ou de qualquer parte da raça humana, subsistir na presença de um texto como este?
+- **Adam Clarke · 1 João 4:15** · tema: obra do Espírito Santo
+  > os punha na posse da sua misericórdia perdoadora e do seu Espírito que neles habitava
+- **Adam Clarke · 1 João 4:17** · tema: obra do Espírito Santo
+  > quando enche assim o coração, tem todos os seus graus; é tudo em todos; e está todo em cada poder, paixão e faculdade da alma
+- **Adam Clarke · 1 João 4:18** · tema: obra do Espírito Santo
+  > ainda não recebeu o testemunho permanente do Espírito de que é gerado de Deus
+- **Adam Clarke · 1 João 4:18** · tema: batismo
+  > e ele logo lhes dará outro batismo do seu Espírito, purgará todo o fermento velho e encherá as suas almas inteiras daquele amor que é o cumprimento da lei
+- **Adam Clarke · 1 João 4:18** · tema: obra do Espírito Santo
+  > Aquele que ainda não é perfeito no amor pode tornar-se perfeito rapidamente, porque Deus pode dizer num momento: Quero, fica limpo
+- **Adam Clarke · 1 João 4:20** · tema: ofensivo
+  > parece dirigido contra os judeus, que fingiam muito amor a Deus enquanto odiavam os gentios
+- **Jamieson, Fausset e Brown · 2 Pedro 1:1** · tema: predestinação
+  > a eleição divina é tão independente do controle do homem quanto a sorte que é lançada.
+- **Jamieson, Fausset e Brown · 2 Pedro 1:4** · tema: obra do Espírito Santo
+  > A santificação é a comunicação a nós do próprio Deus pelo Espírito Santo na alma.
+- **Jamieson, Fausset e Brown · 2 Pedro 1:4** · tema: cristologia
+  > Pela fé, participamos também da natureza material de Jesus ({{Eph.5.30}}).
+- **Jamieson, Fausset e Brown · 2 Pedro 1:9** · tema: batismo
+  > O batismo é o penhor sacramental disto.
+- **Jamieson, Fausset e Brown · 2 Pedro 1:10** · tema: predestinação
+  > Fala-se de tornar segura a nossa eleição não em relação a Deus, cujo conselho é firme e eterno, mas em relação à nossa parte.
+- **Jamieson, Fausset e Brown · 2 Pedro 1:10** · tema: predestinação
+  > Pedro acrescenta a eleição à vocação porque a vocação é o efeito e a prova da eleição de Deus, a qual vem antes e é o principal
+- **Jamieson, Fausset e Brown · 2 Pedro 1:16** · tema: escatologia
+  > Uma amostra do seu poder foi dada na Transfiguração, e também da sua “vinda” outra vez e da glória que a acompanha.
+- **Jamieson, Fausset e Brown · 2 Pedro 1:19** · tema: escatologia
+  > Assim, a palavra é ainda uma candeia para nós, até que “o dia” irrompa plenamente na segunda vinda do “Sol da justiça”.
+- **Jamieson, Fausset e Brown · 2 Pedro 1:20** · tema: obra do Espírito Santo
+  > ela não pode ser interpretada pelos seus leitores (assim como não o pode pelos seus escritores) pelas suas meras faculdades humanas particulares, mas pelo ensino do Espírito Santo ({{Jhn.16.14}}).
+- **Jamieson, Fausset e Brown · 2 Pedro 1:21** · tema: dons
+  > arrebatados para fora de si mesmos; contudo, não em excitação fanática ({{1Co.14.32}}).
+- **Jamieson, Fausset e Brown · 2 Pedro 1:21** · tema: obra do Espírito Santo
+  > Eles foram instrumentos passivos, mais do que ativos.
+- **Jamieson, Fausset e Brown · 2 Pedro 2:3** · tema: predestinação
+  > No propósito eterno de Deus. “Desde há muito destinados para esta condenação” ({{Jud.1.4}}).
+- **Jamieson, Fausset e Brown · 2 Pedro 2:11** · tema: escatologia
+  > Quão grande é a dignidade dos santos, que, como assessores de Cristo, julgarão futuramente os anjos!
+- **Jamieson, Fausset e Brown · 2 Pedro 2:20** · tema: perda da salvação
+  > Os próprios sedutores escaparam ({{2Pe.2.19}}; ver nota em {{Heb.6.4-6}}).
+- **Jamieson, Fausset e Brown · 2 Pedro 2:22** · tema: perda da salvação
+  > Não vos admireis do acontecido; pois cães e porcos eram eles antes, e cães e porcos continuarão a ser.
+- **Jamieson, Fausset e Brown · 2 Pedro 3:9** · tema: predestinação
+  > Esperando até que se complete o número total dos destinados à “salvação” ({{2Pe.3.15}}).
+- **Jamieson, Fausset e Brown · 2 Pedro 3:10** · tema: escatologia
+  > Mas “o dia do Senhor” abrange toda a série de eventos, começando com o advento pré-milenar e terminando com a destruição dos ímpios, a conflagração final e o juízo geral (este último interpõe-se entre a conflagração e a renovação da terra).
+- **Jamieson, Fausset e Brown · 2 Pedro 3:12** · tema: escatologia
+  > Orando pela sua vinda, promovendo a pregação do evangelho para testemunho a todas as nações e trazendo aqueles a quem “a longanimidade de Deus” espera para salvar, apressamos a vinda do dia de Deus.
+- **Jamieson, Fausset e Brown · 2 Pedro 3:12** · tema: ciencia
+  > As nossas rochas ígneas mostram que estiveram outrora em estado líquido.
+- **Jamieson, Fausset e Brown · 2 Pedro 3:13** · tema: escatologia
+  > assim o batismo com fogo purificará a terra, de modo que ela seja a morada renovada do homem regenerado, inteiramente livre da maldição.
+- **Jamieson, Fausset e Brown · 2 Pedro 3:16** · tema: escatologia
+  > por exemplo, as declarações sobre o homem do pecado e a apostasia antes da vinda de Cristo.
+- **Jamieson, Fausset e Brown · 2 Pedro 3:16** · tema: dons
+  > Os homens que em cada Igreja tinham o discernimento miraculoso dos espíritos teriam impedido que qualquer escrito não inspirado fosse posto em pé de igualdade com a palavra de Deus do Antigo Testamento
 
