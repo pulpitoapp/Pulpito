@@ -38,7 +38,8 @@ export function Biblia({ alvo }: { alvo: number[] }) {
   const [versaoId, setVersaoId] = useState<string>(() => { const v = pref.ler<string>('biblia-versao', 'blivre'); return versaoExiste(v) ? v : 'blivre'; });
   const [comparar, setComparar] = useState<string>(() => { const v = pref.ler<string>('biblia-comparar', ''); return versaoExiste(v) ? v : ''; });
   const [translit, setTranslit] = useState<boolean>(() => pref.ler('biblia-translit', true));
-  const [porPalavra, setPorPalavra] = useState<boolean>(() => pref.ler('biblia-inter', false));
+  // no grego e no hebraico, a leitura palavra por palavra abre sempre ligada
+  const [porPalavra, setPorPalavra] = useState<boolean>(true);
   const [palavra, setPalavra] = useState<[string, string, string, string] | null>(null);
   const [comentarioV, setComentarioV] = useState<number | null>(null);
   const arraste = useRef<{ x: number; y: number; quando: number } | null>(null);
@@ -136,7 +137,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
   const modoInter = porPalavra && ehOriginal && temInterlinear(pos.l);
   // texto em português mostrado acima das palavras do original
   const capPt = versao.idioma === 'pt' ? cap : pt[pos.l]?.[2]?.[pos.c] || [];
-  const mudarPorPalavra = (x: boolean) => { setPorPalavra(x); pref.gravar('biblia-inter', x); };
+  const mudarPorPalavra = (x: boolean) => setPorPalavra(x);
   const irPara = (l: number, c: number, v?: number) => { setAchados(null); ir(`/biblia/${l}/${c}${v ? '/' + v : ''}`); };
   /** Capítulo anterior (d = -1) ou próximo (d = 1), atravessando livros; null no começo/fim. */
   const posVizinha = (d: number): { l: number; c: number } | null => {
@@ -154,7 +155,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
     return t.slice(0, 2).map((x) => x[1]).join(' + ') + (t.length > 2 ? ' + …' : '');
   };
   const abrirMenu = () => { setEscolha({ l: pos.l, c: pos.c }); setAberto('menu'); };
-  const trocarVersao = (id: string) => { setVersaoId(id); pref.gravar('biblia-versao', id); indice.current = null; if (id === comparar) { setComparar(''); pref.gravar('biblia-comparar', ''); } };
+  const trocarVersao = (id: string) => { setVersaoId(id); if (['he', 'el'].includes(versaoPorId(id).idioma)) setPorPalavra(true); pref.gravar('biblia-versao', id); indice.current = null; if (id === comparar) { setComparar(''); pref.gravar('biblia-comparar', ''); } };
   const tocar = (v: number) => { const n = new Set(sel); if (n.has(v)) n.delete(v); else n.add(v); setSel(n); if (!n.size) setAberto(null); };
   const textoSel = selOrdenada.map((v) => limparVerso(cap[v - 1] || '')).join(' ');
   const refSel = sel.size ? `${nomeLivro} ${pos.c + 1}:${faixas(selOrdenada)}` : '';
