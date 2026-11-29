@@ -449,3 +449,11 @@ details[open] > summary.topico .seta { transform: rotate(90deg); }
 .balao-texto b { display: block; color: #4a1626; }
 .menu-texto { position: absolute; z-index: 40; right: 0; top: calc(100% + 6px); width: 230px; display: flex; flex-direction: column; gap: 2px; padding: 8px; border-radius: 18px; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 16px 40px -12px rgba(0, 0, 0, .35); }
 .menu-texto button { text-align: left; padding: 10px 12px; border-radius: 12px; font-size: 15px; }
+
+/* balão dourado com o nome resumido da versão (alto da Bíblia) */
+.balao-versao { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-height: 44px; padding: 6px 20px; border-radius: 999px; max-width: 58vw;
+  background: linear-gradient(180deg, #e6c878 0%, #c9a24a 55%, #b08a35 100%); color: #3a1220; border: 1px solid #f3dc9c;
+  box-shadow: 0 1px 0 rgba(255,255,255,.45) inset, 0 4px 14px rgba(0,0,0,.25); line-height: 1.1; text-align: center; }
+.balao-versao b { font: 700 15px/1.1 var(--font-corpo), Georgia, serif; letter-spacing: .01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.balao-versao small { font-size: 11px; font-weight: 600; letter-spacing: .04em; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.balao-versao:active { transform: translateY(1px); }
