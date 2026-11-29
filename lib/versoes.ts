@@ -6,6 +6,8 @@ export type Versao = {
   id: string;
   sigla: string;
   nome: string;
+  curto: string;               // nome resumido no balão do alto da Bíblia
+  detalhe?: string;            // segunda linha do balão (ex.: Clássica)
   idioma: 'pt' | 'en' | 'he' | 'el';
   arquivo: string;
   credito: string;
@@ -13,20 +15,20 @@ export type Versao = {
 };
 
 export const VERSOES: Versao[] = [
-  { id: 'blivre', sigla: 'BLIVRE', nome: 'Bíblia Livre (base Almeida)', idioma: 'pt', arquivo: 'biblia.json',
+  { id: 'blivre', sigla: 'BLIVRE', nome: 'Bíblia Livre (base Almeida)', curto: 'Almeida', idioma: 'pt', arquivo: 'biblia.json',
     credito: 'Bíblia Livre (BLIVRE) © 2018 Diego Santos, Mario Sérgio e Marco Teles — licença Creative Commons Atribuição 4.0 Brasil.' },
-  { id: 'kjc', sigla: 'KJ-C', nome: 'King James em português — clássica', idioma: 'pt', arquivo: 'dados/kjc.json',
+  { id: 'kjc', sigla: 'KJ-C', nome: 'King James - Clássica', curto: 'King James', detalhe: 'Clássica', idioma: 'pt', arquivo: 'dados/kjc.json',
     credito: 'Tradução própria do Púlpito a partir da King James Version (1769, domínio público). Tradução automática, ainda sem revisão: confira com a sua Bíblia.' },
-  { id: 'kja', sigla: 'KJ-A', nome: 'King James em português — atual', idioma: 'pt', arquivo: 'dados/kja.json',
+  { id: 'kja', sigla: 'KJ-A', nome: 'King James - Atual', curto: 'King James', detalhe: 'Atual', idioma: 'pt', arquivo: 'dados/kja.json',
     credito: 'Tradução própria do Púlpito a partir da King James Version (1769, domínio público), em linguagem atual. Tradução automática, ainda sem revisão: confira com a sua Bíblia.' },
-  { id: 'kjv', sigla: 'KJV', nome: 'King James (inglês)', idioma: 'en', arquivo: 'dados/kjv.json',
-    credito: 'King James Version (1769) — domínio público.' },
-  { id: 'wlc', sigla: 'HEB', nome: 'Hebraico (Antigo Testamento)', idioma: 'he', arquivo: 'dados/wlc.json', livros: [0, 38],
+  { id: 'wlc', sigla: 'HEB', nome: 'Hebraico (Antigo Testamento)', curto: 'A.T Hebraico', idioma: 'he', arquivo: 'dados/wlc.json', livros: [0, 38],
     credito: 'Westminster Leningrad Codex — texto hebraico de uso livre.' },
-  { id: 'tr', sigla: 'GRE', nome: 'Grego (Novo Testamento)', idioma: 'el', arquivo: 'dados/tr.json', livros: [39, 65],
+  { id: 'tr', sigla: 'GRE', nome: 'Grego (Novo Testamento)', curto: 'N.T Grego', idioma: 'el', arquivo: 'dados/tr.json', livros: [39, 65],
     credito: 'Textus Receptus (Stephanus, 1550) — domínio público.' },
 ];
 
+/** A King James em inglês (kjv.json) continua só como base para montar a tradução; não aparece no app. */
+export const versaoExiste = (id: string) => VERSOES.some((v) => v.id === id);
 export const versaoPorId = (id: string): Versao => VERSOES.find((v) => v.id === id) || VERSOES[0];
 export const temLivro = (v: Versao, livro: number) => !v.livros || (livro >= v.livros[0] && livro <= v.livros[1]);
 

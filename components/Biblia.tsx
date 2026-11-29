@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { formatarRef, lerRef, limparVerso, LIVROS, norm } from '@/lib/biblia';
 import { CORES, NOME_COR } from '@/lib/tipos';
-import { temLivro, transliterar, versaoPorId, VERSOES } from '@/lib/versoes';
+import { temLivro, transliterar, versaoExiste, versaoPorId, VERSOES } from '@/lib/versoes';
 import { carregarTitulos, useBiblia, type Titulos } from '@/lib/cliente/bibliaDados';
 import { destacar, useDados } from '@/lib/cliente/dados';
 import { pref } from '@/lib/cliente/local';
@@ -35,8 +35,8 @@ export function faixas(vs: number[]): string {
 export function Biblia({ alvo }: { alvo: number[] }) {
   const { avisar } = useApp();
   const dados = useDados();
-  const [versaoId, setVersaoId] = useState<string>(() => pref.ler('biblia-versao', 'blivre'));
-  const [comparar, setComparar] = useState<string>(() => pref.ler('biblia-comparar', ''));
+  const [versaoId, setVersaoId] = useState<string>(() => { const v = pref.ler<string>('biblia-versao', 'blivre'); return versaoExiste(v) ? v : 'blivre'; });
+  const [comparar, setComparar] = useState<string>(() => { const v = pref.ler<string>('biblia-comparar', ''); return versaoExiste(v) ? v : ''; });
   const [translit, setTranslit] = useState<boolean>(() => pref.ler('biblia-translit', true));
   const [porPalavra, setPorPalavra] = useState<boolean>(() => pref.ler('biblia-inter', false));
   const [palavra, setPalavra] = useState<[string, string, string, string] | null>(null);
@@ -48,6 +48,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
   const [pos, setPos] = useState<{ l: number; c: number }>(() => pref.ler('biblia-pos', { l: 42, c: 0 }));
   const [sel, setSel] = useState<Set<number>>(new Set());
   const [aberto, setAberto] = useState<Aberto>(null);
+  const [escolha, setEscolha] = useState({ l: 0, c: 0 });       // livro e capítulo escolhidos no menu, antes de confirmar
   const [titulos, setTitulos] = useState<Titulos>({});
   const [busca, setBusca] = useState('');
   const [achados, setAchados] = useState<{ titulo: string; lista: Achado[]; mostrar: number } | null>(null);
@@ -152,6 +153,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
     // os dois primeiros títulos, ligados por "+"; reticências se houver mais
     return t.slice(0, 2).map((x) => x[1]).join(' + ') + (t.length > 2 ? ' + …' : '');
   };
+  const abrirMenu = () => { setEscolha({ l: pos.l, c: pos.c }); setAberto('menu'); };
   const trocarVersao = (id: string) => { setVersaoId(id); pref.gravar('biblia-versao', id); indice.current = null; if (id === comparar) { setComparar(''); pref.gravar('biblia-comparar', ''); } };
   const tocar = (v: number) => { const n = new Set(sel); if (n.has(v)) n.delete(v); else n.add(v); setSel(n); if (!n.size) setAberto(null); };
   const textoSel = selOrdenada.map((v) => limparVerso(cap[v - 1] || '')).join(' ');
@@ -192,10 +194,12 @@ export function Biblia({ alvo }: { alvo: number[] }) {
     <>
       <header className="topo sticky top-0 z-20 flex items-center justify-between px-4 py-2" style={{ paddingTop: 'max(8px, env(safe-area-inset-top))' }}>
         <button type="button" className="redondo" onClick={() => ir('/')} aria-label="Voltar ao início"><IcoVoltar /></button>
-        <button type="button" className="rot rounded-full border px-4 py-2.5" onClick={() => setAberto('menu')} aria-label="Escolher a Bíblia">{versao.sigla}{comparar ? ` + ${versaoPorId(comparar).sigla}` : ''}</button>
+        <button type="button" className="balao-versao" onClick={() => abrirMenu()} aria-label={`Escolher a Bíblia (agora: ${versao.nome})`}>
+          <b>{versao.curto}</b>{versao.detalhe || comparar ? <small>{[versao.detalhe, comparar ? `+ ${versaoPorId(comparar).curto}${versaoPorId(comparar).detalhe ? ' ' + versaoPorId(comparar).detalhe : ''}` : ''].filter(Boolean).join(' ')}</small> : null}
+        </button>
         <div className="flex gap-2">
           <button type="button" className="redondo" onClick={() => setAberto('busca')} aria-label="Buscar"><IcoBusca /></button>
-          <button type="button" className="redondo" onClick={() => setAberto('menu')} aria-label="Livro, capítulo e opções"><IcoMenu /></button>
+          <button type="button" className="redondo" onClick={() => abrirMenu()} aria-label="Livro, capítulo e opções"><IcoMenu /></button>
         </div>
       </header>
 
@@ -208,7 +212,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
           // arrastar para o lado: para a esquerda = próximo capítulo; para a direita = anterior
           if (Math.abs(dx) > 80 && Math.abs(dx) > Math.abs(dy) * 2 && Date.now() - a.quando < 700 && !window.getSelection()?.toString()) vizinho(dx < 0 ? 1 : -1);
         }}>
-        <button type="button" className="mx-auto mt-8 block text-center" onClick={() => setAberto('menu')} aria-label="Trocar de livro ou capítulo">
+        <button type="button" className="mx-auto mt-8 block text-center" onClick={() => abrirMenu()} aria-label="Trocar de livro ou capítulo">
           <h1 className="text-[34px]">{nomeLivro} {pos.c + 1}{trecho ? `:${trecho.v1}${trecho.v2 > trecho.v1 ? `-${trecho.v2}` : ''}` : ''}</h1>
         </button>
         {trecho ? (
@@ -352,13 +356,16 @@ export function Biblia({ alvo }: { alvo: number[] }) {
         <Painel titulo="Bíblia" sub="Livro, capítulo e versão" fechar={() => setAberto(null)}>
           <div className="grid grid-cols-2 gap-2">
             <div><label className="rotulo" htmlFor="bLivro">Livro</label>
-              <select id="bLivro" className="campo" value={pos.l} onChange={(e) => { setAberto(null); irPara(Number(e.target.value), 0); }}>
+              <select id="bLivro" className="campo" value={escolha.l} onChange={(e) => setEscolha({ l: Number(e.target.value), c: 0 })}>
                 {(!versao.livros || versao.livros[0] === 0) ? <optgroup label="Antigo Testamento">{LIVROS.slice(0, 39).map((n, i) => <option key={i} value={i}>{n}</option>)}</optgroup> : null}
                 {(!versao.livros || versao.livros[1] === 65) ? <optgroup label="Novo Testamento">{LIVROS.slice(39).map((n, i) => <option key={i + 39} value={i + 39}>{n}</option>)}</optgroup> : null}
               </select></div>
             <div><label className="rotulo" htmlFor="bCap">Capítulo</label>
-              <select id="bCap" className="campo" value={pos.c} onChange={(e) => { setAberto(null); irPara(pos.l, Number(e.target.value)); }}>{biblia[pos.l][2].map((_, i) => <option key={i} value={i}>{i + 1}</option>)}</select></div>
+              <select id="bCap" className="campo" value={escolha.c} onChange={(e) => setEscolha({ ...escolha, c: Number(e.target.value) })}>{biblia[escolha.l][2].map((_, i) => <option key={i} value={i}>{i + 1}</option>)}</select></div>
           </div>
+          <button type="button" className="btn btn-pri mt-3 w-full" onClick={() => { setAberto(null); irPara(escolha.l, escolha.c); }}>
+            {escolha.l === pos.l && escolha.c === pos.c ? 'Voltar à leitura' : `Ir para ${LIVROS[escolha.l]} ${escolha.c + 1}`}
+          </button>
 
           <div className="mt-5 flex justify-center">
             <div className="balao-tamanho" role="group" aria-label="Tamanho da letra">
