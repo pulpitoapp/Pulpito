@@ -20,12 +20,10 @@ type Indice = Record<string, Record<string, number[]>>;
 export const OBRAS: Record<string, { autor: string; rotulo: string; obra: string; ano: string }> = {
   keil: { autor: 'Keil & Delitzsch', rotulo: 'Estudo das Palavras', obra: 'Comentário sobre o Antigo Testamento', ano: '1866–1891' },
   jfb: { autor: 'Jamieson, Fausset e Brown', rotulo: 'Explicação do sentido', obra: 'Comentário Crítico e Explicativo de Toda a Bíblia', ano: '1871' },
-  clarke: { autor: 'Adam Clarke', rotulo: 'Comentário completo', obra: 'Comentário sobre a Bíblia Sagrada', ano: '1810–1826' },
-  barnes: { autor: 'Albert Barnes', rotulo: 'Notas para pregação e ensino', obra: 'Notas sobre o Novo Testamento', ano: '1832–1853' },
   trecho: { autor: 'Trecho salvo', rotulo: 'Seleção', obra: 'Púlpito', ano: '' },
   dicionario: { autor: 'Dicionário de palavras', rotulo: 'Hebraico e grego', obra: 'STEPBible (Tyndale House), CC BY 4.0', ano: '' },
 };
-const ORDEM = ['keil', 'jfb', 'clarke', 'barnes'];          // as que já estavam primeiro
+const ORDEM = ['keil', 'jfb'];          // as que já estavam primeiro
 
 const OSIS = ['Gen','Exo','Lev','Num','Deu','Jos','Jdg','Rut','1Sa','2Sa','1Ki','2Ki','1Ch','2Ch','Ezr','Neh','Est','Job','Psa','Pro','Ecc','Sng','Isa','Jer','Lam','Ezk','Dan','Hos','Jol','Amo','Oba','Jon','Mic','Nam','Hab','Zep','Hag','Zec','Mal','Mat','Mrk','Luk','Jhn','Act','Rom','1Co','2Co','Gal','Eph','Php','Col','1Th','2Th','1Ti','2Ti','Tit','Phm','Heb','Jas','1Pe','2Pe','1Jn','2Jn','3Jn','Jud','Rev'];
 type Ref = { l: number; c: number; v?: number; v2?: number; rotulo: string };
