@@ -70,6 +70,12 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Quando se diz, porém, que ele fez isto pela sua simples vontade, não se deve inferir que não houvesse razão para que fosse feito, ou que o exercício da sua vontade fosse arbitrário, mas somente que a sua vontade decidiu a questão, e que essa é a causa da nossa conversão.
 - **Albert Barnes · 1 Pedro 1:18** · tema: expiação
   > Foi aquilo que Deus houve por bem aceitar em lugar do castigo do pecador, por servir aos mesmos grandes fins na sua administração.
+- **Albert Barnes · 1 João 2:1** · tema: expiação
+  > Se os pecadores forem punidos no inferno, haverá algum objetivo a ser alcançado com isso; e a explicação simples da expiação feita por Cristo é que a sua morte assegurará ao universo todos os bons resultados que seriam assegurados pela punição do próprio culpado.
+- **Albert Barnes · 1 João 2:2** · tema: expiação
+  > Isso é feito, segundo se supõe, pela morte do Senhor Jesus, que realiza, nos aspectos mais importantes, o que seria realizado pela punição do próprio culpado.
+- **Albert Barnes · 1 João 5:7** · tema: inspiração
+  > No todo, portanto, a evidência me parece clara de que esta passagem não é parte genuína dos escritos inspirados e não deve ser invocada como prova da doutrina da Trindade.
 - **Adam Clarke · Gênesis 36:43** · tema: predestinação/eleição
   > por que não podemos esperar encontrá-lo com eles no último dia, assim como Ló, ou Jó, ou qualquer outro homem bom e virtuoso que não foi destinado a ser participante da bênção dada a Abraão?
 - **Adam Clarke · Mateus 26:38** · tema: cristologia
@@ -142,6 +148,8 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > E aqui estou convencido de que não tem outro sentido senão o de meio natural de restaurar a saúde; e de que São Tiago deseja que usem os meios naturais enquanto esperam de Deus uma bênção especial.
 - **Adam Clarke · 1 Pedro 2:24** · tema: expiação
   > Dizer que lhe foram imputados como se fossem seus, e que o Pai o contemplava como enegrecido pelo pecado imputado, é monstruoso, se não blasfemo.
+- **Adam Clarke · 2 João 1:3** · tema: cristologia
+  > O apóstolo continua a ter em vista a concepção milagrosa de Cristo; coisa que os gnósticos negavam absolutamente; doutrina que está no fundamento da nossa salvação.
 - **Jamieson, Fausset e Brown · João 3:10** · tema: obra do Espírito Santo
   > Pois a proposição de nosso Senhor é universal: nenhum homem caído é, nem pode ser, espiritual sem uma operação regeneradora do Espírito Santo
 - **Jamieson, Fausset e Brown · 1 Coríntios 15:3** · tema: expiação
@@ -153,46 +161,6 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
 
 ## Ainda não revisados
 
-- **Albert Barnes · 1 João 1:0** · tema: escatologia
-  > Esta frase, como é usada nas Escrituras, não denota mais do que a última dispensação ou economia das coisas, a dispensação sob a qual os negócios do mundo seriam encerrados, embora esse período pudesse ser, de fato, muito mais longo do que qualquer um dos que o precederam.
-- **Albert Barnes · 1 João 1:1** · tema: cristologia
-  > então a expressão “desde o princípio” (απαρχης) não se refere aqui à sua eternidade, ou ao seu existir no princípio de todas as coisas
-- **Albert Barnes · 1 João 1:2** · tema: cristologia
-  > Esta passagem demonstra a preexistência do Filho de Deus e prova que ele era eterno.
-- **Albert Barnes · 1 João 1:3** · tema: predestinação
-  > Nos nossos esforços para salvar a nossa própria alma e a alma de outros, Deus graciosamente opera conosco; e, a menos que trabalhemos, o objetivo não é alcançado.
-- **Albert Barnes · 1 João 1:3** · tema: escatologia
-  > O cristão terá comunhão com o seu Deus e Salvador nos triunfos dos últimos dias, quando ocorrerem as cenas do juízo e quando o Redentor aparecer, para ser admirado e adorado por mundos reunidos.
-- **Albert Barnes · 1 João 1:8** · tema: obra do Espírito Santo
-  > A interpretação justa da declaração aqui se aplicará não apenas aos que sustentam que não foram culpados de pecado no passado, mas também aos que professam ter-se tornado perfeitamente santificados e viver sem pecado.
-- **Albert Barnes · 1 João 1:10** · tema: perda da salvação
-  > A perspectiva que o verdadeiro cristão tem diante de si, de que se tornará perfeitamente santo, é absoluta; e, aconteça-lhe o que acontecer, ele tem a certeza de que ainda será santo como Deus é santo.
-- **Albert Barnes · 1 João 3:6** · tema: perda da salvação
-  > Aquele que é nascido de novo não pecará finalmente, ou não cairá.
-- **Albert Barnes · 1 João 3:6** · tema: perda da salvação
-  > pois, se um homem pudesse ser cristão e, no entanto, cair inteiramente e perecer, como se poderia dizer com alguma verdade que tal homem “não peca”
-- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
-  > que continuará a viver ali de tal modo que ele não cairá nem perecerá.
-- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
-  > nenhuma palavra poderia provar mais claramente que os verdadeiros cristãos nunca cairão da graça nem perecerão.
-- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
-  > Como pode ser verdade o que o apóstolo aqui diz, se um verdadeiro cristão pode cair e tornar-se outra vez pecador?
-- **Albert Barnes · 1 João 3:9** · tema: perda da salvação
-  > Deus lhe deu, pelo novo nascimento, vida real e espiritual, e essa vida nunca pode extinguir-se.
-- **Albert Barnes · 1 João 3:15** · tema: predestinação
-  > não apenas refreia e contém, mas subjuga eficazmente todos esses sentimentos
-- **Albert Barnes · 1 João 3:16** · tema: cristologia
-  > não se pode tirar dela nenhum argumento, nem para provar que Cristo é Deus, nem que a natureza divina é capaz de sofrer.
-- **Albert Barnes · 1 João 3:24** · tema: obra do Espírito Santo
-  > Nenhum homem pode ser verdadeiro cristão se nele esse Espírito não habita constantemente, ou se a ele o Espírito não é “dado”. E, contudo, ninguém pode concluir que o Espírito habita nele senão pelos efeitos produzidos no seu coração e na sua vida.
-- **Albert Barnes · 1 João 4:1** · tema: dons
-  > Havia na igreja cristã primitiva os que tinham o dom de “discernir os espíritos” ({{1Co.12.10}}), mas não é certo que o apóstolo se refira aqui a algum poder sobrenatural desse tipo.
-- **Albert Barnes · 1 João 4:3** · tema: escatologia
-  > João não se refere aqui a um indivíduo que seria conhecido como o anticristo, mas a uma classe de pessoas. Isto, porém, não exclui a ideia de que pudesse haver algum indivíduo, ou uma sucessão de pessoas na igreja, a quem o nome pudesse ser aplicado por excelência.
-- **Albert Barnes · 1 João 4:4** · tema: perda da salvação
-  > e, portanto, a vitória sobre todas as suas artes e tentações pode ser certa. Nos seus conflitos com o pecado, a tentação e o erro, o cristão nunca deve desesperar, pois o seu Deus lhe assegurará a vitória.
-- **Albert Barnes · 1 João 4:13** · tema: obra do Espírito Santo
-  > uma das mais claras evidências que podemos ter de que somos filhos de Deus provém das influências daquele Espírito sobre o nosso coração.
 - **Adam Clarke · Êxodo 1:19** · tema: ciencia
   > as mulheres que, durante toda a gravidez, estão acostumadas a trabalho pesado, especialmente ao ar livre, têm comparativamente pouca dor no parto
 - **Adam Clarke · Êxodo 1:22** · tema: tipologia
@@ -505,6 +473,62 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > E, no entanto, quem supõe que estes estejam sob algum decreto de necessidade que os obrigue a continuar pecando e a ir para a perdição? Nem estão; nem Faraó estava.
 - **Adam Clarke · Êxodo 9:35** · tema: sábado
   > Lembra-te do dia de sábado, para o santificar
+- **Adam Clarke · 1 João 1:0** · tema: dons
+  > E é evidente que São João alude aos dons extraordinários do Espírito Santo e aos poderes miraculosos obtidos pela oração.
+- **Adam Clarke · 1 João 1:0** · tema: escatologia
+  > os anticristos de quem ele fala em {{1Jn.2.18}}, {{1Jn.2.19}}, e que, segundo {{1Jn.2.22}}, negavam que Jesus fosse o Cristo, bem como os falsos profetas mencionados em {{1Jn.4.1}}, {{1Jn.4.3}}, devem ser cerintianos, ou pelo menos gnósticos
+- **Adam Clarke · 1 João 1:0** · tema: perda da salvação
+  > remove a objeção de que, segundo a sua doutrina, um cristão que fosse culpado de pecados voluntários perdia com isso toda a esperança de salvação
+- **Adam Clarke · 1 João 1:0** · tema: inspiração
+  > Estou convencido de que não é genuíno
+- **Adam Clarke · 1 João 1:4** · tema: obra do Espírito Santo
+  > sendo inteiramente purificados de todo pecado e cheios de toda a plenitude de Deus
+- **Adam Clarke · 1 João 1:7** · tema: obra do Espírito Santo
+  > E ser purificado de todo pecado é o que todo crente deve buscar, o que tem direito de esperar e o que precisa ter nesta vida, a fim de estar preparado para se encontrar com o seu Deus.
+- **Adam Clarke · 1 João 1:9** · tema: obra do Espírito Santo
+  > Tentar fugir disso e defender a permanência do pecado no coração durante toda a vida é ingrato, ímpio e até blasfemo
+- **Adam Clarke · 1 João 1:9** · tema: obra do Espírito Santo
+  > Leitor, é direito de nascimento de todo filho de Deus ser purificado de todo pecado, guardar-se imaculado do mundo e viver de tal modo que nunca mais ofenda o seu Criador.
+- **Adam Clarke · 1 João 2:2** · tema: predestinação/eleição
+  > O apóstolo não diz que ele morreu por alguma parte escolhida dos habitantes da terra, ou por alguns de cada nação, tribo ou família; mas por TODA A HUMANIDADE; e a tentativa de limitar isso é um violento ultraje contra Deus e a sua palavra.
+- **Adam Clarke · 1 João 2:2** · tema: perda da salvação
+  > Destes versículos aprendemos que o pobre desviado não precisa desesperar de achar novamente misericórdia; esta passagem oferece suficiente encorajamento para a sua esperança.
+- **Adam Clarke · 1 João 2:10** · tema: perda da salvação
+  > não só dá prova de que recebeu a Cristo Jesus, o Senhor, mas de que anda nele, de que conserva a graça da sua justificação e nela cresce.
+- **Adam Clarke · 1 João 2:13** · tema: obra do Espírito Santo
+  > mas tinham chegado ao testemunho permanente do Espírito de Deus nas suas consciências
+- **Adam Clarke · 1 João 2:17** · tema: escatologia
+  > e a terra e as suas obras serão em breve queimadas.
+- **Adam Clarke · 1 João 2:18** · tema: escatologia
+  > Estou, portanto, inclinado a pensar, seja qual for aqui o sentido preciso de “a última hora”, que a epístola que temos diante de nós foi escrita quando Jerusalém ainda estava de pé.
+- **Adam Clarke · 1 João 2:18** · tema: escatologia
+  > Qualquer pessoa, coisa, doutrina, sistema de religião, forma de governo etc. que se oponha a Cristo e ao espírito e à propagação do seu evangelho é anticristo. Não precisamos procurar esse ser imaginário exclusivamente em nenhum dos citados acima.
+- **Adam Clarke · 1 João 2:18** · tema: escatologia
+  > Até o protestantismo pode ter o seu anticristo, tanto quanto o papismo.
+- **Adam Clarke · 1 João 2:20** · tema: obra do Espírito Santo
+  > Esse Espírito habitava naquele tempo de maneira peculiar na igreja, para ensinar aos apóstolos, aos mestres e a todos os crentes primitivos tudo o que era necessário à sua salvação
+- **Adam Clarke · 1 João 2:28** · tema: perda da salvação
+  > quando se descobrir que aqueles que foram trazidos a Cristo Jesus apostataram e já não se encontram na congregação dos santos
+- **Adam Clarke · 1 João 2:29** · tema: predestinação/eleição
+  > não podia referir-se à eleição deles para a vida eterna, visto que muitos deles andavam desordenadamente, {{2Th.3.11}}, mas à sua eleição para ser a igreja visível de Deus sob o evangelho
+- **Adam Clarke · 1 João 3:3** · tema: perda da salvação
+  > mas de que ele persevere no estado de pureza no qual o Senhor o pôs
+- **Adam Clarke · 1 João 3:3** · tema: obra do Espírito Santo
+  > não é evidente que Deus quer que os crentes em Cristo sejam salvos de todo pecado?
+- **Adam Clarke · 1 João 3:3** · tema: obra do Espírito Santo
+  > e, enquanto continua nesse estado, vive sem pecar contra Deus, pois a semente de Deus permanece nele
+- **Adam Clarke · 1 João 3:3** · tema: predestinação/eleição
+  > Quão estranhamente deformados e cegados pelo preconceito e pelo sistema devem estar os homens que, diante de tal evidência, ainda ousam sustentar que nenhum homem pode ser salvo do seu pecado nesta vida
+- **Adam Clarke · 1 João 3:6** · tema: perda da salvação
+  > o olho da sua fé está obscurecido, de modo que não pode vê-lo como antes o via; e já não tem o conhecimento experimental de Deus como seu Pai e sua porção.
+- **Adam Clarke · 1 João 3:7** · tema: perda da salvação
+  > que o pecado não vos fará mal algum e não pode alterar o vosso estado, se fostes adotados na família de Deus; pois o pecado não pode anular essa adoção”. Ouvi a Deus, enganadores!
+- **Adam Clarke · 1 João 3:8** · tema: perda da salvação
+  > Ele sabe que, se tiver lugar ali durante toda a vida, provavelmente o terá na morte; e, se assim for, por toda a eternidade.
+- **Adam Clarke · 1 João 3:9** · tema: obra do Espírito Santo
+  > Isso é rebaixar muitíssimo a influência e os privilégios do nascimento celestial.
+- **Adam Clarke · 1 João 3:24** · tema: obra do Espírito Santo
+  > De modo que o homem não só sabe que tem esse Espírito pelos frutos do Espírito, mas sabe que o tem pelo seu testemunho direto.
 - **Adam Clarke · 1 João 4:3** · tema: inspiração
   > Griesbach as deixou fora do texto.
 - **Adam Clarke · 1 João 4:3** · tema: escatologia
@@ -523,6 +547,34 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Aquele que ainda não é perfeito no amor pode tornar-se perfeito rapidamente, porque Deus pode dizer num momento: Quero, fica limpo
 - **Adam Clarke · 1 João 4:20** · tema: ofensivo
   > parece dirigido contra os judeus, que fingiam muito amor a Deus enquanto odiavam os gentios
+- **Adam Clarke · 1 João 5:4** · tema: ofensivo
+  > aquele que possui a verdadeira fé cristã pode facilmente convencer de falsidade a religião judaica
+- **Adam Clarke · 1 João 5:6** · tema: batismo
+  > Jesus inicia os seus seguidores na aliança cristã pelo batismo de água, e confirma e sela para eles as bênçãos da aliança pela aplicação do sangue da expiação
+- **Adam Clarke · 1 João 5:6** · tema: tipologia
+  > Moisés veio somente por água, Arão somente por sangue; e ambos vieram como tipos.
+- **Adam Clarke · 1 João 5:6** · tema: dons
+  > e pelos dons espirituais e poderes miraculosos com que dotou os apóstolos e os crentes primitivos
+- **Adam Clarke · 1 João 5:7** · tema: inspiração
+  > Mas é provável que este versículo não seja genuíno.
+- **Adam Clarke · 1 João 5:7** · tema: inspiração
+  > não posso deixar de duvidar da autenticidade do texto em questão
+- **Adam Clarke · 1 João 5:8** · tema: batismo
+  > Pelo batismo, que aponta para a nossa regeneração e a renovação do Espírito Santo, e que ainda é mantido como rito de iniciação na Igreja cristã
+- **Adam Clarke · 1 João 5:8** · tema: ceia/sacramentos
+  > O mesmo se pode dizer do sangue, representado pela santa eucaristia
+- **Adam Clarke · 1 João 5:10** · tema: obra do Espírito Santo
+  > ter o testemunho disso no coração da parte do próprio Espírito Santo, é privilégio de todo verdadeiro crente em Cristo
+- **Adam Clarke · 1 João 5:13** · tema: perda da salvação
+  > Isto é, continueis a crer: pois Cristo habita no coração somente pela Fé, e a fé vive somente pelo Amor, e o amor continua somente pela Obediência
+- **Adam Clarke · 1 João 5:16** · tema: perda da salvação
+  > particularmente de grave desvio da vida e do poder da piedade, que Deus determina punir com a morte temporal
+- **Adam Clarke · 1 João 5:16** · tema: obra do Espírito Santo
+  > exceto o pecado contra o Espírito Santo; o qual provei que ninguém pode cometer agora
+- **Adam Clarke · 1 João 5:18** · tema: obra do Espírito Santo
+  > eles são purificados de toda injustiça e, por conseguinte, de todo pecado
+- **Adam Clarke · 1 João 5:21** · tema: ofensivo
+  > São as bonecas de um cristianismo espúrio e as baboseiras de uma religião na infância e na caducidade.
 - **Jamieson, Fausset e Brown · 1 João 1:3** · tema: obra do Espírito Santo
   > pois é pelo Espírito Santo, o Espírito do Pai e do Filho em nós, que somos capacitados a ter comunhão com o Pai e com o Filho (compare {{1Jn.3.24}}). Os crentes desfrutam a comunhão DO Espírito Santo, mas não COM ele.
 - **Jamieson, Fausset e Brown · 1 João 1:3** · tema: tipologia
@@ -531,4 +583,70 @@ Enquanto não forem aprovados, aparecem no app como "[trecho omitido]". Para apr
   > Ele não fala da justificação pelo seu sangue, de uma vez por todas, mas da santificação presente (“purifica” está no tempo presente)
 - **Jamieson, Fausset e Brown · 1 João 1:9** · tema: obra do Espírito Santo
   > de modo que daí em diante nos tornemos cada vez mais livres da presença do pecado, pelo Espírito de santificação
+- **Jamieson, Fausset e Brown · 1 João 2:1** · tema: obra do Espírito Santo
+  > Cristo é o Intercessor por nós lá em cima; e, na sua ausência, aqui embaixo o Espírito Santo é o outro Intercessor em nós.
+- **Jamieson, Fausset e Brown · 1 João 2:2** · tema: tipologia
+  > isto é, o propiciatório, ou tampa da arca, sobre a qual Deus, representado pela glória da Shekinah acima dela, se encontrava com o seu povo, representado pelo sumo sacerdote que aspergia sobre ela o sangue do sacrifício.
+- **Jamieson, Fausset e Brown · 1 João 2:2** · tema: predestinação
+  > a sua propiciação estende-se tão amplamente quanto se estende o pecado
+- **Jamieson, Fausset e Brown · 1 João 2:14** · tema: batismo
+  > Mas depois, confiando demais na graça batismal, juntou-se a más companhias e foi caindo de degrau em degrau, até se tornar chefe de salteadores.
+- **Jamieson, Fausset e Brown · 1 João 2:14** · tema: perda da salvação
+  > O jovem foi reconduzido aos caminhos do cristianismo
+- **Jamieson, Fausset e Brown · 1 João 2:18** · tema: escatologia
+  > Cada época sucessiva teve em si alguns dos sinais da “última hora” que precede a vinda de Cristo, a fim de manter a Igreja em contínua expectativa do Senhor.
+- **Jamieson, Fausset e Brown · 1 João 2:18** · tema: escatologia
+  > Ele nega o Filho, e não apenas, como o papa, age em nome do Filho
+- **Jamieson, Fausset e Brown · 1 João 2:18** · tema: escatologia
+  > Ele provavelmente corresponde ao “chifre pequeno, que tinha olhos como de homem e falava grandes coisas”
+- **Jamieson, Fausset e Brown · 1 João 2:19** · tema: ofensivo
+  > assim Roma saiu espiritualmente, embora formalmente ainda seja da Igreja cristã.
+- **Jamieson, Fausset e Brown · 1 João 2:19** · tema: predestinação
+  > O que implica a indefectibilidade da graça nos eleitos. “Onde o chamado de Deus é eficaz, haverá perseverança segura” [CALVINO].
+- **Jamieson, Fausset e Brown · 1 João 2:19** · tema: predestinação
+  > Contudo, as ações de Deus na eleição eterna harmonizam-se, de modo para nós inexplicável, com o livre-arbítrio e a responsabilidade do homem.
+- **Jamieson, Fausset e Brown · 1 João 2:20** · tema: obra do Espírito Santo
+  > Por isso, o Espírito é o sinal de que estamos no Pai e no Filho; sem ele, ninguém é de Cristo.
+- **Jamieson, Fausset e Brown · 1 João 2:20** · tema: tipologia
+  > O unguento material, de ingredientes caríssimos, derramado sobre a cabeça dos sacerdotes e reis, tipificava este unguento espiritual, derivado de Cristo, a Cabeça, para nós, os seus membros.
+- **Jamieson, Fausset e Brown · 1 João 2:20** · tema: obra do Espírito Santo
+  > Na mesma medida em que alguém tem o Espírito, nessa medida (nem mais nem menos) conhece todas estas coisas.
+- **Jamieson, Fausset e Brown · 1 João 2:27** · tema: obra do Espírito Santo
+  > Não que o crente se torne infalível, pois nenhum crente recebe aqui o Espírito em toda a sua plenitude, mas apenas a medida necessária para guardá-lo do erro que destrói a alma.
+- **Jamieson, Fausset e Brown · 1 João 2:28** · tema: escatologia
+  > No Apocalipse (escrito, portanto, pensa BENGEL, posteriormente), a vinda de Cristo é apresentada como adiada para uma distância maior.
+- **Jamieson, Fausset e Brown · 1 João 4:2** · tema: cristologia
+  > Roma, pela doutrina da imaculada conceição da Virgem Maria, nega a verdadeira humanidade de Cristo.
+- **Jamieson, Fausset e Brown · 1 João 4:9** · tema: cristologia
+  > Uma prova, contra os socinianos, de que o Filho existia antes de ser “enviado ao mundo”.
+- **Jamieson, Fausset e Brown · 1 João 4:13** · tema: obra do Espírito Santo
+  > UM SÓ Espírito habita na Igreja; cada crente recebe uma medida “desse” Espírito na proporção que Deus julga conveniente.
+- **Jamieson, Fausset e Brown · 1 João 4:17** · tema: expiação
+  > de modo que tudo o que lhe pertence de justiça etc. pertence também a nós, por imputação perfeita e comunicação progressiva
+- **Jamieson, Fausset e Brown · 1 João 5:4** · tema: predestinação/eleição
+  > O Pai deu, por assim dizer, a massa inteira ao Filho, para que todos os que ele deu sejam um só todo; esse todo universal o Filho desdobra individualmente, na execução do plano divino”.
+- **Jamieson, Fausset e Brown · 1 João 5:6** · tema: batismo
+  > Corresponde a isto o batismo de água e do Espírito, que ele instituiu como selo permanente e meio de incorporação inicial nele.
+- **Jamieson, Fausset e Brown · 1 João 5:6** · tema: batismo
+  > Jesus veio primeiro para se submeter ele mesmo ao duplo batismo de água e de sangue, e depois para nos batizar com a purificação do Espírito, da qual a água é o selo sacramental
+- **Jamieson, Fausset e Brown · 1 João 5:6** · tema: sacramentos
+  > tanto nas Escrituras inspiradas do Novo Testamento, como no coração dos crentes, e na recepção espiritual do batismo e da Ceia do Senhor.
+- **Jamieson, Fausset e Brown · 1 João 5:7** · tema: inspiração
+  > Por isso, as palavras foram primeiro escritas como comentário marginal para completar o sentido do texto e depois, pelo menos já no século VIII, introduzidas no texto da Vulgata latina.
+- **Jamieson, Fausset e Brown · 1 João 5:8** · tema: batismo
+  > o seu testemunho concorde da filiação e da messianidade de Jesus é dado pela graça sacramental na água do batismo, recebida pelo crente arrependido
+- **Jamieson, Fausset e Brown · 1 João 5:10** · tema: obra do Espírito Santo
+  > O testemunho do Espírito no próprio crente quanto à sua própria filiação não está expresso aqui, mas segue como consequência de crer no testemunho de Deus sobre a filiação divina de Jesus.
+- **Jamieson, Fausset e Brown · 1 João 5:11** · tema: perda da salvação
+  > É no segundo Adão, o Filho de Deus, que esta vida nos é assegurada, a qual, se ficasse dependendo de nós, perderíamos, como o primeiro Adão.
+- **Jamieson, Fausset e Brown · 1 João 5:14** · tema: obra do Espírito Santo
+  > É o Espírito quem nos ensina interiormente, e ele mesmo, em nós, pede segundo a vontade de Deus.
+- **Jamieson, Fausset e Brown · 1 João 5:16** · tema: perda da salvação
+  > porque quem peca para morte ficaria assim demonstrado não ser, nem jamais ter sido, verdadeiramente um irmão
+- **Jamieson, Fausset e Brown · 1 João 5:17** · tema: perda da salvação
+  > um “estado da alma em que a fé, o amor e a esperança, em suma, a nova vida, estão extintos.
+- **Jamieson, Fausset e Brown · 1 João 5:18** · tema: perda da salvação
+  > A sua regeneração divina cortou de uma vez por todas a sua ligação com o príncipe deste mundo.
+- **Jamieson, Fausset e Brown · 1 João 5:20** · tema: cristologia
+  > “Este Jesus Cristo (a Pessoa nomeada por último) é o verdadeiro Deus”
 
