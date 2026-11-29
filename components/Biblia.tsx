@@ -49,6 +49,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
   const [pos, setPos] = useState<{ l: number; c: number }>(() => pref.ler('biblia-pos', { l: 42, c: 0 }));
   const [sel, setSel] = useState<Set<number>>(new Set());
   const [aberto, setAberto] = useState<Aberto>(null);
+  const manterMenu = useRef(false);                             // trocar livro/capítulo no menu muda o fundo sem fechar o menu
   const [escolha, setEscolha] = useState({ l: 0, c: 0 });       // livro e capítulo escolhidos no menu, antes de confirmar
   const [titulos, setTitulos] = useState<Titulos>({});
   const [busca, setBusca] = useState('');
@@ -75,7 +76,7 @@ export function Biblia({ alvo }: { alvo: number[] }) {
     if (Number.isInteger(l) && Number.isInteger(c) && l >= 0 && l < 66 && c >= 0) {
       const ehTrecho = Number.isInteger(v) && Number.isInteger(fim) && fim >= v;
       setTrecho(ehTrecho ? { v1: v, v2: fim } : null);
-      setPos({ l, c }); rolarPara.current = Number.isInteger(v) && !ehTrecho ? v : null; setSel(new Set(Number.isInteger(v) && !ehTrecho ? [v] : [])); setAberto(null);
+      setPos({ l, c }); rolarPara.current = Number.isInteger(v) && !ehTrecho ? v : null; setSel(new Set(Number.isInteger(v) && !ehTrecho ? [v] : [])); if (manterMenu.current) manterMenu.current = false; else setAberto(null);
       // #/biblia/l/c/v/1 = abrir os comentários do versículo (eles ficam na Bíblia em hebraico/grego)
       if (abrirComentarios === 1 && Number.isInteger(v)) {
         const orig = l < 39 ? 'wlc' : 'tr';
@@ -357,15 +358,15 @@ export function Biblia({ alvo }: { alvo: number[] }) {
         <Painel titulo="Bíblia" sub="Livro, capítulo e versão" fechar={() => setAberto(null)}>
           <div className="grid grid-cols-2 gap-2">
             <div><label className="rotulo" htmlFor="bLivro">Livro</label>
-              <select id="bLivro" className="campo" value={escolha.l} onChange={(e) => setEscolha({ l: Number(e.target.value), c: 0 })}>
+              <select id="bLivro" className="campo" value={escolha.l} onChange={(e) => { const l = Number(e.target.value); setEscolha({ l, c: 0 }); manterMenu.current = true; irPara(l, 0); }}>
                 {(!versao.livros || versao.livros[0] === 0) ? <optgroup label="Antigo Testamento">{LIVROS.slice(0, 39).map((n, i) => <option key={i} value={i}>{n}</option>)}</optgroup> : null}
                 {(!versao.livros || versao.livros[1] === 65) ? <optgroup label="Novo Testamento">{LIVROS.slice(39).map((n, i) => <option key={i + 39} value={i + 39}>{n}</option>)}</optgroup> : null}
               </select></div>
             <div><label className="rotulo" htmlFor="bCap">Capítulo</label>
-              <select id="bCap" className="campo" value={escolha.c} onChange={(e) => setEscolha({ ...escolha, c: Number(e.target.value) })}>{biblia[escolha.l][2].map((_, i) => <option key={i} value={i}>{i + 1}</option>)}</select></div>
+              <select id="bCap" className="campo" value={escolha.c} onChange={(e) => { const c = Number(e.target.value); setEscolha({ ...escolha, c }); manterMenu.current = true; irPara(escolha.l, c); }}>{biblia[escolha.l][2].map((_, i) => <option key={i} value={i}>{i + 1}</option>)}</select></div>
           </div>
-          <button type="button" className="btn btn-pri mt-3 w-full" onClick={() => { setAberto(null); irPara(escolha.l, escolha.c); }}>
-            {escolha.l === pos.l && escolha.c === pos.c ? 'Voltar à leitura' : `Ir para ${LIVROS[escolha.l]} ${escolha.c + 1}`}
+          <button type="button" className="btn btn-pri mt-3 w-full" onClick={() => { setAberto(null); window.scrollTo({ top: 0 }); }}>
+            {`Ler ${LIVROS[escolha.l]} ${escolha.c + 1}`}
           </button>
 
           <div className="mt-5 flex justify-center">
