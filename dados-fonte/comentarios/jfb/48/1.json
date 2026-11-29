@@ -140,17 +140,17 @@
     {"titulo": "que cumpre tudo em todos", "original": "", "texto": "Cristo, como Criador, Preservador e Governador do mundo, constituído por Deus ({{Col.1.16-19}}), enche todo o universo das coisas com todas as coisas. “Enche toda a criação com tudo o que ela possui” [ALFORD]. O grego diz: “que enche para si mesmo”."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 2, "tema": "predestinação", "trecho": "A santificação por Deus é aqui posta antes da fé do homem.", "motivo": "o autor coloca a separação nos propósitos eternos de Deus antes da fé"},
-    {"v": "3", "secao": 1, "tema": "cristologia", "trecho": "Deus é “o Deus” do homem Jesus e “o Pai” do Verbo divino.", "motivo": "distinção entre a humanidade e a divindade de Cristo quanto à relação com o Pai"},
-    {"v": "4", "secao": 2, "tema": "predestinação", "trecho": "Isto pressupõe a eternidade do Filho de Deus ({{Jhn.17.5}}, {{Jhn.17.24}}), assim como a da eleição dos crentes nele ({{2Ti.1.9}}; {{2Th.2.13}}).", "motivo": "eleição eterna dos crentes"},
-    {"v": "5", "secao": 0, "tema": "predestinação", "trecho": "Somos “escolhidos” do meio do resto do mundo; “predestinados” a todas as coisas que nos asseguram a herança ({{Eph.1.11}}; {{Rom.8.29}}).", "motivo": "predestinação a tudo o que assegura a herança"},
-    {"v": "5", "secao": 2, "tema": "predestinação", "trecho": "Ele tinha um só Filho unigênito, e aprouve-lhe, para a sua própria glória, escolher de um mundo perdido muitos para se tornarem seus filhos adotivos.", "motivo": "explicação de Calvino sobre a eleição de muitos dentre um mundo perdido"},
-    {"v": "5", "secao": 3, "tema": "predestinação", "trecho": "Não podemos ir além do “beneplácito da sua vontade” ao investigar as causas da nossa salvação, ou de qualquer das suas obras ({{Eph.1.9}}).", "motivo": "a vontade soberana como causa última da salvação"},
-    {"v": "7", "secao": 2, "tema": "tipologia", "trecho": "Por isso, antitipicamente, o Filho de Deus se fez Filho do homem, para que, como nosso parente, nos pudesse resgatar ({{Mat.20.28}}).", "motivo": "o parente resgatador de Levítico como figura de Cristo"},
-    {"v": "10", "secao": 0, "tema": "escatologia", "trecho": "A conversão dos judeus “quando os tempos dos gentios se cumprirem”, a segunda vinda de Cristo, a “restauração de todas as coisas”, o reino milenar, o novo céu e a nova terra serão, cada um, exemplos da “dispensação da plenitude dos tempos”", "motivo": "conversão futura dos judeus e reino milenar"},
-    {"v": "11", "secao": 2, "tema": "predestinação", "trecho": "A preordenação de Israel, como nação eleita, corresponde à dos israelitas espirituais, os crentes, para uma herança eterna, que é o que aqui se quer dizer.", "motivo": "preordenação dos crentes para a herança eterna"},
-    {"v": "13", "secao": 2, "tema": "obra do Espírito Santo", "trecho": "A “selagem” pelo Espírito Santo é mencionada como passada, de uma vez por todas.", "motivo": "selagem do Espírito na regeneração, uma vez por todas; pode sugerir segurança garantida"},
-    {"v": "13", "secao": 2, "tema": "obra do Espírito Santo", "trecho": "O Espírito, como um selo, imprime na alma, na regeneração, a imagem do nosso Pai.", "motivo": "o autor liga a selagem do Espírito à regeneração (cita {{Act.19.1-6}})"},
-    {"v": "19", "secao": 3, "tema": "predestinação", "trecho": "O mesmo poder sobre-humano que foi necessário e exercido para ressuscitar Cristo dentre os mortos ({{Eph.1.20}}) foi necessário e exercido para nos fazer crer.", "motivo": "a fé atribuída a um poder divino comparável à ressurreição (possível graça irresistível)"}
+    {"v": "1", "secao": 2, "tema": "predestinação", "trecho": "A santificação por Deus é aqui posta antes da fé do homem."},
+    {"v": "3", "secao": 1, "tema": "cristologia", "trecho": "Deus é “o Deus” do homem Jesus e “o Pai” do Verbo divino."},
+    {"v": "4", "secao": 2, "tema": "predestinação", "trecho": "Isto pressupõe a eternidade do Filho de Deus ({{Jhn.17.5}}, {{Jhn.17.24}}), assim como a da eleição dos crentes nele ({{2Ti.1.9}}; {{2Th.2.13}})."},
+    {"v": "5", "secao": 0, "tema": "predestinação", "trecho": "Somos “escolhidos” do meio do resto do mundo; “predestinados” a todas as coisas que nos asseguram a herança ({{Eph.1.11}}; {{Rom.8.29}})."},
+    {"v": "5", "secao": 2, "tema": "predestinação", "trecho": "Ele tinha um só Filho unigênito, e aprouve-lhe, para a sua própria glória, escolher de um mundo perdido muitos para se tornarem seus filhos adotivos."},
+    {"v": "5", "secao": 3, "tema": "predestinação", "trecho": "Não podemos ir além do “beneplácito da sua vontade” ao investigar as causas da nossa salvação, ou de qualquer das suas obras ({{Eph.1.9}})."},
+    {"v": "7", "secao": 2, "tema": "tipologia", "trecho": "Por isso, antitipicamente, o Filho de Deus se fez Filho do homem, para que, como nosso parente, nos pudesse resgatar ({{Mat.20.28}})."},
+    {"v": "10", "secao": 0, "tema": "escatologia", "trecho": "A conversão dos judeus “quando os tempos dos gentios se cumprirem”, a segunda vinda de Cristo, a “restauração de todas as coisas”, o reino milenar, o novo céu e a nova terra serão, cada um, exemplos da “dispensação da plenitude dos tempos”"},
+    {"v": "11", "secao": 2, "tema": "predestinação", "trecho": "A preordenação de Israel, como nação eleita, corresponde à dos israelitas espirituais, os crentes, para uma herança eterna, que é o que aqui se quer dizer."},
+    {"v": "13", "secao": 2, "tema": "obra do Espírito Santo", "trecho": "A “selagem” pelo Espírito Santo é mencionada como passada, de uma vez por todas."},
+    {"v": "13", "secao": 2, "tema": "obra do Espírito Santo", "trecho": "O Espírito, como um selo, imprime na alma, na regeneração, a imagem do nosso Pai."},
+    {"v": "19", "secao": 3, "tema": "predestinação", "trecho": "O mesmo poder sobre-humano que foi necessário e exercido para ressuscitar Cristo dentre os mortos ({{Eph.1.20}}) foi necessário e exercido para nos fazer crer."}
   ]
 }

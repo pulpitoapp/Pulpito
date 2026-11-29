@@ -145,13 +145,13 @@
     {"titulo": "Amém", "original": "", "texto": "Omitido nos manuscritos mais antigos."}
   ]},
   "_atencao": [
-    {"v": "12", "secao": 4, "tema": "perda da salvação", "trecho": "Que testemunhariam contra ti se viesses a cair [BENGEL].", "motivo": "admite a possibilidade de o ministro cair"},
-    {"v": "14", "secao": 2, "tema": "escatologia", "trecho": "O fato tem sido certo em todas as épocas da Igreja; o tempo, tão incerto para Paulo como é para nós", "motivo": "posição sobre a vinda pessoal de Cristo e a expectativa contínua"},
-    {"v": "14", "secao": 2, "tema": "escatologia", "trecho": "Os crentes de então costumavam, na sua prática, pôr diante de si o dia de Cristo como próximo; nós, a hora da morte [BENGEL].", "motivo": "substitui, na prática atual, a expectativa da vinda pela hora da morte"},
-    {"v": "15", "secao": 0, "tema": "escatologia", "trecho": "O plural indica etapas sucessivas na manifestação do reino de Deus, cada uma com o seu tempo apropriado", "motivo": "etapas sucessivas do reino"},
-    {"v": "16", "secao": 0, "tema": "escatologia", "trecho": "É mera filosofia pagã a que atribui à alma indestrutibilidade em si mesma, a qual deve ser atribuída unicamente ao dom de Deus.", "motivo": "posição sobre a imortalidade da alma como dom e não natural"},
-    {"v": "16", "secao": 2, "tema": "escatologia", "trecho": "Talvez nem mesmo no estado perfeito alguma criatura verá plenamente a Deus.", "motivo": "especulação sobre a visão de Deus no estado eterno"},
-    {"v": "20", "secao": 8, "tema": "dons", "trecho": "Havia um verdadeiro “conhecimento”, dom especial do Espírito, do qual alguns abusavam", "motivo": "o dom de conhecimento tratado no passado (“havia”)"},
-    {"v": "20", "secao": 8, "tema": "inspiração", "trecho": "Provavelmente assim uma parte do chamado credo dos apóstolos pode ter tido a sua sanção, e ter sido preservada unicamente pela tradição por esse motivo.", "motivo": "atribui a uma tradição não escrita autoridade apostólica"}
+    {"v": "12", "secao": 4, "tema": "perda da salvação", "trecho": "Que testemunhariam contra ti se viesses a cair [BENGEL]."},
+    {"v": "14", "secao": 2, "tema": "escatologia", "trecho": "O fato tem sido certo em todas as épocas da Igreja; o tempo, tão incerto para Paulo como é para nós"},
+    {"v": "14", "secao": 2, "tema": "escatologia", "trecho": "Os crentes de então costumavam, na sua prática, pôr diante de si o dia de Cristo como próximo; nós, a hora da morte [BENGEL]."},
+    {"v": "15", "secao": 0, "tema": "escatologia", "trecho": "O plural indica etapas sucessivas na manifestação do reino de Deus, cada uma com o seu tempo apropriado"},
+    {"v": "16", "secao": 0, "tema": "escatologia", "trecho": "É mera filosofia pagã a que atribui à alma indestrutibilidade em si mesma, a qual deve ser atribuída unicamente ao dom de Deus."},
+    {"v": "16", "secao": 2, "tema": "escatologia", "trecho": "Talvez nem mesmo no estado perfeito alguma criatura verá plenamente a Deus."},
+    {"v": "20", "secao": 8, "tema": "dons", "trecho": "Havia um verdadeiro “conhecimento”, dom especial do Espírito, do qual alguns abusavam"},
+    {"v": "20", "secao": 8, "tema": "inspiração", "trecho": "Provavelmente assim uma parte do chamado credo dos apóstolos pode ter tido a sua sanção, e ter sido preservada unicamente pela tradição por esse motivo."}
   ]
 }

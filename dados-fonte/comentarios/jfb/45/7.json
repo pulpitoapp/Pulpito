@@ -175,14 +175,14 @@
     {"titulo": "cuido que também eu", "original": "", "texto": "“Também eu penso”; assim como vós, coríntios, e os vossos mestres dais muito valor às vossas opiniões, assim também eu dou a minha opinião por inspiração; assim em {{1Co.7.25}}, “o meu parecer”, ou opinião. “Pensar” não implica dúvida, mas muitas vezes uma questão de certeza bem fundamentada ({{Jhn.5.39}})."}
   ]},
   "_atencao": [
-    {"v": "10", "secao": 0, "tema": "inspiração", "trecho": "Em ambos os casos, igualmente, as coisas escritas são inspiradas pelo Espírito de Deus, “mas não todas para todos os tempos, nem todas sobre as verdades primárias da fé” [ALFORD].", "motivo": "o autor, citando Alford, relativiza a validade permanente de partes do texto inspirado"},
-    {"v": "14", "secao": 3, "tema": "batismo", "trecho": "mas onde um dos pais é crente, os filhos são considerados não estranhos, mas admissíveis, mesmo na infância, como participantes da aliança cristã", "motivo": "o autor defende o batismo de crianças"},
-    {"v": "14", "secao": 3, "tema": "batismo", "trecho": "O batismo de crianças substituiu tacitamente a circuncisão das crianças", "motivo": "o autor defende o batismo infantil como substituto da circuncisão e critica os anabatistas"},
-    {"v": "14", "secao": 3, "tema": "batismo", "trecho": "Os anabatistas querem que adiemos o batismo até a maturidade, já que a criança não pode entender a natureza dele.", "motivo": "o autor rejeita o batismo só na maturidade, com o argumento de Whately"},
-    {"v": "14", "secao": 3, "tema": "sábado", "trecho": "assim como o domingo cristão, o dia do Senhor, substituiu gradualmente o sábado judaico", "motivo": "posição sobre a substituição do sábado pelo domingo"},
-    {"v": "17", "secao": 0, "tema": "eleição", "trecho": "“Como o Senhor repartiu a cada um, como Deus chamou a cada um, assim ande”", "motivo": "menção ao chamado de Deus e à condição designada a cada um"},
-    {"v": "25", "secao": 0, "tema": "inspiração", "trecho": "O Senhor me inspira neste caso a vos dar apenas uma recomendação, que sois livres para adotar ou rejeitar, não uma ordem positiva.", "motivo": "o autor distingue graus de autoridade nas palavras inspiradas de Paulo"},
-    {"v": "25", "secao": 0, "tema": "inspiração", "trecho": "Paulo, pelo Espírito, revoga o mandamento de Deus do Antigo Testamento de despedir as mulheres estrangeiras", "motivo": "o autor afirma que Paulo revoga um mandamento do Antigo Testamento"},
-    {"v": "26", "secao": 3, "tema": "escatologia", "trecho": "e que haviam de prevalecer por todo o mundo antes da destruição de Jerusalém, segundo a profecia de Cristo", "motivo": "o autor liga a “instante necessidade” à destruição de Jerusalém"}
+    {"v": "10", "secao": 0, "tema": "inspiração", "trecho": "Em ambos os casos, igualmente, as coisas escritas são inspiradas pelo Espírito de Deus, “mas não todas para todos os tempos, nem todas sobre as verdades primárias da fé” [ALFORD]."},
+    {"v": "14", "secao": 3, "tema": "batismo", "trecho": "mas onde um dos pais é crente, os filhos são considerados não estranhos, mas admissíveis, mesmo na infância, como participantes da aliança cristã"},
+    {"v": "14", "secao": 3, "tema": "batismo", "trecho": "O batismo de crianças substituiu tacitamente a circuncisão das crianças"},
+    {"v": "14", "secao": 3, "tema": "batismo", "trecho": "Os anabatistas querem que adiemos o batismo até a maturidade, já que a criança não pode entender a natureza dele."},
+    {"v": "14", "secao": 3, "tema": "sábado", "trecho": "assim como o domingo cristão, o dia do Senhor, substituiu gradualmente o sábado judaico"},
+    {"v": "17", "secao": 0, "tema": "eleição", "trecho": "“Como o Senhor repartiu a cada um, como Deus chamou a cada um, assim ande”"},
+    {"v": "25", "secao": 0, "tema": "inspiração", "trecho": "O Senhor me inspira neste caso a vos dar apenas uma recomendação, que sois livres para adotar ou rejeitar, não uma ordem positiva."},
+    {"v": "25", "secao": 0, "tema": "inspiração", "trecho": "Paulo, pelo Espírito, revoga o mandamento de Deus do Antigo Testamento de despedir as mulheres estrangeiras"},
+    {"v": "26", "secao": 3, "tema": "escatologia", "trecho": "e que haviam de prevalecer por todo o mundo antes da destruição de Jerusalém, segundo a profecia de Cristo"}
   ]
 }

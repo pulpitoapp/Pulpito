@@ -135,13 +135,13 @@
     {"titulo": "Mas", "original": "", "texto": "Os manuscritos mais antigos trazem “porque”, o que concorda com “servi” etc. ({{Col.3.24}}), a leitura mais antiga: o “porque” aqui dá um motivo para obedecer ao preceito. Ele se dirige aos escravos: Servi ao Senhor Cristo e deixai as vossas injustiças nas mãos dele, para que as corrija: (traduza) “Porque aquele que faz injustiça receberá de volta a injustiça que fez (por justa retribuição na mesma espécie), e não há acepção de pessoas” com o grande Juiz no dia do Senhor. Ele não favorece o senhor mais do que o escravo ({{Rev.6.15}})."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 0, "tema": "batismo", "trecho": "(a saber, na vossa conversão e no vosso batismo, {{Rom.6.4}})", "motivo": "o autor liga a ressurreição com Cristo à conversão e ao batismo"},
-    {"v": "3", "secao": 2, "tema": "predestinação", "trecho": "A nossa “vida” está “reservada” para nós em Deus ({{Col.1.5}}) e está assegurada pelo decreto daquele que é invisível ao mundo ({{2Ti.4.8}}).", "motivo": "a vida do crente assegurada por decreto divino (pode sugerir perseverança garantida)"},
-    {"v": "4", "secao": 1, "tema": "escatologia", "trecho": "A Igreja verdadeira será visível como Igreja perfeita e reinante quando Cristo for visivelmente manifestado como a sua Cabeça reinante.", "motivo": "posição sobre a Igreja reinante e o reino milenar, com polêmica contra Roma e o papado"},
-    {"v": "11", "secao": 1, "tema": "escatologia", "trecho": "Na vinda de Cristo, quando Satanás já não dominar a carne e o mundo, as nações na carne e o mundo, em felicidade milenar, serão súditos voluntários de Cristo e dos seus santos glorificados", "motivo": "pré-milenarismo: primeira ressurreição e nações em felicidade milenar"},
-    {"v": "11", "secao": 1, "tema": "Israel", "trecho": "Tão expressamente quanto a Escritura abole agora a distinção entre judeu e grego quanto aos privilégios religiosos, assim também prediz expressamente que, na nova ordem de coisas que há de vir, Israel será a primeira das nações cristãs", "motivo": "Israel como Igreja central do mundo cristianizado no milênio"},
-    {"v": "11", "secao": 4, "tema": "ofensivo", "trecho": "O cristianismo comunica aos mais incivilizados a única fonte de cultura social e moral sadia.", "motivo": "expressões depreciativas sobre povos (“rude cita”, “incivilizados”)"},
-    {"v": "12", "secao": 0, "tema": "predestinação", "trecho": "A eleição desde a eternidade precede a santificação no tempo; os santificados, sentindo o amor de Deus, imitam-no [BENGEL].", "motivo": "eleição desde a eternidade"},
-    {"v": "15", "secao": 0, "tema": "cristologia", "trecho": "Portanto, Cristo é Deus.", "motivo": "afirmação da divindade de Cristo a partir da variante textual"}
+    {"v": "1", "secao": 0, "tema": "batismo", "trecho": "(a saber, na vossa conversão e no vosso batismo, {{Rom.6.4}})"},
+    {"v": "3", "secao": 2, "tema": "predestinação", "trecho": "A nossa “vida” está “reservada” para nós em Deus ({{Col.1.5}}) e está assegurada pelo decreto daquele que é invisível ao mundo ({{2Ti.4.8}})."},
+    {"v": "4", "secao": 1, "tema": "escatologia", "trecho": "A Igreja verdadeira será visível como Igreja perfeita e reinante quando Cristo for visivelmente manifestado como a sua Cabeça reinante."},
+    {"v": "11", "secao": 1, "tema": "escatologia", "trecho": "Na vinda de Cristo, quando Satanás já não dominar a carne e o mundo, as nações na carne e o mundo, em felicidade milenar, serão súditos voluntários de Cristo e dos seus santos glorificados"},
+    {"v": "11", "secao": 1, "tema": "Israel", "trecho": "Tão expressamente quanto a Escritura abole agora a distinção entre judeu e grego quanto aos privilégios religiosos, assim também prediz expressamente que, na nova ordem de coisas que há de vir, Israel será a primeira das nações cristãs"},
+    {"v": "11", "secao": 4, "tema": "ofensivo", "trecho": "O cristianismo comunica aos mais incivilizados a única fonte de cultura social e moral sadia."},
+    {"v": "12", "secao": 0, "tema": "predestinação", "trecho": "A eleição desde a eternidade precede a santificação no tempo; os santificados, sentindo o amor de Deus, imitam-no [BENGEL]."},
+    {"v": "15", "secao": 0, "tema": "cristologia", "trecho": "Portanto, Cristo é Deus."}
   ]
 }

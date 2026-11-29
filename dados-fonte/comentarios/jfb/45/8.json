@@ -66,10 +66,10 @@
     {"titulo": "nunca mais comerei carne", "original": "", "texto": "Para garantir que eu evite a carne sacrificada aos ídolos, eu me absteria de toda espécie de carne, para não ser pedra de tropeço para o meu irmão."}
   ]},
   "_atencao": [
-    {"v": "3", "secao": 2, "tema": "eleição", "trecho": "Amar a Deus é conhecer a Deus; e aquele que assim conhece a Deus foi primeiro conhecido por Deus", "motivo": "o conhecimento prévio de Deus como fonte do amor do crente"},
-    {"v": "6", "secao": 2, "tema": "cristologia", "trecho": "Tão inteiramente o Pai e o Filho são um", "motivo": "afirmação sobre a unidade do Pai e do Filho"},
-    {"v": "11", "secao": 0, "tema": "perda da salvação", "trecho": "O irmão fraco perde a sua fé e, se não a recuperar, a sua salvação [BENGEL]", "motivo": "o autor afirma que o irmão pode perder a fé e a salvação"},
-    {"v": "11", "secao": 1, "tema": "expiação", "trecho": "Note-se aqui que não é argumento contra o dogma de que Cristo morreu por todos, até pelos que perecem, dizer que assim Ele teria morrido em vão por muitos.", "motivo": "o autor defende a expiação universal (Cristo morreu por todos, até pelos que perecem)"},
-    {"v": "11", "secao": 1, "tema": "predestinação", "trecho": "O ingrediente mais terrível do seu cálice será que poderiam ter sido salvos, mas não quiseram: Cristo morreu para redimir até a eles.", "motivo": "o autor afirma que os perdidos poderiam ter sido salvos, mas recusaram"}
+    {"v": "3", "secao": 2, "tema": "eleição", "trecho": "Amar a Deus é conhecer a Deus; e aquele que assim conhece a Deus foi primeiro conhecido por Deus"},
+    {"v": "6", "secao": 2, "tema": "cristologia", "trecho": "Tão inteiramente o Pai e o Filho são um"},
+    {"v": "11", "secao": 0, "tema": "perda da salvação", "trecho": "O irmão fraco perde a sua fé e, se não a recuperar, a sua salvação [BENGEL]"},
+    {"v": "11", "secao": 1, "tema": "expiação", "trecho": "Note-se aqui que não é argumento contra o dogma de que Cristo morreu por todos, até pelos que perecem, dizer que assim Ele teria morrido em vão por muitos."},
+    {"v": "11", "secao": 1, "tema": "predestinação", "trecho": "O ingrediente mais terrível do seu cálice será que poderiam ter sido salvos, mas não quiseram: Cristo morreu para redimir até a eles."}
   ]
 }

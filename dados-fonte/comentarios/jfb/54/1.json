@@ -115,15 +115,15 @@
     {"titulo": "bem o sabes", "original": "", "texto": "Antes, segundo o grego: “Tu sabes melhor” (do que eu te poderia dizer, visto que és mais residente habitual de Éfeso)."}
   ]},
   "_atencao": [
-    {"v": "3", "secao": 1, "tema": "escatologia", "trecho": "quando o aceitarem, o coração dos filhos estará apenas voltando à fé de seus pais", "motivo": "o autor prevê a futura conversão dos judeus a Cristo (Israel)"},
-    {"v": "6", "secao": 2, "tema": "dons", "trecho": "A graça espiritual recebida para o seu ofício ministerial, ou na sua ordenação original, ou na sua consagração ao ofício particular de superintender a Igreja de Éfeso", "motivo": "o autor entende o “dom de Deus” como graça conferida na ordenação"},
-    {"v": "6", "secao": 3, "tema": "sacramentos", "trecho": "Assim também, nas ordenações feitas por um bispo em nossos dias, ele realiza o ato principal; os presbíteros se unem a ele na imposição das mãos.", "motivo": "o autor usa o texto para apoiar a ordenação episcopal de sua igreja"},
-    {"v": "7", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "O “poder” é o acompanhamento invariável do dom do Espírito Santo.", "motivo": "afirmação sobre o dom do Espírito Santo e o poder"},
-    {"v": "7", "secao": 2, "tema": "dons", "trecho": "Estes três dons são preferíveis a quaisquer poderes miraculosos que sejam.", "motivo": "o autor compara os dons com os poderes miraculosos"},
-    {"v": "9", "secao": 0, "tema": "predestinação", "trecho": "precede o seu efetivo “chamado” de nós no tempo devido, com um chamado tornado eficaz para nós pelo Espírito Santo", "motivo": "o autor fala de salvação no propósito eterno anterior ao chamado e de chamado “eficaz”"},
-    {"v": "9", "secao": 2, "tema": "predestinação", "trecho": "Não tendo em conta as nossas obras na sua eleição e no seu chamado da graça", "motivo": "eleição e chamado da graça"},
-    {"v": "9", "secao": 3, "tema": "predestinação", "trecho": "mas inteiramente por causa do seu amor gratuito e eletivo [TEODORETO e CALVINO]", "motivo": "eleição pelo amor gratuito de Deus, citando Calvino"},
-    {"v": "9", "secao": 5, "tema": "predestinação", "trecho": "Sendo os crentes considerados por Deus como estando NELE, com quem o Pai faz a aliança da salvação", "motivo": "aliança eterna da salvação entre o Pai e Cristo em favor dos crentes"},
-    {"v": "14", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "O Espírito que habita em nós nos capacita a guardar, contra os ladrões da alma, o depósito da sua palavra que Deus nos confiou.", "motivo": "o Espírito que habita no crente e o capacita"}
+    {"v": "3", "secao": 1, "tema": "escatologia", "trecho": "quando o aceitarem, o coração dos filhos estará apenas voltando à fé de seus pais"},
+    {"v": "6", "secao": 2, "tema": "dons", "trecho": "A graça espiritual recebida para o seu ofício ministerial, ou na sua ordenação original, ou na sua consagração ao ofício particular de superintender a Igreja de Éfeso"},
+    {"v": "6", "secao": 3, "tema": "sacramentos", "trecho": "Assim também, nas ordenações feitas por um bispo em nossos dias, ele realiza o ato principal; os presbíteros se unem a ele na imposição das mãos."},
+    {"v": "7", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "O “poder” é o acompanhamento invariável do dom do Espírito Santo."},
+    {"v": "7", "secao": 2, "tema": "dons", "trecho": "Estes três dons são preferíveis a quaisquer poderes miraculosos que sejam."},
+    {"v": "9", "secao": 0, "tema": "predestinação", "trecho": "precede o seu efetivo “chamado” de nós no tempo devido, com um chamado tornado eficaz para nós pelo Espírito Santo"},
+    {"v": "9", "secao": 2, "tema": "predestinação", "trecho": "Não tendo em conta as nossas obras na sua eleição e no seu chamado da graça"},
+    {"v": "9", "secao": 3, "tema": "predestinação", "trecho": "mas inteiramente por causa do seu amor gratuito e eletivo [TEODORETO e CALVINO]"},
+    {"v": "9", "secao": 5, "tema": "predestinação", "trecho": "Sendo os crentes considerados por Deus como estando NELE, com quem o Pai faz a aliança da salvação"},
+    {"v": "14", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "O Espírito que habita em nós nos capacita a guardar, contra os ladrões da alma, o depósito da sua palavra que Deus nos confiou."}
   ]
 }

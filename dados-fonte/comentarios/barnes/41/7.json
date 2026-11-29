@@ -104,8 +104,8 @@
     {"titulo": "A tua fé te salvou; vai-te em paz", "original": "", "texto": "{{Mrk.5.34}}."}
   ]},
   "_atencao": [
-    {"v": "11", "secao": 0, "tema": "ofensivo", "trecho": "entre as quais moram algumas famílias de muçulmanos fanáticos.", "motivo": "citação de Thomson com expressão depreciativa sobre muçulmanos"},
-    {"v": "12", "secao": 1, "tema": "ciencia", "trecho": "As emanações dos cadáveres são extremamente insalubres.", "motivo": "teoria dos miasmas apresentada como fato"},
-    {"v": "30", "secao": 1, "tema": "predestinação", "trecho": "Os homens não podem frustrar os propósitos reais de Deus, mas podem desprezar as suas mensagens, podem violar os seus mandamentos e, assim, podem rejeitar o conselho que ele lhes dá", "motivo": "distingue decretos de Deus e vontade revelada; afirma que o homem pode rejeitar o conselho de Deus"}
+    {"v": "11", "secao": 0, "tema": "ofensivo", "trecho": "entre as quais moram algumas famílias de muçulmanos fanáticos."},
+    {"v": "12", "secao": 1, "tema": "ciencia", "trecho": "As emanações dos cadáveres são extremamente insalubres."},
+    {"v": "30", "secao": 1, "tema": "predestinação", "trecho": "Os homens não podem frustrar os propósitos reais de Deus, mas podem desprezar as suas mensagens, podem violar os seus mandamentos e, assim, podem rejeitar o conselho que ele lhes dá"}
   ]
 }

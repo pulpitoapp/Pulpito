@@ -121,11 +121,11 @@
     {"titulo": "A graça seja convosco", "original": "", "texto": "No plural, nos manuscritos mais antigos: “CONVOSCO”, isto é, contigo e com os membros da igreja de Éfeso e das igrejas vizinhas."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 5, "tema": "escatologia", "trecho": "Que há de ser estabelecido na sua vinda, quando esperamos reinar com ele. O seu reino é real agora, mas não visível. Então será ao mesmo tempo real e visível", "motivo": "o reino visível de Cristo estabelecido na sua vinda"},
-    {"v": "2", "secao": 0, "tema": "ceia", "trecho": "então se oferecem pão, vinho e água; o presidente igualmente ora e dá graças, e o povo assente solenemente, dizendo: Amém”.", "motivo": "descrição da celebração da ceia no culto primitivo (Justino), com pão, vinho e água"},
-    {"v": "8", "secao": 2, "tema": "expiação", "trecho": "“Tão grande é a bondade de Deus para com os homens, que ele quer que as obras deles sejam méritos, embora sejam meramente dons seus” [PAPA CELESTINO I, <i>Epistles</i> (Cartas), 12].", "motivo": "citação de um papa sobre as obras como “méritos”, junto à justificação pelos méritos de Cristo"},
-    {"v": "8", "secao": 4, "tema": "escatologia", "trecho": "Os participantes da primeira ressurreição podem receber uma coroa também no último dia", "motivo": "distinção entre a primeira ressurreição e o último dia"},
-    {"v": "8", "secao": 4, "tema": "escatologia", "trecho": "Os primeiros, a Igreja eleita que reina com Cristo no milênio, são menos numerosos do que os últimos.", "motivo": "posição pré-milenista: a Igreja eleita reina com Cristo no milênio"},
-    {"v": "20", "secao": 0, "tema": "dons", "trecho": "Paulo não tinha o poder de curar à sua vontade ({{Act.19.12}}), mas conforme o Senhor lho permitia.", "motivo": "afirmação sobre o exercício do dom de cura"}
+    {"v": "1", "secao": 5, "tema": "escatologia", "trecho": "Que há de ser estabelecido na sua vinda, quando esperamos reinar com ele. O seu reino é real agora, mas não visível. Então será ao mesmo tempo real e visível"},
+    {"v": "2", "secao": 0, "tema": "ceia", "trecho": "então se oferecem pão, vinho e água; o presidente igualmente ora e dá graças, e o povo assente solenemente, dizendo: Amém”."},
+    {"v": "8", "secao": 2, "tema": "expiação", "trecho": "“Tão grande é a bondade de Deus para com os homens, que ele quer que as obras deles sejam méritos, embora sejam meramente dons seus” [PAPA CELESTINO I, <i>Epistles</i> (Cartas), 12]."},
+    {"v": "8", "secao": 4, "tema": "escatologia", "trecho": "Os participantes da primeira ressurreição podem receber uma coroa também no último dia"},
+    {"v": "8", "secao": 4, "tema": "escatologia", "trecho": "Os primeiros, a Igreja eleita que reina com Cristo no milênio, são menos numerosos do que os últimos."},
+    {"v": "20", "secao": 0, "tema": "dons", "trecho": "Paulo não tinha o poder de curar à sua vontade ({{Act.19.12}}), mas conforme o Senhor lho permitia."}
   ]
 }

@@ -140,11 +140,11 @@
     {"titulo": "rogaram-lhe que ficasse com eles por alguns dias", "original": "", "texto": "“Dias de ouro” [BENGEL], passados, sem dúvida, em refrescante comunhão cristã, e em transmitir e receber ensino mais completo sobre os vários tópicos do discurso do apóstolo."}
   ]},
   "_atencao": [
-    {"v": "25", "secao": 1, "tema": "escatologia", "trecho": "“Os que pretendem ter sucedido a Pedro não imitaram esta parte da sua conduta” [ALFORD] (nisso apenas confirmando {{2Th.2.4}}; e cf. {{Rev.19.10}}; {{Rev.22.9}}).", "motivo": "o autor identifica implicitamente o papado com o “homem do pecado” de 2Ts 2:4"},
-    {"v": "35", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "ele envia Pedro, não para ser o instrumento da sua conversão, como isto muito frequentemente é chamado, mas simplesmente para “lhe declarar mais pontualmente o caminho de Deus”", "motivo": "o autor sustenta que Cornélio já era um crente aprovado por Deus antes de ouvir o evangelho"},
-    {"v": "38", "secao": 1, "tema": "cristologia", "trecho": "Pois não é à sua unção para a santidade pessoal na encarnação que se faz referência — como muitos dos Pais e alguns modernos o entendem —, mas à sua investidura com as insígnias do ofício messiânico", "motivo": "o autor situa a unção de Jesus com o Espírito no batismo, como investidura messiânica"},
-    {"v": "44", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "Com manifestação visível e audível ({{Act.10.46}}).", "motivo": "derramamento do Espírito sobre os gentios com manifestação visível e audível"},
-    {"v": "46", "secao": 0, "tema": "dons", "trecho": "Assim como no dia de Pentecostes não foi um milagre vazio, não um mero falar línguas estrangeiras, mas a expressão das “grandezas de Deus” em línguas para eles desconhecidas ({{Act.2.11}}), assim também aqui", "motivo": "o autor interpreta o dom de línguas como fala em idiomas desconhecidos dos falantes"},
-    {"v": "46", "secao": 1, "tema": "batismo", "trecho": "que objeção pode haver para admiti-los, pelo selo do batismo, à plena comunhão da Igreja?", "motivo": "relação entre o recebimento do Espírito Santo e o batismo nas águas como selo e entrada na comunhão da Igreja"}
+    {"v": "25", "secao": 1, "tema": "escatologia", "trecho": "“Os que pretendem ter sucedido a Pedro não imitaram esta parte da sua conduta” [ALFORD] (nisso apenas confirmando {{2Th.2.4}}; e cf. {{Rev.19.10}}; {{Rev.22.9}})."},
+    {"v": "35", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "ele envia Pedro, não para ser o instrumento da sua conversão, como isto muito frequentemente é chamado, mas simplesmente para “lhe declarar mais pontualmente o caminho de Deus”"},
+    {"v": "38", "secao": 1, "tema": "cristologia", "trecho": "Pois não é à sua unção para a santidade pessoal na encarnação que se faz referência — como muitos dos Pais e alguns modernos o entendem —, mas à sua investidura com as insígnias do ofício messiânico"},
+    {"v": "44", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "Com manifestação visível e audível ({{Act.10.46}})."},
+    {"v": "46", "secao": 0, "tema": "dons", "trecho": "Assim como no dia de Pentecostes não foi um milagre vazio, não um mero falar línguas estrangeiras, mas a expressão das “grandezas de Deus” em línguas para eles desconhecidas ({{Act.2.11}}), assim também aqui"},
+    {"v": "46", "secao": 1, "tema": "batismo", "trecho": "que objeção pode haver para admiti-los, pelo selo do batismo, à plena comunhão da Igreja?"}
   ]
 }

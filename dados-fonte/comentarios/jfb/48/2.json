@@ -124,14 +124,14 @@
     {"titulo": "no", "original": "", "texto": "No grego, “no Espírito”. Deus, pelo seu Espírito nos crentes, tem-nos como sua morada ({{1Co.3.16-17}}; {{1Co.6.19}}; {{2Co.6.16}})."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 2, "tema": "predestinação", "trecho": "Um cadáver vivo: sem a presença graciosa do Espírito de Deus na alma, e assim incapaz de pensar, querer ou fazer qualquer coisa santa.", "motivo": "incapacidade total do homem natural de querer o bem"},
-    {"v": "2", "secao": 1, "tema": "escatologia", "trecho": "A ascensão de Cristo parece ter lançado Satanás fora do céu ({{Rev.12.5}}, {{Rev.12.9-10}}, {{Rev.12.12-13}}), onde até então ele fora o acusador dos irmãos ({{Job.1.6-11}}).", "motivo": "interpretação de Apocalipse 12 aplicada à ascensão"},
-    {"v": "2", "secao": 1, "tema": "escatologia", "trecho": "Mas uma poderosa purificação do ar será efetuada pela vinda de Cristo” [AUBERLEN], pois Satanás será preso ({{Rev.12.12-13}}, {{Rev.12.15}}, {{Rev.12.17}}; {{Rev.20.2-3}}).", "motivo": "prisão de Satanás na vinda de Cristo (Apocalipse 20)"},
-    {"v": "5", "secao": 3, "tema": "perda da salvação", "trecho": "A salvação, para o cristão, não é coisa a ser esperada no futuro, mas já realizada ({{1Jn.3.14}}).", "motivo": "salvação apresentada como estado já realizado; pode sugerir segurança garantida"},
-    {"v": "8", "secao": 2, "tema": "predestinação", "trecho": "O início, assim como o aumento, da fé vem do Espírito de Deus, não só por uma proposição externa da palavra, mas por uma iluminação interior na alma [PEARSON].", "motivo": "a fé como dom do Espírito; equilibrado logo depois com os meios de que o homem deve fazer uso"},
-    {"v": "10", "secao": 3, "tema": "predestinação", "trecho": "Deus assinala de antemão, nos seus propósitos, para cada um, as boas obras particulares, e o tempo e o modo que ele julga melhores.", "motivo": "preordenação das boas obras de cada crente"},
-    {"v": "14", "secao": 1, "tema": "tipologia", "trecho": "O seu título “Siló” significa o mesmo ({{Gen.49.10}}).", "motivo": "Siló de Gênesis 49 aplicado a Cristo"},
-    {"v": "18", "secao": 0, "tema": "ceia/sacramentos", "trecho": "Ele é também fatal para a teoria de sacerdotes sacrificadores no evangelho, só por meio dos quais o povo poderia aproximar-se de Deus.", "motivo": "o autor rejeita o sacerdócio sacramental"},
-    {"v": "20", "secao": 1, "tema": "tipologia", "trecho": "As preciosas pedras de fundamento do templo ({{1Ki.5.17}}) tipificavam a mesma verdade (compare {{Jer.51.26}}).", "motivo": "pedras do templo como figura de Cristo e da Igreja"}
+    {"v": "1", "secao": 2, "tema": "predestinação", "trecho": "Um cadáver vivo: sem a presença graciosa do Espírito de Deus na alma, e assim incapaz de pensar, querer ou fazer qualquer coisa santa."},
+    {"v": "2", "secao": 1, "tema": "escatologia", "trecho": "A ascensão de Cristo parece ter lançado Satanás fora do céu ({{Rev.12.5}}, {{Rev.12.9-10}}, {{Rev.12.12-13}}), onde até então ele fora o acusador dos irmãos ({{Job.1.6-11}})."},
+    {"v": "2", "secao": 1, "tema": "escatologia", "trecho": "Mas uma poderosa purificação do ar será efetuada pela vinda de Cristo” [AUBERLEN], pois Satanás será preso ({{Rev.12.12-13}}, {{Rev.12.15}}, {{Rev.12.17}}; {{Rev.20.2-3}})."},
+    {"v": "5", "secao": 3, "tema": "perda da salvação", "trecho": "A salvação, para o cristão, não é coisa a ser esperada no futuro, mas já realizada ({{1Jn.3.14}})."},
+    {"v": "8", "secao": 2, "tema": "predestinação", "trecho": "O início, assim como o aumento, da fé vem do Espírito de Deus, não só por uma proposição externa da palavra, mas por uma iluminação interior na alma [PEARSON]."},
+    {"v": "10", "secao": 3, "tema": "predestinação", "trecho": "Deus assinala de antemão, nos seus propósitos, para cada um, as boas obras particulares, e o tempo e o modo que ele julga melhores."},
+    {"v": "14", "secao": 1, "tema": "tipologia", "trecho": "O seu título “Siló” significa o mesmo ({{Gen.49.10}})."},
+    {"v": "18", "secao": 0, "tema": "ceia/sacramentos", "trecho": "Ele é também fatal para a teoria de sacerdotes sacrificadores no evangelho, só por meio dos quais o povo poderia aproximar-se de Deus."},
+    {"v": "20", "secao": 1, "tema": "tipologia", "trecho": "As preciosas pedras de fundamento do templo ({{1Ki.5.17}}) tipificavam a mesma verdade (compare {{Jer.51.26}})."}
   ]
 }

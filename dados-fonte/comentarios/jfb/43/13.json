@@ -183,13 +183,13 @@
     {"titulo": "estavam cheios de alegria e do Espírito Santo", "original": "", "texto": "O qual não somente os elevou acima da vergonha e do medo, como discípulos declarados do Senhor Jesus, mas os encheu de emoções santas e elevadas."}
   ]},
   "_atencao": [
-    {"v": "2", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "Assim como a personalidade do Espírito Santo é manifesta por esta linguagem, a sua suprema divindade aparecerá igualmente, comparando-a com {{Heb.5.4}}.", "motivo": "o autor afirma a personalidade e a divindade do Espírito Santo a partir do chamado de Barnabé e Saulo"},
-    {"v": "2", "secao": 2, "tema": "dons", "trecho": "Por meio de alguns dos profetas mencionados em {{Act.13.1}}.", "motivo": "o autor entende que o Espírito falou por meio de profecia na igreja"},
-    {"v": "3", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "Com o duplo chamado — do Espírito primeiro, e depois da Igreja.", "motivo": "o autor estabelece como princípio permanente que a nomeação para ofícios sagrados vem do Espírito e depois da Igreja"},
-    {"v": "33", "secao": 3, "tema": "cristologia", "trecho": "É contra todo o sentido do Novo Testamento atribuir a origem da filiação de Cristo à sua ressurreição.", "motivo": "o autor defende a filiação eterna e essencial do Filho"},
-    {"v": "36", "secao": 0, "tema": "tipologia", "trecho": "Davi, portanto (argumenta o apóstolo), não podia ser o objeto da sua própria predição, que teve o seu cumprimento próprio somente na ressurreição do corpo incorrupto do Filho de Deus", "motivo": "o autor nega que {{Psa.16.10}} se refira propriamente a Davi, aplicando-o só a Cristo"},
-    {"v": "45", "secao": 2, "tema": "ofensivo", "trecho": "Não há nada mais terrível do que a fúria judaica e a execração do nome de Jesus de Nazaré, quando completamente despertadas.", "motivo": "generalização negativa sobre os judeus"},
-    {"v": "48", "secao": 2, "tema": "predestinação", "trecho": "que uma ordenação divina para a vida eterna é a causa, e não o efeito, do crer de qualquer homem.", "motivo": "o autor afirma eleição incondicional como causa da fé"},
-    {"v": "52", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "O qual não somente os elevou acima da vergonha e do medo, como discípulos declarados do Senhor Jesus, mas os encheu de emoções santas e elevadas.", "motivo": "o autor descreve a obra do Espírito Santo nos discípulos perseguidos"}
+    {"v": "2", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "Assim como a personalidade do Espírito Santo é manifesta por esta linguagem, a sua suprema divindade aparecerá igualmente, comparando-a com {{Heb.5.4}}."},
+    {"v": "2", "secao": 2, "tema": "dons", "trecho": "Por meio de alguns dos profetas mencionados em {{Act.13.1}}."},
+    {"v": "3", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "Com o duplo chamado — do Espírito primeiro, e depois da Igreja."},
+    {"v": "33", "secao": 3, "tema": "cristologia", "trecho": "É contra todo o sentido do Novo Testamento atribuir a origem da filiação de Cristo à sua ressurreição."},
+    {"v": "36", "secao": 0, "tema": "tipologia", "trecho": "Davi, portanto (argumenta o apóstolo), não podia ser o objeto da sua própria predição, que teve o seu cumprimento próprio somente na ressurreição do corpo incorrupto do Filho de Deus"},
+    {"v": "45", "secao": 2, "tema": "ofensivo", "trecho": "Não há nada mais terrível do que a fúria judaica e a execração do nome de Jesus de Nazaré, quando completamente despertadas."},
+    {"v": "48", "secao": 2, "tema": "predestinação", "trecho": "que uma ordenação divina para a vida eterna é a causa, e não o efeito, do crer de qualquer homem."},
+    {"v": "52", "secao": 1, "tema": "obra do Espírito Santo", "trecho": "O qual não somente os elevou acima da vergonha e do medo, como discípulos declarados do Senhor Jesus, mas os encheu de emoções santas e elevadas."}
   ]
 }

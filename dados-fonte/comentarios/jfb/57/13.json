@@ -145,11 +145,11 @@
     {"titulo": "A graça seja com todos vós", "original": "", "texto": "A saudação característica de Paulo em cada uma das suas outras treze epístolas, como ele mesmo diz, {{1Co.16.21}}; {{1Co.16.23}}; {{Col.4.18}}; {{2Th.3.17}}. Não se encontra em nenhuma epístola escrita por outro apóstolo durante a vida de Paulo. É usada em {{Rev.22.21}}, escrito posteriormente, e em CLEMENTE DE ROMA. Sendo conhecida como o seu distintivo, não é usada por outros enquanto ele vive. O grego aqui é: “A graça (a saber, de nosso Senhor Jesus Cristo) seja com todos vós”."}
   ]},
   "_atencao": [
-    {"v": "10", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Que na Ceia do Senhor não se entende um comer literal do sacrifício de Cristo, mas um comer espiritual, vê-se comparando {{Heb.13.9}} com {{Heb.13.10}}: “com GRAÇA, NÃO com MANJARES”.", "motivo": "o autor define a natureza da Ceia do Senhor (comer espiritual; a mesa representa o altar, a cruz)"},
-    {"v": "11", "secao": 0, "tema": "tipologia", "trecho": "do qual a sua crucificação fora da porta de Jerusalém é um tipo.", "motivo": "os corpos das vítimas queimados fora do arraial como figura de Cristo padecendo fora da porta"},
-    {"v": "12", "secao": 0, "tema": "tipologia", "trecho": "Para que o Antítipo cumprisse o tipo.", "motivo": "Cristo como antítipo das ofertas pelo pecado queimadas fora do arraial"},
-    {"v": "13", "secao": 1, "tema": "tipologia", "trecho": "um vivo tipo do que os hebreus deviam fazer, a saber, sair do culto carnal da Jerusalém terrena para adorar a Deus em Cristo em espírito;", "motivo": "o tabernáculo levado para fora do arraial ({{Exo.33.7}}) como tipo"},
-    {"v": "20", "secao": 3, "tema": "obra do Espírito Santo", "trecho": "O seu ofício, como o Ungido do Espírito, fazendo dele o meio de nos comunicar o Espírito, a santa unção que desce da Cabeça sobre os membros (compare {{Act.2.36}}).", "motivo": "o autor trata de Cristo como o meio de comunicar o Espírito aos crentes"},
-    {"v": "20", "secao": 5, "tema": "tipologia", "trecho": "primariamente Moisés, antitipicamente Cristo;", "motivo": "Moisés, pastor das ovelhas, como figura de Cristo"}
+    {"v": "10", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Que na Ceia do Senhor não se entende um comer literal do sacrifício de Cristo, mas um comer espiritual, vê-se comparando {{Heb.13.9}} com {{Heb.13.10}}: “com GRAÇA, NÃO com MANJARES”."},
+    {"v": "11", "secao": 0, "tema": "tipologia", "trecho": "do qual a sua crucificação fora da porta de Jerusalém é um tipo."},
+    {"v": "12", "secao": 0, "tema": "tipologia", "trecho": "Para que o Antítipo cumprisse o tipo."},
+    {"v": "13", "secao": 1, "tema": "tipologia", "trecho": "um vivo tipo do que os hebreus deviam fazer, a saber, sair do culto carnal da Jerusalém terrena para adorar a Deus em Cristo em espírito;"},
+    {"v": "20", "secao": 3, "tema": "obra do Espírito Santo", "trecho": "O seu ofício, como o Ungido do Espírito, fazendo dele o meio de nos comunicar o Espírito, a santa unção que desce da Cabeça sobre os membros (compare {{Act.2.36}})."},
+    {"v": "20", "secao": 5, "tema": "tipologia", "trecho": "primariamente Moisés, antitipicamente Cristo;"}
   ]
 }

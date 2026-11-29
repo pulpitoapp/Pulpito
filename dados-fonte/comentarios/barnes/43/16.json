@@ -189,13 +189,13 @@
     {"titulo":"E partiram","original":"","texto":"Isto é, Paulo e Silas partiram. Parece provável que Lucas e Timóteo tenham ficado em Filipos, ou, pelo menos, não acompanharam Paulo e Silas. Pois Lucas, que em {{Act.16.10}} usa a primeira pessoa e fala de si mesmo como estando com Paulo e Silas, fala deles agora na terceira pessoa, dando a entender que não esteve com eles até que Paulo chegou a Trôade, onde Lucas se juntou a ele vindo de Filipos, {{Act.20.5-6}}. Em {{Act.17.14}}, também, Timóteo é mencionado como estando em Bereia em companhia de Silas, do que se vê que ele não acompanhou Paulo e Silas a Tessalônica. Cf. {{Act.17.1}}, {{Act.17.4}}. Paulo e Silas, quando partiram de Filipos, foram para Tessalônica, {{Act.17.1}}."}
   ]},
   "_atencao": [
-    {"v":"6","secao":2,"trecho":"Provavelmente por uma revelação direta.","tema":"obra do Espírito Santo","motivo":"o autor interpreta a proibição do Espírito Santo como provável revelação direta"},
-    {"v":"15","secao":1,"trecho":"E o caso é um daqueles que fornecem forte prova presuntiva de que este foi um exemplo de batismo de família ou de crianças.","tema":"batismo","motivo":"o autor usa o texto como prova do batismo de crianças"},
-    {"v":"15","secao":1,"trecho":"É exatamente o tipo de relato que hoje se faria de uma casa ou família que fosse batizada com base na fé do pai ou da mãe.","tema":"batismo","motivo":"defende batismo da família com base na fé dos pais"},
-    {"v":"31","secao":1,"trecho":"Pode estar implícito aqui que se pode esperar que a fé de um pai seja o meio da salvação da sua família.","tema":"batismo","motivo":"fé do pai como meio de salvação da família (ligado ao batismo de família)"},
-    {"v":"32","secao":0,"trecho":"e depois batizaram a família inteira.","tema":"batismo","motivo":"batismo de toda a família, velhos e moços"},
-    {"v":"33","secao":0,"trecho":"embora os apóstolos tivessem o dom de milagres, não o exerciam em relação aos seus próprios sofrimentos","tema":"dons","motivo":"afirmação sobre o uso do dom de milagres pelos apóstolos"},
-    {"v":"33","secao":2,"trecho":"Todas as circunstâncias nos levam a supor que não foi por imersão.","tema":"batismo","motivo":"o autor nega que o batismo do carcereiro tenha sido por imersão"},
-    {"v":"34","secao":2,"trecho":"o batismo parece ter sido realizado por causa da fé do chefe da família.","tema":"batismo","motivo":"batismo da família com base na fé do chefe da casa"}
+    {"v":"6","secao":2,"trecho":"Provavelmente por uma revelação direta.","tema":"obra do Espírito Santo"},
+    {"v":"15","secao":1,"trecho":"E o caso é um daqueles que fornecem forte prova presuntiva de que este foi um exemplo de batismo de família ou de crianças.","tema":"batismo"},
+    {"v":"15","secao":1,"trecho":"É exatamente o tipo de relato que hoje se faria de uma casa ou família que fosse batizada com base na fé do pai ou da mãe.","tema":"batismo"},
+    {"v":"31","secao":1,"trecho":"Pode estar implícito aqui que se pode esperar que a fé de um pai seja o meio da salvação da sua família.","tema":"batismo"},
+    {"v":"32","secao":0,"trecho":"e depois batizaram a família inteira.","tema":"batismo"},
+    {"v":"33","secao":0,"trecho":"embora os apóstolos tivessem o dom de milagres, não o exerciam em relação aos seus próprios sofrimentos","tema":"dons"},
+    {"v":"33","secao":2,"trecho":"Todas as circunstâncias nos levam a supor que não foi por imersão.","tema":"batismo"},
+    {"v":"34","secao":2,"trecho":"o batismo parece ter sido realizado por causa da fé do chefe da família.","tema":"batismo"}
   ]
 }

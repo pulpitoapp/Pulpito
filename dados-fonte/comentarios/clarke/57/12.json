@@ -120,18 +120,18 @@
     {"titulo": "Porque o nosso Deus é um fogo consumidor", "original": "", "texto": "O apóstolo cita {{Deu.4.24}}, e, ao fazê-lo, ensina-nos esta grande verdade: que o pecado sob o Evangelho é tão abominável aos olhos de Deus quanto era sob a lei; e que o homem que não se esforça por servir a Deus com o princípio e do modo já prescritos verá que o consumirá aquele fogo que, de outro modo, teria consumido o seu pecado."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 5, "tema": "perda da salvação", "trecho": "e, se o perdermos, não é uma simples perda, pois a alma inteira perece.", "motivo": "o autor afirma que o crente pode perder o prêmio e a alma perecer"},
-    {"v": "2", "secao": 2, "tema": "cristologia", "trecho": "Jamais se pode dizer de Jesus, em sentido algum, que ele suportou a cruz etc. na perspectiva de ganhar uma glória eterna, quando tinha a plenitude dessa glória com o Pai antes que o mundo existisse", "motivo": "posição sobre a glória e a preexistência de Cristo e sobre o sentido do gozo proposto"},
-    {"v": "3", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "ele vos dará o mesmo Espírito e vos sustentará com a mesma força.", "motivo": "afirmação sobre o Espírito concedido ao crente"},
-    {"v": "9", "secao": 0, "tema": "perda da salvação", "trecho": "se não, MORREREMOS e seremos tratados como bastardos, e não como filhos.", "motivo": "o autor afirma que o filho que não se sujeita será rejeitado e morrerá"},
-    {"v": "15", "secao": 1, "tema": "perda da salvação", "trecho": "Não se trata de cair de uma obra da graça na própria alma deles, mas do Evangelho, de cuja fé tinham agora muitas tentações para apostatar", "motivo": "interpreta “privar-se da graça” como apostasia do Evangelho"},
-    {"v": "17", "secao": 1, "tema": "predestinação", "trecho": "Nada do que aqui é dito pelo apóstolo, nem na história de Gênesis a que ele se refere, diz respeito ao estado eterno de qualquer dos dois irmãos.", "motivo": "nega que o caso de Esaú trate de reprovação eterna"},
-    {"v": "17", "secao": 1, "tema": "perda da salvação", "trecho": "Tomai cuidado para que, apostatando do Evangelho, não percais todo direito e título à primogenitura celestial, e nunca mais possais recuperá-la", "motivo": "afirma que a apostasia faz perder irremediavelmente a herança celestial"},
-    {"v": "23", "secao": 2, "tema": "ceia/sacramentos", "trecho": "E todo membro de Cristo tem direito a toda ordenança na Igreja do seu Redentor, e pode reclamá-la; e ai daquele que tentar impedi-los!", "motivo": "posição sobre o direito às ordenanças da Igreja"},
-    {"v": "23", "secao": 3, "tema": "perda da salvação", "trecho": "e é somente ele quem apaga do registro os que agem de modo indigno da sua cidadania.", "motivo": "afirma que Deus apaga do registro celestial os que agem indignamente"},
-    {"v": "24", "secao": 1, "tema": "tipologia", "trecho": "e provavelmente à aspersão do sangue do cordeiro pascal sobre as suas casas, para evitar a sua destruição pelo anjo destruidor.", "motivo": "as aspersões da antiga aliança e o cordeiro pascal como figuras do sangue de Cristo"},
-    {"v": "26", "secao": 0, "tema": "cristologia", "trecho": "e disto parece que foi a voz de Jesus que então abalou a terra, e que foi ele quem desceu sobre o monte.", "motivo": "atribui a Cristo a voz no Sinai"},
-    {"v": "26", "secao": 1, "tema": "escatologia", "trecho": "Provavelmente referindo-se à destruição de Jerusalém, que se aproximava, e à total abolição da constituição política e eclesiástica dos judeus", "motivo": "interpretação preterista do abalo dos céus e da terra"},
-    {"v": "28", "secao": 3, "tema": "obra do Espírito Santo", "trecho": "e, se ele aceitar o nosso serviço, o seu Espírito testificará em nossa consciência que os nossos caminhos lhe agradam.", "motivo": "testemunho do Espírito na consciência do crente"}
+    {"v": "1", "secao": 5, "tema": "perda da salvação", "trecho": "e, se o perdermos, não é uma simples perda, pois a alma inteira perece."},
+    {"v": "2", "secao": 2, "tema": "cristologia", "trecho": "Jamais se pode dizer de Jesus, em sentido algum, que ele suportou a cruz etc. na perspectiva de ganhar uma glória eterna, quando tinha a plenitude dessa glória com o Pai antes que o mundo existisse"},
+    {"v": "3", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "ele vos dará o mesmo Espírito e vos sustentará com a mesma força."},
+    {"v": "9", "secao": 0, "tema": "perda da salvação", "trecho": "se não, MORREREMOS e seremos tratados como bastardos, e não como filhos."},
+    {"v": "15", "secao": 1, "tema": "perda da salvação", "trecho": "Não se trata de cair de uma obra da graça na própria alma deles, mas do Evangelho, de cuja fé tinham agora muitas tentações para apostatar"},
+    {"v": "17", "secao": 1, "tema": "predestinação", "trecho": "Nada do que aqui é dito pelo apóstolo, nem na história de Gênesis a que ele se refere, diz respeito ao estado eterno de qualquer dos dois irmãos."},
+    {"v": "17", "secao": 1, "tema": "perda da salvação", "trecho": "Tomai cuidado para que, apostatando do Evangelho, não percais todo direito e título à primogenitura celestial, e nunca mais possais recuperá-la"},
+    {"v": "23", "secao": 2, "tema": "ceia/sacramentos", "trecho": "E todo membro de Cristo tem direito a toda ordenança na Igreja do seu Redentor, e pode reclamá-la; e ai daquele que tentar impedi-los!"},
+    {"v": "23", "secao": 3, "tema": "perda da salvação", "trecho": "e é somente ele quem apaga do registro os que agem de modo indigno da sua cidadania."},
+    {"v": "24", "secao": 1, "tema": "tipologia", "trecho": "e provavelmente à aspersão do sangue do cordeiro pascal sobre as suas casas, para evitar a sua destruição pelo anjo destruidor."},
+    {"v": "26", "secao": 0, "tema": "cristologia", "trecho": "e disto parece que foi a voz de Jesus que então abalou a terra, e que foi ele quem desceu sobre o monte."},
+    {"v": "26", "secao": 1, "tema": "escatologia", "trecho": "Provavelmente referindo-se à destruição de Jerusalém, que se aproximava, e à total abolição da constituição política e eclesiástica dos judeus"},
+    {"v": "28", "secao": 3, "tema": "obra do Espírito Santo", "trecho": "e, se ele aceitar o nosso serviço, o seu Espírito testificará em nossa consciência que os nossos caminhos lhe agradam."}
   ]
 }

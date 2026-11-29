@@ -258,19 +258,19 @@
     {"titulo": "no Senhor", "original": "", "texto": "Aplica-se a toda a frase e às suas várias cláusulas: Vós, estando no Senhor pela fé, sabeis que o vosso trabalho no Senhor (isto é, trabalho segundo a vontade dele) não ficará sem a sua recompensa no Senhor (pelos méritos dele e segundo a sua graciosa determinação)."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 2, "tema": "perda da salvação", "trecho": "Este é o vosso privilégio atual e efetivo, se não vos deixardes cair da vossa elevada posição.", "motivo": "o autor admite que o crente pode cair da sua posição"},
-    {"v": "3", "secao": 3, "tema": "expiação", "trecho": "O “por” aqui não implica, como em algumas passagens, substituição vicária, mas “em favor de” ({{Heb.5.3}}; {{1Pe.2.24}}).", "motivo": "o autor nega que esta passagem expresse a substituição vicária"},
-    {"v": "10", "secao": 4, "tema": "predestinação", "trecho": "contudo a “graça” preponderava de tal modo na obra que a sua própria cooperação é considerada nada, e a graça virtualmente o único agente.", "motivo": "posição sobre graça e cooperação da vontade humana"},
-    {"v": "23", "secao": 0, "tema": "escatologia", "trecho": "A segunda vinda de Cristo não é um mero ponto no tempo, mas um período que começa com a ressurreição dos justos na sua manifestação e termina com o juízo geral.", "motivo": "esquema escatológico de duas ressurreições e período entre a vinda e o juízo final"},
-    {"v": "23", "secao": 0, "tema": "sacramentos", "trecho": "efetuada causativamente pelo Espírito Santo, e instrumentalmente pela fé como meio subjetivo, e pelas ordenanças como meio objetivo.", "motivo": "as ordenanças (sacramentos) como meio objetivo da união com Cristo"},
-    {"v": "24", "secao": 2, "tema": "cristologia", "trecho": "A sua humanidade também continuará eternamente, embora, como agora, subordinada ao Pai.", "motivo": "posição sobre a entrega do reino mediador e a subordinação do Filho"},
-    {"v": "24", "secao": 3, "tema": "escatologia", "trecho": "O efeito produzido durante o reinado milenar dele e dos seus santos", "motivo": "o autor afirma um reinado milenar de Cristo com os santos"},
-    {"v": "28", "secao": 0, "tema": "cristologia", "trecho": "Não como as criaturas o são, mas como Filho voluntariamente subordinado ao Pai, embora coigual com Ele.", "motivo": "posição sobre a sujeição do Filho ao Pai"},
-    {"v": "29", "secao": 2, "tema": "batismo", "trecho": "Muitos na Igreja antiga adiavam o batismo até perto da morte. Esta parece a melhor interpretação;", "motivo": "interpretação do “batismo pelos mortos”"},
-    {"v": "44", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "O Espírito Santo no espírito dos crentes é, de fato, penhor de um estado superior ({{Rom.8.11}}), mas entretanto, no corpo, a alma animal prepondera; no futuro o Espírito predominará, e a alma animal estará devidamente subordinada.", "motivo": "posição sobre a ação do Espírito no crente agora e na ressurreição"},
-    {"v": "45", "secao": 2, "tema": "tipologia", "trecho": "Ele é assim chamado em {{Job.19.25}}; ver. em {{Job.19.25}} (compare {{Rom.5.14}}).", "motivo": "Cristo como o “último Adão” visto em Jó e em Adão como figura"},
-    {"v": "51", "secao": 1, "tema": "escatologia", "trecho": "disto Enoque e Elias são tipos e precursores.", "motivo": "transformação dos vivos na vinda de Cristo, com Enoque e Elias como tipos"},
-    {"v": "52", "secao": 0, "tema": "escatologia", "trecho": "Ou o Espírito, por meio de Paulo, insinua que as outras trombetas mencionadas posteriormente no Apocalipse precederão, e que esta será a última de todas", "motivo": "relaciona a última trombeta com as trombetas do Apocalipse"},
-    {"v": "53", "secao": 2, "tema": "escatologia", "trecho": "Em parte alguma se ensina a imortalidade da alma separada do corpo, noção que muitos erroneamente derivaram dos filósofos pagãos.", "motivo": "posição sobre a imortalidade da alma e o estado intermediário"}
+    {"v": "1", "secao": 2, "tema": "perda da salvação", "trecho": "Este é o vosso privilégio atual e efetivo, se não vos deixardes cair da vossa elevada posição."},
+    {"v": "3", "secao": 3, "tema": "expiação", "trecho": "O “por” aqui não implica, como em algumas passagens, substituição vicária, mas “em favor de” ({{Heb.5.3}}; {{1Pe.2.24}})."},
+    {"v": "10", "secao": 4, "tema": "predestinação", "trecho": "contudo a “graça” preponderava de tal modo na obra que a sua própria cooperação é considerada nada, e a graça virtualmente o único agente."},
+    {"v": "23", "secao": 0, "tema": "escatologia", "trecho": "A segunda vinda de Cristo não é um mero ponto no tempo, mas um período que começa com a ressurreição dos justos na sua manifestação e termina com o juízo geral."},
+    {"v": "23", "secao": 0, "tema": "sacramentos", "trecho": "efetuada causativamente pelo Espírito Santo, e instrumentalmente pela fé como meio subjetivo, e pelas ordenanças como meio objetivo."},
+    {"v": "24", "secao": 2, "tema": "cristologia", "trecho": "A sua humanidade também continuará eternamente, embora, como agora, subordinada ao Pai."},
+    {"v": "24", "secao": 3, "tema": "escatologia", "trecho": "O efeito produzido durante o reinado milenar dele e dos seus santos"},
+    {"v": "28", "secao": 0, "tema": "cristologia", "trecho": "Não como as criaturas o são, mas como Filho voluntariamente subordinado ao Pai, embora coigual com Ele."},
+    {"v": "29", "secao": 2, "tema": "batismo", "trecho": "Muitos na Igreja antiga adiavam o batismo até perto da morte. Esta parece a melhor interpretação;"},
+    {"v": "44", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "O Espírito Santo no espírito dos crentes é, de fato, penhor de um estado superior ({{Rom.8.11}}), mas entretanto, no corpo, a alma animal prepondera; no futuro o Espírito predominará, e a alma animal estará devidamente subordinada."},
+    {"v": "45", "secao": 2, "tema": "tipologia", "trecho": "Ele é assim chamado em {{Job.19.25}}; ver. em {{Job.19.25}} (compare {{Rom.5.14}})."},
+    {"v": "51", "secao": 1, "tema": "escatologia", "trecho": "disto Enoque e Elias são tipos e precursores."},
+    {"v": "52", "secao": 0, "tema": "escatologia", "trecho": "Ou o Espírito, por meio de Paulo, insinua que as outras trombetas mencionadas posteriormente no Apocalipse precederão, e que esta será a última de todas"},
+    {"v": "53", "secao": 2, "tema": "escatologia", "trecho": "Em parte alguma se ensina a imortalidade da alma separada do corpo, noção que muitos erroneamente derivaram dos filósofos pagãos."}
   ]
 }

@@ -58,12 +58,12 @@
     {"titulo": "tirai pois dentre vós a esse iníquo", "original": "", "texto": "Sentença de excomunhão, em linguagem tirada de {{Deu.24.7}}."}
   ]},
   "_atencao": [
-    {"v": "2", "secao": 2, "tema": "ceia/sacramentos", "trecho": "aquela, a exclusão apenas da Ceia do Senhor, mas não da Igreja.", "motivo": "o autor descreve graus de excomunhão, um deles a exclusão da Ceia do Senhor"},
-    {"v": "4", "secao": 0, "tema": "dons", "trecho": "Este poder de juízo infalível limitava-se aos apóstolos; pois só eles tinham o poder de operar milagres como credenciais que atestavam a sua infalibilidade.", "motivo": "o autor restringe aos apóstolos o poder de operar milagres e de juízo infalível"},
-    {"v": "4", "secao": 0, "tema": "inspiração", "trecho": "Mesmo os apóstolos, em casos comuns e quando não estavam especial e conscientemente inspirados, eram falíveis", "motivo": "o autor afirma que os apóstolos nem sempre falavam inspirados"},
-    {"v": "5", "secao": 0, "tema": "dons", "trecho": "Paulo delega aqui à Igreja de Corinto o seu próprio poder especial de apóstolo, o de infligir doença corporal ou morte como castigo do pecado", "motivo": "o autor interpreta “entregar a Satanás” como poder apostólico especial de infligir doença ou morte"},
-    {"v": "7", "secao": 1, "tema": "tipologia", "trecho": "assim também, já tendo sido imolado Cristo, a nossa Páscoa, não haja fermento de mal em vós, que sois a “massa sem fermento”.", "motivo": "o cordeiro pascal como figura de Cristo"},
-    {"v": "7", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Assim a Páscoa judaica deu lugar naturalmente à nossa Páscoa cristã.", "motivo": "o autor liga a Páscoa judaica à festa cristã da Páscoa"},
-    {"v": "9", "secao": 0, "tema": "inspiração", "trecho": "a nossa primeira Epístola, como trata do mesmo assunto com mais amplitude, substituiu a anterior, que o Espírito Santo não destinou à orientação da Igreja em geral e que, por isso, não foi preservada.", "motivo": "o autor afirma a existência de uma carta apostólica perdida, não destinada pelo Espírito à Igreja"}
+    {"v": "2", "secao": 2, "tema": "ceia/sacramentos", "trecho": "aquela, a exclusão apenas da Ceia do Senhor, mas não da Igreja."},
+    {"v": "4", "secao": 0, "tema": "dons", "trecho": "Este poder de juízo infalível limitava-se aos apóstolos; pois só eles tinham o poder de operar milagres como credenciais que atestavam a sua infalibilidade."},
+    {"v": "4", "secao": 0, "tema": "inspiração", "trecho": "Mesmo os apóstolos, em casos comuns e quando não estavam especial e conscientemente inspirados, eram falíveis"},
+    {"v": "5", "secao": 0, "tema": "dons", "trecho": "Paulo delega aqui à Igreja de Corinto o seu próprio poder especial de apóstolo, o de infligir doença corporal ou morte como castigo do pecado"},
+    {"v": "7", "secao": 1, "tema": "tipologia", "trecho": "assim também, já tendo sido imolado Cristo, a nossa Páscoa, não haja fermento de mal em vós, que sois a “massa sem fermento”."},
+    {"v": "7", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Assim a Páscoa judaica deu lugar naturalmente à nossa Páscoa cristã."},
+    {"v": "9", "secao": 0, "tema": "inspiração", "trecho": "a nossa primeira Epístola, como trata do mesmo assunto com mais amplitude, substituiu a anterior, que o Espírito Santo não destinou à orientação da Igreja em geral e que, por isso, não foi preservada."}
   ]
 }

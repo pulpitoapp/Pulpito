@@ -130,17 +130,17 @@
     {"titulo": "A subscrição", "original": "", "texto": "A subscrição é um acréscimo relativamente moderno. A Epístola não foi escrita, como ela afirma, de Atenas, mas de Corinto; pois está escrita em nome de Silas e Timóteo (além de Paulo), que não se juntaram ao apóstolo antes de ele chegar a esta última cidade ({{Act.18.5}})."}
   ]},
   "_atencao": [
-    {"v": "2", "secao": 0, "tema": "profecia e escatologia", "trecho": "Sinais precederão a vinda, para confirmar a paciente esperança do crente vigilante; mas a própria vinda será, por fim, repentina", "motivo": "sinais que precedem a vinda de Cristo"},
-    {"v": "8", "secao": 0, "tema": "expiação", "trecho": "pois a justiça que é imputada ao homem para justificação é “a fé que opera pelo amor”", "motivo": "o autor identifica a justiça imputada com a fé que opera pelo amor"},
-    {"v": "9", "secao": 1, "tema": "predestinação/eleição", "trecho": "no seu eterno propósito de amor ({{1Th.3.3}}; {{2Ti.1.9}}). Contraste com {{Rom.9.22}}; {{Jud.1.4}}.", "motivo": "destinação eterna à salvação em contraste com os destinados à ira"},
-    {"v": "9", "secao": 3, "tema": "predestinação/eleição", "trecho": "assim dos eleitos salvos dentre a multidão dos perdidos", "motivo": "eleição de alguns dentre a multidão dos perdidos"},
-    {"v": "19", "secao": 0, "tema": "dons", "trecho": "Não lanceis água fria sobre os que, sob inspiração extraordinária do Espírito, se levantam para falar em línguas, ou revelar mistérios, ou orar na congregação.", "motivo": "o autor trata das línguas e revelações como inspiração extraordinária na Igreja"},
-    {"v": "20", "secao": 0, "tema": "dons", "trecho": "por isso declaradas por Paulo um dom maior do que as línguas, embora estas fossem mais vistosas", "motivo": "profecia como dom maior que as línguas"},
-    {"v": "21", "secao": 0, "tema": "dons", "trecho": "Os meios de prová-las existiam na Igreja, nos que tinham o “discernimento de espíritos”", "motivo": "o verbo no passado pode sugerir que o dom de discernimento deixou de existir"},
-    {"v": "21", "secao": 0, "tema": "ofensivo", "trecho": "Este preceito nega a pretensão do sacerdote romanista de ditar infalivelmente a lei", "motivo": "polêmica contra o catolicismo romano"},
-    {"v": "23", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "O “espírito” liga o homem às inteligências superiores do céu, e é aquela parte mais elevada do homem que é receptiva ao Espírito Santo vivificante", "motivo": "tricotomia e corpo do incrédulo na ressurreição"},
-    {"v": "24", "secao": 1, "tema": "perda da salvação", "trecho": "Deus, o que chama o seu povo, fará com que o seu chamado não fique aquém do fim para o qual foi destinado.", "motivo": "pode sugerir chamado eficaz e perseverança garantida (cita {{Jhn.10.27-29}})"},
-    {"v": "26", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Daí surgiu na Igreja primitiva o costume de passar o ósculo pela congregação na santa comunhão", "motivo": "ósculo santo na celebração da comunhão"},
-    {"v": "27", "secao": 1, "tema": "ofensivo", "trecho": "O que Paulo ordena com uma adjuração, Roma proíbe sob maldição [BENGEL].", "motivo": "polêmica contra a Igreja de Roma"}
+    {"v": "2", "secao": 0, "tema": "profecia e escatologia", "trecho": "Sinais precederão a vinda, para confirmar a paciente esperança do crente vigilante; mas a própria vinda será, por fim, repentina"},
+    {"v": "8", "secao": 0, "tema": "expiação", "trecho": "pois a justiça que é imputada ao homem para justificação é “a fé que opera pelo amor”"},
+    {"v": "9", "secao": 1, "tema": "predestinação/eleição", "trecho": "no seu eterno propósito de amor ({{1Th.3.3}}; {{2Ti.1.9}}). Contraste com {{Rom.9.22}}; {{Jud.1.4}}."},
+    {"v": "9", "secao": 3, "tema": "predestinação/eleição", "trecho": "assim dos eleitos salvos dentre a multidão dos perdidos"},
+    {"v": "19", "secao": 0, "tema": "dons", "trecho": "Não lanceis água fria sobre os que, sob inspiração extraordinária do Espírito, se levantam para falar em línguas, ou revelar mistérios, ou orar na congregação."},
+    {"v": "20", "secao": 0, "tema": "dons", "trecho": "por isso declaradas por Paulo um dom maior do que as línguas, embora estas fossem mais vistosas"},
+    {"v": "21", "secao": 0, "tema": "dons", "trecho": "Os meios de prová-las existiam na Igreja, nos que tinham o “discernimento de espíritos”"},
+    {"v": "21", "secao": 0, "tema": "ofensivo", "trecho": "Este preceito nega a pretensão do sacerdote romanista de ditar infalivelmente a lei"},
+    {"v": "23", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "O “espírito” liga o homem às inteligências superiores do céu, e é aquela parte mais elevada do homem que é receptiva ao Espírito Santo vivificante"},
+    {"v": "24", "secao": 1, "tema": "perda da salvação", "trecho": "Deus, o que chama o seu povo, fará com que o seu chamado não fique aquém do fim para o qual foi destinado."},
+    {"v": "26", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Daí surgiu na Igreja primitiva o costume de passar o ósculo pela congregação na santa comunhão"},
+    {"v": "27", "secao": 1, "tema": "ofensivo", "trecho": "O que Paulo ordena com uma adjuração, Roma proíbe sob maldição [BENGEL]."}
   ]
 }

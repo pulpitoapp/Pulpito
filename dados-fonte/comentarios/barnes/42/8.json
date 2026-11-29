@@ -239,10 +239,10 @@
     {"titulo": "Jesus ocultou-se", "original": "", "texto": "Ver {{Luk.4.30}}. Isto é, ou ele, por um milagre, se tornou invisível, ou se misturou de tal modo com a multidão que ficou oculto deles e escapou. Qual seja o sentido não se pode determinar."}
   ]},
   "_atencao": [
-    {"v": "20", "secao": 1, "tema": "predestinação", "trecho": "Isto prova que Deus tem poder sobre os homens ímpios para controlá-los e fazê-los cumprir os seus próprios propósitos.", "motivo": "afirmação sobre a soberania de Deus sobre os ímpios; conferir se não sugere determinismo"},
-    {"v": "31", "secao": 1, "tema": "perda da salvação", "trecho": "Jesus lhes assegura que, se a sua fé resistisse à prova, se produzisse obediência aos seus mandamentos e uma vida santa, isso seria prova de que a sua fé era genuína,", "motivo": "pode implicar que quem não persevera nunca teve fé genuína (perseverança dos santos)"},
-    {"v": "35", "secao": 0, "tema": "Israel", "trecho": "Vós, se fordes desobedientes e rebeldes, podeis a qualquer momento ser rejeitados como povo de Deus e privados dos vossos privilégios peculiares como nação.", "motivo": "posição sobre a rejeição de Israel como povo de Deus"},
-    {"v": "56", "secao": 4, "tema": "tipologia", "trecho": "Foi permitido a Abraão ter uma visão da morte do Messias como sacrifício pelo pecado, representada pela ordem de oferecer Isaque, {{Gen.22.1-13}}.", "motivo": "o autor vê o sacrifício de Isaque como figura da morte de Cristo"},
-    {"v": "58", "secao": 2, "tema": "cristologia", "trecho": "a passagem prova que, sendo ele homem, era também dotado de outra natureza, existente antes de Abraão,", "motivo": "posição sobre as duas naturezas e a preexistência de Cristo (ortodoxa; conferir)"}
+    {"v": "20", "secao": 1, "tema": "predestinação", "trecho": "Isto prova que Deus tem poder sobre os homens ímpios para controlá-los e fazê-los cumprir os seus próprios propósitos."},
+    {"v": "31", "secao": 1, "tema": "perda da salvação", "trecho": "Jesus lhes assegura que, se a sua fé resistisse à prova, se produzisse obediência aos seus mandamentos e uma vida santa, isso seria prova de que a sua fé era genuína,"},
+    {"v": "35", "secao": 0, "tema": "Israel", "trecho": "Vós, se fordes desobedientes e rebeldes, podeis a qualquer momento ser rejeitados como povo de Deus e privados dos vossos privilégios peculiares como nação."},
+    {"v": "56", "secao": 4, "tema": "tipologia", "trecho": "Foi permitido a Abraão ter uma visão da morte do Messias como sacrifício pelo pecado, representada pela ordem de oferecer Isaque, {{Gen.22.1-13}}."},
+    {"v": "58", "secao": 2, "tema": "cristologia", "trecho": "a passagem prova que, sendo ele homem, era também dotado de outra natureza, existente antes de Abraão,"}
   ]
 }

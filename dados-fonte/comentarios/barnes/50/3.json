@@ -118,10 +118,10 @@
     {"titulo": "Versículo 25", "original": "", "texto": "Ver {{Col.3.22}}."}
   ]},
   "_atencao": [
-    {"v": "3", "secao": 2, "tema": "perda da salvação", "trecho": "Ela tem esta garantia: está com o Redentor, e ele está na presença de Deus; e assim nada pode alcançá-la nem tirá-la.", "motivo": "o autor afirma que a vida eterna do crente está tão segura que nada pode tirá-la (tendência à perseverança garantida)"},
-    {"v": "3", "secao": 2, "tema": "perda da salvação", "trecho": "A nossa vida eterna, portanto, está tão segura quanto possivelmente poderia estar.", "motivo": "segurança absoluta da salvação"},
-    {"v": "4", "secao": 2, "tema": "escatologia", "trecho": "Os cristãos serão então ressuscitados dentre os mortos e subirão com o Redentor ao céu.", "motivo": "posição sobre a vinda de Cristo, a ressurreição e a subida dos crentes ao céu (arrebatamento) ligadas ao dia do juízo"},
-    {"v": "11", "secao": 3, "tema": "ofensivo", "trecho": "O nome era quase sinônimo de bárbaro, pois eram considerados uma raça selvagem e feroz.", "motivo": "qualificação depreciativa de povos (citas, mongóis e tártaros)"},
-    {"v": "11", "secao": 3, "tema": "ofensivo", "trecho": "Ninguém era excluído por pertencer à porção mais rude e incivilizada da humanidade.", "motivo": "qualificação depreciativa de povos"}
+    {"v": "3", "secao": 2, "tema": "perda da salvação", "trecho": "Ela tem esta garantia: está com o Redentor, e ele está na presença de Deus; e assim nada pode alcançá-la nem tirá-la."},
+    {"v": "3", "secao": 2, "tema": "perda da salvação", "trecho": "A nossa vida eterna, portanto, está tão segura quanto possivelmente poderia estar."},
+    {"v": "4", "secao": 2, "tema": "escatologia", "trecho": "Os cristãos serão então ressuscitados dentre os mortos e subirão com o Redentor ao céu."},
+    {"v": "11", "secao": 3, "tema": "ofensivo", "trecho": "O nome era quase sinônimo de bárbaro, pois eram considerados uma raça selvagem e feroz."},
+    {"v": "11", "secao": 3, "tema": "ofensivo", "trecho": "Ninguém era excluído por pertencer à porção mais rude e incivilizada da humanidade."}
   ]
 }

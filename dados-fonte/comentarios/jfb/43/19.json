@@ -155,13 +155,13 @@
     {"titulo": "de que, por hoje, sejamos acusados", "original": "", "texto": "Pelos nossos superiores."}
   ]},
   "_atencao": [
-    {"v": "2", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "dando a entender, certamente, que uma coisa não trazia necessariamente consigo a outra", "motivo": "o autor afirma que crer e receber o Espírito Santo não vêm necessariamente juntos"},
-    {"v": "4", "secao": 1, "tema": "batismo", "trecho": "O ponto de contraste não é entre João e Cristo pessoalmente, mas entre o batismo de João com água para arrependimento e o prometido batismo do Espírito, das mãos do seu Mestre que havia de vir, para uma vida nova.", "motivo": "distinção entre batismo com água e batismo com o Espírito Santo"},
-    {"v": "5", "secao": 2, "tema": "batismo", "trecho": "Para dentro de toda a plenitude da nova economia, tal como agora se abria às suas mentes crentes.", "motivo": "sentido do novo batismo em nome do Senhor Jesus dos discípulos de João"},
-    {"v": "13", "secao": 0, "tema": "dons", "trecho": "Que tal poder existiu, ao menos por algum tempo, parece estar implícito em {{Mat.12.27}}.", "motivo": "o autor sugere que o poder de exorcismo entre os judeus existiu só por algum tempo"},
-    {"v": "24", "secao": 1, "tema": "ofensivo", "trecho": "são uma imitação tão palpável desta prática pagã que não é de admirar que sejam considerados por juízes imparciais como cristianismo paganizado.", "motivo": "crítica dura à Igreja Católica Romana"},
-    {"v": "26", "secao": 2, "tema": "ofensivo", "trecho": "É exatamente assim na Igreja de Roma.", "motivo": "compara o culto católico às imagens à idolatria pagã"},
-    {"v": "31", "secao": 0, "tema": "ofensivo", "trecho": "(o mesmo mês que o romanismo dedica à Virgem)", "motivo": "comparação depreciativa com a devoção católica"},
-    {"v": "35", "secao": 4, "tema": "ofensivo", "trecho": "“Com isto podemos comparar várias lendas acerca de imagens e pinturas na Igreja Romana, como as tradicionais efígies de Cristo, que se dizia ‘não serem feitas por mãos’” [WEBSTER e WILKINSON].", "motivo": "comparação depreciativa com a Igreja Católica"}
+    {"v": "2", "secao": 0, "tema": "obra do Espírito Santo", "trecho": "dando a entender, certamente, que uma coisa não trazia necessariamente consigo a outra"},
+    {"v": "4", "secao": 1, "tema": "batismo", "trecho": "O ponto de contraste não é entre João e Cristo pessoalmente, mas entre o batismo de João com água para arrependimento e o prometido batismo do Espírito, das mãos do seu Mestre que havia de vir, para uma vida nova."},
+    {"v": "5", "secao": 2, "tema": "batismo", "trecho": "Para dentro de toda a plenitude da nova economia, tal como agora se abria às suas mentes crentes."},
+    {"v": "13", "secao": 0, "tema": "dons", "trecho": "Que tal poder existiu, ao menos por algum tempo, parece estar implícito em {{Mat.12.27}}."},
+    {"v": "24", "secao": 1, "tema": "ofensivo", "trecho": "são uma imitação tão palpável desta prática pagã que não é de admirar que sejam considerados por juízes imparciais como cristianismo paganizado."},
+    {"v": "26", "secao": 2, "tema": "ofensivo", "trecho": "É exatamente assim na Igreja de Roma."},
+    {"v": "31", "secao": 0, "tema": "ofensivo", "trecho": "(o mesmo mês que o romanismo dedica à Virgem)"},
+    {"v": "35", "secao": 4, "tema": "ofensivo", "trecho": "“Com isto podemos comparar várias lendas acerca de imagens e pinturas na Igreja Romana, como as tradicionais efígies de Cristo, que se dizia ‘não serem feitas por mãos’” [WEBSTER e WILKINSON]."}
   ]
 }

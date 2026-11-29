@@ -83,7 +83,7 @@
     {"titulo": "Tudo faz bem", "original": "", "texto": "Tudo de modo notável; ou: ele realizou perfeitamente a cura do surdo e do mudo."}
   ]},
   "_atencao": [
-    {"v": "4", "secao": 6, "tema": "batismo", "trecho": "e o batismo é legitimamente ministrado sem imergir o corpo inteiro na água.", "motivo": "o autor defende o batismo por aspersão ou outro modo, sem imersão"},
-    {"v": "4", "secao": 1, "tema": "batismo", "trecho": "Neste lugar não significa imergir o corpo inteiro, mas apenas as mãos.", "motivo": "argumento sobre o sentido de batizar sem imersão"}
+    {"v": "4", "secao": 6, "tema": "batismo", "trecho": "e o batismo é legitimamente ministrado sem imergir o corpo inteiro na água."},
+    {"v": "4", "secao": 1, "tema": "batismo", "trecho": "Neste lugar não significa imergir o corpo inteiro, mas apenas as mãos."}
   ]
 }

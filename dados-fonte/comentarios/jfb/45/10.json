@@ -151,21 +151,21 @@
     {"titulo": "muitos", "original": "", "texto": "Antes, como no grego, “OS muitos”."}
   ]},
   "_atencao": [
-    {"v": "2", "secao": 1, "tema": "batismo", "trecho": "se o batismo virtual destes não lhes valeu para salvá-los da condenação da concupiscência, tampouco o batismo efetivo daqueles os salvará.", "motivo": "o autor interpreta a passagem do mar como batismo e compara-o ao batismo cristão"},
-    {"v": "2", "secao": 1, "tema": "batismo", "trecho": "OLSHAUSEN entende “a nuvem” e “o mar” como símbolos do Espírito e da água, respectivamente ({{Jhn.3.5}}; {{Act.10.44-47}}).", "motivo": "nuvem e mar como símbolos do batismo com o Espírito e com água"},
-    {"v": "2", "secao": 1, "tema": "tipologia", "trecho": "Cristo é a coluna de nuvem que nos protege do calor da ira de Deus.", "motivo": "nuvem, rocha e maná lidos como figuras de Cristo"},
-    {"v": "2", "secao": 1, "tema": "inspiração", "trecho": "Uma forte prova da inspiração é dada neste fato: as partes históricas da Escritura, sem que nem mesmo os seus autores tivessem consciência disso, são profecias veladas do futuro.", "motivo": "o autor afirma uma tese sobre a inspiração (autores inconscientes do sentido profético)"},
-    {"v": "3", "secao": 0, "tema": "ceia/sacramentos", "trecho": "assim tiveram o maná, que correspondia ao outro dos dois sacramentos cristãos, a Ceia do Senhor.", "motivo": "o autor trata batismo e ceia como os dois sacramentos e defende a sua necessidade"},
-    {"v": "3", "secao": 0, "tema": "tipologia", "trecho": "Antes, “espiritual” em sua significação típica, sendo significado Cristo, o verdadeiro Pão do céu ({{Jhn.6.32}}).", "motivo": "maná como figura de Cristo"},
-    {"v": "3", "secao": 0, "tema": "ceia/sacramentos", "trecho": "e a fé implícita e reverente deles, embora indistinta, foi-lhes imputada para justificação, da qual o maná era uma espécie de selo sacramental.", "motivo": "o maná como selo sacramental da justificação"},
-    {"v": "4", "secao": 1, "tema": "tipologia", "trecho": "e esta bebida para o corpo simbolizava a bebida espiritual da Pedra espiritual", "motivo": "a rocha do deserto como Cristo"},
-    {"v": "8", "secao": 1, "tema": "inspiração", "trecho": "Se esta fosse uma discrepância real, militaria antes contra a inspiração do assunto e do pensamento do que contra a inspiração verbal.", "motivo": "o autor discute discrepância numérica e graus de inspiração (embora a concilie)"},
-    {"v": "9", "secao": 0, "tema": "tipologia", "trecho": "Neste caso, sendo castigados pelas serpentes abrasadoras, foram salvos pela serpente de bronze, o emblema de Cristo", "motivo": "a serpente de bronze como figura de Cristo"},
-    {"v": "12", "secao": 1, "tema": "perda da salvação", "trecho": "Do seu lugar na Igreja de Deus (cf. {{1Co.10.8}}, “caíram”). Tanto temporal como espiritualmente ({{Rom.14.4}}).", "motivo": "o autor admite que o crente pode cair espiritualmente"},
-    {"v": "14", "secao": 1, "tema": "ceia/sacramentos", "trecho": "O Espírito Santo, com isso, também advertiu presciente a Igreja contra a idolatria que foi depois transferida do banquete idólatra para a própria Ceia do Senhor, na ficção da transubstanciação.", "motivo": "posição sobre a ceia e a transubstanciação"},
-    {"v": "16", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Quem com fé participa do cálice e do pão participa real, mas espiritualmente, do sangue e do corpo de Cristo ({{Eph.5.30}}; {{Eph.5.32}}) e dos benefícios do seu sacrifício na cruz (cf. {{1Co.10.18}}).", "motivo": "doutrina da presença real espiritual na ceia"},
-    {"v": "16", "secao": 1, "tema": "ceia/sacramentos", "trecho": "É o selo da nossa união viva com Cristo como nosso Salvador, e um meio de participarmos dele ({{Jhn.6.53-57}}).", "motivo": "a ceia como selo e meio de graça"},
-    {"v": "16", "secao": 1, "tema": "ceia/sacramentos", "trecho": "A especificação distinta do pão e do vinho refuta a doutrina romana da concomitância e a exclusão dos leigos do cálice.", "motivo": "posição sobre a forma da ceia (contra Roma)"},
-    {"v": "21", "secao": 2, "tema": "ceia/sacramentos", "trecho": "o comungante na Ceia do Senhor tem nela uma comunhão real do corpo de Cristo, ou participação nele, uma vez sacrificado e agora exaltado como Cabeça da humanidade redimida.", "motivo": "natureza da comunhão na ceia"}
+    {"v": "2", "secao": 1, "tema": "batismo", "trecho": "se o batismo virtual destes não lhes valeu para salvá-los da condenação da concupiscência, tampouco o batismo efetivo daqueles os salvará."},
+    {"v": "2", "secao": 1, "tema": "batismo", "trecho": "OLSHAUSEN entende “a nuvem” e “o mar” como símbolos do Espírito e da água, respectivamente ({{Jhn.3.5}}; {{Act.10.44-47}})."},
+    {"v": "2", "secao": 1, "tema": "tipologia", "trecho": "Cristo é a coluna de nuvem que nos protege do calor da ira de Deus."},
+    {"v": "2", "secao": 1, "tema": "inspiração", "trecho": "Uma forte prova da inspiração é dada neste fato: as partes históricas da Escritura, sem que nem mesmo os seus autores tivessem consciência disso, são profecias veladas do futuro."},
+    {"v": "3", "secao": 0, "tema": "ceia/sacramentos", "trecho": "assim tiveram o maná, que correspondia ao outro dos dois sacramentos cristãos, a Ceia do Senhor."},
+    {"v": "3", "secao": 0, "tema": "tipologia", "trecho": "Antes, “espiritual” em sua significação típica, sendo significado Cristo, o verdadeiro Pão do céu ({{Jhn.6.32}})."},
+    {"v": "3", "secao": 0, "tema": "ceia/sacramentos", "trecho": "e a fé implícita e reverente deles, embora indistinta, foi-lhes imputada para justificação, da qual o maná era uma espécie de selo sacramental."},
+    {"v": "4", "secao": 1, "tema": "tipologia", "trecho": "e esta bebida para o corpo simbolizava a bebida espiritual da Pedra espiritual"},
+    {"v": "8", "secao": 1, "tema": "inspiração", "trecho": "Se esta fosse uma discrepância real, militaria antes contra a inspiração do assunto e do pensamento do que contra a inspiração verbal."},
+    {"v": "9", "secao": 0, "tema": "tipologia", "trecho": "Neste caso, sendo castigados pelas serpentes abrasadoras, foram salvos pela serpente de bronze, o emblema de Cristo"},
+    {"v": "12", "secao": 1, "tema": "perda da salvação", "trecho": "Do seu lugar na Igreja de Deus (cf. {{1Co.10.8}}, “caíram”). Tanto temporal como espiritualmente ({{Rom.14.4}})."},
+    {"v": "14", "secao": 1, "tema": "ceia/sacramentos", "trecho": "O Espírito Santo, com isso, também advertiu presciente a Igreja contra a idolatria que foi depois transferida do banquete idólatra para a própria Ceia do Senhor, na ficção da transubstanciação."},
+    {"v": "16", "secao": 1, "tema": "ceia/sacramentos", "trecho": "Quem com fé participa do cálice e do pão participa real, mas espiritualmente, do sangue e do corpo de Cristo ({{Eph.5.30}}; {{Eph.5.32}}) e dos benefícios do seu sacrifício na cruz (cf. {{1Co.10.18}})."},
+    {"v": "16", "secao": 1, "tema": "ceia/sacramentos", "trecho": "É o selo da nossa união viva com Cristo como nosso Salvador, e um meio de participarmos dele ({{Jhn.6.53-57}})."},
+    {"v": "16", "secao": 1, "tema": "ceia/sacramentos", "trecho": "A especificação distinta do pão e do vinho refuta a doutrina romana da concomitância e a exclusão dos leigos do cálice."},
+    {"v": "21", "secao": 2, "tema": "ceia/sacramentos", "trecho": "o comungante na Ceia do Senhor tem nela uma comunhão real do corpo de Cristo, ou participação nele, uma vez sacrificado e agora exaltado como Cabeça da humanidade redimida."}
   ]
 }

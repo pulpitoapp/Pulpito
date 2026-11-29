@@ -89,13 +89,13 @@
     {"titulo": "Observações sobre o capítulo", "original": "", "texto": "Para observações práticas sobre o tremendo assunto deste capítulo, ver. o fim da nota sobre {{Mat.24}}."}
   ]},
   "_atencao": [
-    {"v": "8", "secao": 0, "tema": "escatologia", "trecho": "A respeito desta predição da destruição de Jerusalém e do seu cumprimento literal", "motivo": "o autor lê o discurso escatológico como cumprido na destruição de Jerusalém (preterismo)"},
-    {"v": "18", "secao": 0, "tema": "escatologia", "trecho": "Todo cristão genuíno escapará quando esta desolação vier sobre o Estado judeu.", "motivo": "o autor aplica a promessa à fuga dos cristãos na guerra judaica"},
-    {"v": "19", "secao": 0, "tema": "perda da salvação", "trecho": "Antes, “a vossa perseverança”, a vossa fiel permanência na minha palavra e doutrina.", "motivo": "o autor liga a preservação da alma à perseverança fiel"},
-    {"v": "24", "secao": 3, "tema": "escatologia", "trecho": "e até que chegue o tempo da sua conversão a Deus. Mas quando será isso? Não sabemos. As nações ainda estão pisando Jerusalém, e o fim só o Senhor o conhece.", "motivo": "o autor trata dos “tempos dos gentios”, de Israel e de Jerusalém"},
-    {"v": "25", "secao": 0, "tema": "escatologia", "trecho": "Indicando figuradamente os imensos exércitos romanos pelos quais a Judeia haveria de ser invadida e destruída.", "motivo": "o autor interpreta os sinais cósmicos como figura da guerra romana"},
-    {"v": "31", "secao": 0, "tema": "escatologia", "trecho": "Depois da destruição do Estado judeu, a doutrina de Cristo crucificado será pregada em toda parte e em toda parte prevalecerá.", "motivo": "o autor identifica a proximidade do reino com a difusão do evangelho após 70 d.C."},
-    {"v": "35", "secao": 0, "tema": "escatologia", "trecho": "Ou “de toda esta terra”: a terra da Judeia, sobre a qual haviam de cair estes pesados juízos.", "motivo": "o autor restringe o juízo à Judeia"},
-    {"v": "36", "secao": 2, "tema": "perda da salvação", "trecho": "Os que foram fiéis à graça que tinham recebido não só não foram destruídos na destruição de Jerusalém", "motivo": "o autor condiciona a preservação à fidelidade à graça recebida; aplica “estar em pé diante do Filho do homem” ao ano 70"}
+    {"v": "8", "secao": 0, "tema": "escatologia", "trecho": "A respeito desta predição da destruição de Jerusalém e do seu cumprimento literal"},
+    {"v": "18", "secao": 0, "tema": "escatologia", "trecho": "Todo cristão genuíno escapará quando esta desolação vier sobre o Estado judeu."},
+    {"v": "19", "secao": 0, "tema": "perda da salvação", "trecho": "Antes, “a vossa perseverança”, a vossa fiel permanência na minha palavra e doutrina."},
+    {"v": "24", "secao": 3, "tema": "escatologia", "trecho": "e até que chegue o tempo da sua conversão a Deus. Mas quando será isso? Não sabemos. As nações ainda estão pisando Jerusalém, e o fim só o Senhor o conhece."},
+    {"v": "25", "secao": 0, "tema": "escatologia", "trecho": "Indicando figuradamente os imensos exércitos romanos pelos quais a Judeia haveria de ser invadida e destruída."},
+    {"v": "31", "secao": 0, "tema": "escatologia", "trecho": "Depois da destruição do Estado judeu, a doutrina de Cristo crucificado será pregada em toda parte e em toda parte prevalecerá."},
+    {"v": "35", "secao": 0, "tema": "escatologia", "trecho": "Ou “de toda esta terra”: a terra da Judeia, sobre a qual haviam de cair estes pesados juízos."},
+    {"v": "36", "secao": 2, "tema": "perda da salvação", "trecho": "Os que foram fiéis à graça que tinham recebido não só não foram destruídos na destruição de Jerusalém"}
   ]
 }

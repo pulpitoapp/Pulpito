@@ -124,13 +124,13 @@
     {"titulo": "nele", "original": "", "texto": "Em virtude da nossa posição nele e da nossa união com ele [ALFORD]."}
   ]},
   "_atencao": [
-    {"v": "1", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "O Espírito Santo está entronizado no corpo do crente como num santuário ({{1Co.3.16}}).", "motivo": "o autor descreve a habitação do Espírito no corpo do crente, comparando-o ao tabernáculo"},
-    {"v": "2", "secao": 2, "tema": "escatologia", "trecho": "a saber, sendo achados vivos na vinda de Cristo, e assim escapando da dissolução pela morte", "motivo": "interpretação do “revestir-se” como transformação dos vivos na vinda de Cristo"},
-    {"v": "5", "secao": 3, "tema": "obra do Espírito Santo", "trecho": "É o Espírito (como “as primícias”) quem cria em nós o desejo gemente pela nossa libertação e glória vindouras ({{Rom.8.23}}).", "motivo": "o Espírito como penhor e autor do desejo da glória"},
-    {"v": "8", "secao": 0, "tema": "escatologia", "trecho": "Talvez os espíritos desencarnados dos crentes tenham plenitude de comunhão com Cristo, sem o ver; mas não o reconhecimento mútuo uns dos outros, até serem revestidos dos seus corpos visíveis na ressurreição", "motivo": "especulação sobre o estado intermediário e o reconhecimento mútuo após a morte"},
-    {"v": "10", "secao": 1, "tema": "escatologia", "trecho": "Embora a salvação seja puramente pela graça, independentemente das obras, o salvo pode ter recompensa maior ou menor, conforme viva e trabalhe mais ou menos para Cristo.", "motivo": "graus de recompensa no juízo"},
-    {"v": "16", "secao": 4, "tema": "ceia/sacramentos", "trecho": "Isto está em desacordo tanto com a mariolatria romana como com a transubstanciação.", "motivo": "o autor usa o texto contra a transubstanciação e o culto a Maria"},
-    {"v": "19", "secao": 0, "tema": "predestinação/eleição", "trecho": "pode também indicar o propósito contínuo de Deus, desde antes da fundação do mundo, de reconciliar consigo o homem, cuja queda foi prevista.", "motivo": "propósito eterno de Deus e presciência da queda"},
-    {"v": "21", "secao": 3, "tema": "tipologia", "trecho": "Compare {{Jhn.3.14}}: Cristo representado pela serpente de bronze, a forma, mas não a substância, da antiga serpente.", "motivo": "a serpente de bronze como figura de Cristo"}
+    {"v": "1", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "O Espírito Santo está entronizado no corpo do crente como num santuário ({{1Co.3.16}})."},
+    {"v": "2", "secao": 2, "tema": "escatologia", "trecho": "a saber, sendo achados vivos na vinda de Cristo, e assim escapando da dissolução pela morte"},
+    {"v": "5", "secao": 3, "tema": "obra do Espírito Santo", "trecho": "É o Espírito (como “as primícias”) quem cria em nós o desejo gemente pela nossa libertação e glória vindouras ({{Rom.8.23}})."},
+    {"v": "8", "secao": 0, "tema": "escatologia", "trecho": "Talvez os espíritos desencarnados dos crentes tenham plenitude de comunhão com Cristo, sem o ver; mas não o reconhecimento mútuo uns dos outros, até serem revestidos dos seus corpos visíveis na ressurreição"},
+    {"v": "10", "secao": 1, "tema": "escatologia", "trecho": "Embora a salvação seja puramente pela graça, independentemente das obras, o salvo pode ter recompensa maior ou menor, conforme viva e trabalhe mais ou menos para Cristo."},
+    {"v": "16", "secao": 4, "tema": "ceia/sacramentos", "trecho": "Isto está em desacordo tanto com a mariolatria romana como com a transubstanciação."},
+    {"v": "19", "secao": 0, "tema": "predestinação/eleição", "trecho": "pode também indicar o propósito contínuo de Deus, desde antes da fundação do mundo, de reconciliar consigo o homem, cuja queda foi prevista."},
+    {"v": "21", "secao": 3, "tema": "tipologia", "trecho": "Compare {{Jhn.3.14}}: Cristo representado pela serpente de bronze, a forma, mas não a substância, da antiga serpente."}
   ]
 }

@@ -116,12 +116,12 @@
     {"titulo": "Observações sobre o capítulo", "original": "", "texto": "Certas cópias da Ítala têm alguns acréscimos notáveis nestes versículos finais. A conclusão do versículo 48, numa delas, diz assim: “Batendo nos peitos e nas testas, e dizendo: Ai de nós por causa do que se fez hoje, por causa dos nossos pecados; pois a desolação de Jerusalém está próxima”. Ao versículo {{Luk.23.52}}, outra acrescenta: “E, quando Pilatos soube que ele estava morto, glorificou a Deus e deu o corpo a José”. Sobre as circunstâncias da crucificação, ver. as observações no fim de {{Mat.27}}, e considere-se quão hediondo deve ser o pecado aos olhos de Deus, visto que exigiu tal sacrifício!"}
   ]},
   "_atencao": [
-    {"v": "28", "secao": 0, "tema": "cristologia", "trecho": "Para alívio de todas elas, fique sabido para sempre que nenhum espírito humano pode possivelmente tomar parte na paixão do Messias.", "motivo": "posição do autor sobre a natureza exclusiva e expiatória dos sofrimentos de Cristo"},
-    {"v": "28", "secao": 0, "tema": "ofensivo", "trecho": "A lenda de São Francisco e dos seus estigmas é bem conhecida: conta a fábula que ele recebeu as marcas nas mãos, nos pés e no lado.", "motivo": "juízo depreciativo sobre a tradição católica"},
-    {"v": "30", "secao": 0, "tema": "escatologia", "trecho": "o Dr. Lightfoot conjectura que todo aquele capítulo pode referir-se ao mesmo acontecimento", "motivo": "interpretação de Apocalipse 6 como referente à destruição de Jerusalém"},
-    {"v": "43", "secao": 1, "tema": "religioes", "trecho": "Disto os antigos pagãos tomaram as suas ideias dos jardins das Hespérides", "motivo": "ilustração com mitologia pagã"},
-    {"v": "43", "secao": 1, "tema": "religioes", "trecho": "diz-se que o <i>Jenet al Ferdoos</i>, Jardim do Paraíso, foi “criado por Deus a partir da luz, e que os profetas e os sábios sobem para lá”", "motivo": "citação de fonte islâmica/persa"},
-    {"v": "43", "secao": 1, "tema": "religioes", "trecho": "Nas <i>Institutas de Manu</i>, capítulo “Economia”, Inst. 243, encontram-se as seguintes palavras", "motivo": "uso das Leis de Manu (hinduísmo) como ilustração"},
-    {"v": "48", "secao": 0, "tema": "predestinação/eleição", "trecho": "Quão terrível é o estado daqueles que, em consequência da sua longa oposição à graça e à verdade de Deus, são por fim entregues a uma mente reprovada!", "motivo": "abandono à reprovação como consequência da resistência (não por decreto)"}
+    {"v": "28", "secao": 0, "tema": "cristologia", "trecho": "Para alívio de todas elas, fique sabido para sempre que nenhum espírito humano pode possivelmente tomar parte na paixão do Messias."},
+    {"v": "28", "secao": 0, "tema": "ofensivo", "trecho": "A lenda de São Francisco e dos seus estigmas é bem conhecida: conta a fábula que ele recebeu as marcas nas mãos, nos pés e no lado."},
+    {"v": "30", "secao": 0, "tema": "escatologia", "trecho": "o Dr. Lightfoot conjectura que todo aquele capítulo pode referir-se ao mesmo acontecimento"},
+    {"v": "43", "secao": 1, "tema": "religioes", "trecho": "Disto os antigos pagãos tomaram as suas ideias dos jardins das Hespérides"},
+    {"v": "43", "secao": 1, "tema": "religioes", "trecho": "diz-se que o <i>Jenet al Ferdoos</i>, Jardim do Paraíso, foi “criado por Deus a partir da luz, e que os profetas e os sábios sobem para lá”"},
+    {"v": "43", "secao": 1, "tema": "religioes", "trecho": "Nas <i>Institutas de Manu</i>, capítulo “Economia”, Inst. 243, encontram-se as seguintes palavras"},
+    {"v": "48", "secao": 0, "tema": "predestinação/eleição", "trecho": "Quão terrível é o estado daqueles que, em consequência da sua longa oposição à graça e à verdade de Deus, são por fim entregues a uma mente reprovada!"}
   ]
 }

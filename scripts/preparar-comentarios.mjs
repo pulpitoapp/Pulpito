@@ -74,7 +74,7 @@ for (const [tit, filtro] of [['## Pontos para confirmar depois', 'confirmar'], [
   const lista = pendentes.filter((p) => p.dec === filtro);
   if (!lista.length) continue;
   md.push(tit, '');
-  for (const p of lista) md.push(`- **${NOMES[p.obra] || p.obra} · ${LIVROS[p.l]} ${p.c}:${p.v}** · tema: ${p.tema}\n  > ${p.trecho}\n  _Motivo:_ ${p.motivo}`);
+  for (const p of lista) md.push(`- **${NOMES[p.obra] || p.obra} · ${LIVROS[p.l]} ${p.c}:${p.v}** · tema: ${p.tema}\n  > ${p.trecho}`);
   md.push('');
 }
 writeFileSync(path.join(FONTE, 'REVISAO-PENDENTE.md'), md.join('\n') + '\n');

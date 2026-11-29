@@ -106,11 +106,11 @@
     {"titulo": "A subscrição", "original": "", "texto": "A subscrição apresenta a epístola como escrita de Filipos. {{1Co.16.8}} mostra que foi escrita em Éfeso. BENGEL conjectura que talvez, no entanto, tenha sido enviada de Filipos ({{1Co.16.5}}), porque os delegados dos coríntios tinham acompanhado Paulo até lá. De Éfeso havia uma estrada para Corinto passando por Filipos."}
   ]},
   "_atencao": [
-    {"v": "2", "secao": 0, "tema": "sábado", "trecho": "O sábado cristão comemora as obras respectivas das Três Pessoas do Deus Triúno: a criação, a redenção (a ressurreição) e a santificação (sendo derramado o Espírito Santo no Pentecostes).", "motivo": "o autor trata o domingo como “sábado cristão”, com o mandamento do sábado aplicado aos cristãos"},
-    {"v": "2", "secao": 0, "tema": "sábado", "trecho": "Um sábado perpétuo seria sem dúvida o mais alto ideal cristão; mas, vivendo num mundo de negócios em que o ideal cristão ainda não se realizou, se uma lei de tempos definidos era necessária no Paraíso, muito mais o é agora.", "motivo": "defende a obrigação de um dia de guarda segundo o quarto mandamento"},
-    {"v": "2", "secao": 0, "tema": "tipologia", "trecho": "Três festas anuais, todas típicas de verdades cristãs, foram mandadas guardar no primeiro dia da semana: a festa da oferta movida do primeiro molho, correspondente à ressurreição do Senhor;", "motivo": "as festas de Israel como figuras da ressurreição de Cristo e da Igreja"},
-    {"v": "2", "secao": 0, "tema": "eleição", "trecho": "a festa dos tabernáculos na colheita, típica da reunião do número completo dos eleitos de uma extremidade do céu à outra.", "motivo": "menção ao “número completo dos eleitos”"},
-    {"v": "20", "secao": 0, "tema": "ceia", "trecho": "O sinal do amor mútuo dos cristãos, especialmente na Ceia do Senhor", "motivo": "liga o ósculo santo à celebração da Ceia"},
-    {"v": "22", "secao": 3, "tema": "ofensivo", "trecho": "Amaldiçoado com aquela maldição que os judeus que chamam Jesus “anátema” ({{1Co.12.3}}) estão trazendo justamente sobre as suas próprias cabeças [BENGEL].", "motivo": "expressão dura contra os judeus"}
+    {"v": "2", "secao": 0, "tema": "sábado", "trecho": "O sábado cristão comemora as obras respectivas das Três Pessoas do Deus Triúno: a criação, a redenção (a ressurreição) e a santificação (sendo derramado o Espírito Santo no Pentecostes)."},
+    {"v": "2", "secao": 0, "tema": "sábado", "trecho": "Um sábado perpétuo seria sem dúvida o mais alto ideal cristão; mas, vivendo num mundo de negócios em que o ideal cristão ainda não se realizou, se uma lei de tempos definidos era necessária no Paraíso, muito mais o é agora."},
+    {"v": "2", "secao": 0, "tema": "tipologia", "trecho": "Três festas anuais, todas típicas de verdades cristãs, foram mandadas guardar no primeiro dia da semana: a festa da oferta movida do primeiro molho, correspondente à ressurreição do Senhor;"},
+    {"v": "2", "secao": 0, "tema": "eleição", "trecho": "a festa dos tabernáculos na colheita, típica da reunião do número completo dos eleitos de uma extremidade do céu à outra."},
+    {"v": "20", "secao": 0, "tema": "ceia", "trecho": "O sinal do amor mútuo dos cristãos, especialmente na Ceia do Senhor"},
+    {"v": "22", "secao": 3, "tema": "ofensivo", "trecho": "Amaldiçoado com aquela maldição que os judeus que chamam Jesus “anátema” ({{1Co.12.3}}) estão trazendo justamente sobre as suas próprias cabeças [BENGEL]."}
   ]
 }

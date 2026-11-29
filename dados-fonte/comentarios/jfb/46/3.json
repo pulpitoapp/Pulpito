@@ -88,12 +88,12 @@
     {"titulo": "como etc.", "original": "", "texto": "Exatamente uma transformação tal “como” se havia de esperar do “Senhor, o Espírito” (não, como na Versão Inglesa, “o Espírito do Senhor”) [ALFORD] ({{2Co.3.17}}): “que recebe do que é de Cristo e no-lo anuncia” ({{Jhn.16.14}}; {{Rom.8.10-11}}). (Cf., quanto ao futuro, {{Psa.17.15}}; {{Rev.22.4}})."}
   ]},
   "_atencao": [
-    {"v": "6", "secao": 2, "tema": "sábado", "trecho": "Ainda assim, a lei moral dos dez mandamentos, tendo sido escrita pelo dedo de Deus, é tão obrigatória agora como sempre", "motivo": "o autor afirma a obrigatoriedade do Decálogo inteiro para os cristãos (pode implicar o sábado)"},
-    {"v": "6", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "A verdadeira espiritualidade repousa sobre toda a palavra escrita, aplicada à alma pelo Espírito Santo como o único intérprete infalível da sua vasta espiritualidade.", "motivo": "o Espírito Santo como intérprete da Palavra e doador da vida espiritual"},
-    {"v": "7", "secao": 3, "tema": "tipologia", "trecho": "A “glória do rosto de Moisés” no Sinai passou quando a ocasião terminou: tipo do caráter transitório da dispensação que ele representava", "motivo": "a glória passageira de Moisés como tipo da antiga dispensação"},
-    {"v": "13", "secao": 0, "tema": "tipologia", "trecho": "A glória do rosto de Moisés é, como antítipo, a glória de Cristo que brilha por trás do véu das ordenanças legais.", "motivo": "o rosto resplandecente de Moisés como figura da glória de Cristo"},
-    {"v": "13", "secao": 0, "tema": "predestinação/eleição", "trecho": "Porque os judeus não queriam ver, Deus os entregou judicialmente a não ver.", "motivo": "endurecimento judicial dos judeus, apresentado como consequência da recusa deles"},
-    {"v": "16", "secao": 0, "tema": "profecia e escatologia", "trecho": "Sempre que os israelitas se convertem ao Senhor, que é o Espírito da lei", "motivo": "a conversão de Israel e a remoção do véu"},
-    {"v": "17", "secao": 1, "tema": "cristologia", "trecho": "Cristo é o Espírito e o “fim” do Antigo Testamento, aquele que lhe dá vida", "motivo": "identificação de “o Senhor é o Espírito” com Cristo"}
+    {"v": "6", "secao": 2, "tema": "sábado", "trecho": "Ainda assim, a lei moral dos dez mandamentos, tendo sido escrita pelo dedo de Deus, é tão obrigatória agora como sempre"},
+    {"v": "6", "secao": 4, "tema": "obra do Espírito Santo", "trecho": "A verdadeira espiritualidade repousa sobre toda a palavra escrita, aplicada à alma pelo Espírito Santo como o único intérprete infalível da sua vasta espiritualidade."},
+    {"v": "7", "secao": 3, "tema": "tipologia", "trecho": "A “glória do rosto de Moisés” no Sinai passou quando a ocasião terminou: tipo do caráter transitório da dispensação que ele representava"},
+    {"v": "13", "secao": 0, "tema": "tipologia", "trecho": "A glória do rosto de Moisés é, como antítipo, a glória de Cristo que brilha por trás do véu das ordenanças legais."},
+    {"v": "13", "secao": 0, "tema": "predestinação/eleição", "trecho": "Porque os judeus não queriam ver, Deus os entregou judicialmente a não ver."},
+    {"v": "16", "secao": 0, "tema": "profecia e escatologia", "trecho": "Sempre que os israelitas se convertem ao Senhor, que é o Espírito da lei"},
+    {"v": "17", "secao": 1, "tema": "cristologia", "trecho": "Cristo é o Espírito e o “fim” do Antigo Testamento, aquele que lhe dá vida"}
   ]
 }
